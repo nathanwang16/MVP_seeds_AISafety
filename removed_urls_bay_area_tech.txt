@@ -212,3 +212,209 @@ https://neal.fun
 https://dynomight.net
 https://thirdway.org
 https://www.mercatus.org
+
+
+# =============================================================================
+# PASS 3 DROPS (2026-07-12) — rejected during the third expansion pass
+# =============================================================================
+
+# HARD — UNRELATED REDIRECT / UNRESOLVED HOST
+https://siliconvalleyforum.com
+https://garrytan.com
+https://cioccacenter.scu.edu
+
+# HARD — DEAD DEEP PATHS (404 during consolidated live verification)
+https://www.dcm.com/news-insights
+https://www.afore.vc/blog
+https://dayoneventures.com/blog
+https://www.scottbelsky.com/articles
+https://www.alchemistaccelerator.com/resources
+https://www.asimov.com/blog
+
+
+# =============================================================================
+# PASS 4 DROPS / MOVES (2026-07-12)
+# =============================================================================
+
+# HARD — MOVED / REDIRECT-DUP (canonical kept in active list)
+https://bakarlabs.berkeley.edu/news
+# -> kept: https://bio.bakarlabs.org/news
+https://thefinancialrevolutionist.com
+# -> kept: https://thefr.com
+https://www.cretech.com/news
+# -> kept: https://cretech.com/news
+https://next47.com
+# -> kept: https://www.n47.com
+
+# HARD — DEAD PATH / BROKEN TLS ENDPOINT
+https://www.insurancejournal.com/news/technology
+https://ventures.citi.com/ventures/perspectives
+
+
+# =============================================================================
+# QUALITY AUDIT REMOVALS (2026-07-12)
+# =============================================================================
+# Full-list editorial audit: relevance, public accessibility, crawl density,
+# duplication, logistics/paywall exclusions, and current live purpose.
+
+# HARD — gated, redundant, logistics-only, off-scope, PR-only, or thin surfaces
+https://www.theinformation.com
+https://digitalnative.substack.com
+https://a16z.com
+https://www.bvp.com
+https://www.ycombinator.com
+https://www.nfx.com
+https://southparkcommons.com
+https://lu.ma
+https://shack15.com
+https://www.thebatterysf.com
+https://foundry.today
+https://hackerdojo.org
+https://slush.org
+https://www.ventureatlanta.org
+https://www.bitsandpretzels.com
+https://getlatka.com
+https://tracxn.com
+https://wellfound.com
+https://dev.events/NA/US/CA/San_Francisco/tech
+https://www.starterstory.com
+https://dealroom.co
+https://theorg.com
+https://www.foundersbeta.com/startup-forum
+https://digg.com
+https://growthhackers.com
+https://stockx.com
+https://lcatterton.com
+https://newsroom.pinterest.com/company
+https://discord.com/newsroom
+https://news.patreon.com
+https://blog.nextdoor.com
+https://faire.com/news
+https://newzoo.com
+https://ampereanalysis.com/reports
+https://www.gamerefinery.com
+https://artilleryiq.com
+https://1upfund.com
+https://www.play.vc
+https://patron.fund
+https://www.transcend.fund
+https://www.thevrfund.com
+https://www.wxrfund.com
+https://gfrfund.com
+https://www.presencecap.com
+https://1984.vc
+https://labventures.co
+https://www.aditventures.com
+https://iacapgroup.com
+https://corevc.com
+https://www.avantaventures.com
+https://www.expansionvc.com
+https://www.pivotinvestment.com
+https://elefund.com
+https://venture53.com
+https://brandedstrategic.com
+https://www.esqvest.com
+https://insurtechdigital.com
+https://theretailexec.com
+https://seedtable.com
+https://magnitt.com
+https://followict.news
+https://startupnewsasia.com
+https://uktechnews.info
+https://technode.com
+https://deeptech.vc
+https://hi.vc
+https://tcaventuregroup.com
+https://bandangels.com
+https://sandhillangels.com/portfolio
+https://pasadenaangels.com
+https://allianceofangels.com
+https://hpa.vc
+https://launchpadventuregroup.com
+https://houstonangelnetwork.org
+https://berkeleyangelnetwork.com
+https://nventures.ai
+https://intelcapital.com
+https://gaingels.com
+https://www.ciscoinvestments.com
+https://www.lgnova.com
+https://www.berkeley.edu/entrepreneurship
+
+# SOFT — real sources removed for weak Bay-personnel relevance or low signal
+https://finextra.com
+https://kqed.org
+https://sfist.com
+https://sfexaminer.com
+https://www.techtarget.com/news
+https://www.infoworld.com
+https://www.cio.com
+https://www.cloudcomputing-news.net
+https://technologymagazine.com
+https://builtin.com
+https://digiday.com
+https://adage.com
+https://www.adweek.com
+https://www.mediapost.com
+https://www.eweek.com/newsletter/archive
+https://www.onlycfo.io
+https://itspronounceddata.substack.com
+https://www.capitalefficient.info
+https://saasintelligence.substack.com
+https://techntonic.substack.com
+https://www.pointer.io
+https://read.technically.dev
+https://www.lastweekinaws.com
+https://underfox3.substack.com
+https://thetranscript.substack.com
+https://thetransaction.substack.com
+https://www.theventurist.eu
+https://www.productmarketfit.tech
+https://www.peersignal.org
+https://goodbetterbest.substack.com
+https://lookingforleverage.substack.com
+https://koenstam.substack.com
+https://www.mrrunlocked.com
+https://thegtmnewsletter.substack.com
+https://newsletter.mkt1.co
+https://knowledge.gtmstrategist.com
+https://hybridgtm.com
+https://cfopilot.com
+https://secretcfonotebook.substack.com
+https://charliehills.substack.com
+https://sparrowone.substack.com
+https://humansofmartech.substack.com
+https://techwriters.substack.com
+https://theculturejournalist.substack.com
+https://mslotnick.substack.com
+https://lusheradvisory.substack.com
+https://farrall.substack.com
+https://www.saasletter.com
+https://www.canonical.cc
+https://www.futurelandventures.com
+https://www.mfvpartners.com
+https://www.pachamamavc.com
+https://snatchedventures.com
+https://www.fjor.co
+https://www.across-ventures.com
+https://deviation.com
+https://businessengineer.ai
+
+# MOVED — denser canonical entry retained in active list
+https://imbue.com
+https://lumalabs.ai
+https://www.skild.ai
+# -> retained respectively: imbue.com/blog?subject=research; lumalabs.ai/news;
+#    www.skild.ai/blogs
+
+# REJECTED FROM THE COMMENTED UNVERIFIED QUEUE
+https://taoofmac.com
+https://nocodery.com
+https://visualdevco.com
+https://unileverventures.com
+https://roughdraft.vc
+https://keiretsuforum.com
+https://appeconomyinsights.com
+https://wip.co
+https://midstage.org/podcast
+https://jasonball.com
+https://www.seventures.com
