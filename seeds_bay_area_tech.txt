@@ -1,0 +1,1673 @@
+# =============================================================================
+# Truth Atlas / Infolake — Seed URL list
+# Vertical: Bay Area Tech Leadership / Investor / High-Profile-Personnel Landscape
+# Target corpus: ~20k docs (crawl outward from these seeds; BFS depth 2–3)
+# Format: one URL per line; lines starting with `#` are comments (spec §5.1)
+# -----------------------------------------------------------------------------
+# Curation intent: these seeds OPEN THE FRONTIER, they do not enumerate it.
+#   The dense core (trade press, firm sites) plus the small-web layer (personal
+#   blogs, niche substacks) together give the crawler enough link surface to
+#   reach the long tail. Run these through the Datasette review queue + a
+#   liveness check (HEAD 200) before committing the crawl — some personal-blog
+#   URLs drift. Tag/priority can be added later by converting to the JSON seed
+#   format ({"url","priority","tag"}).
+#
+# LEGAL / SCOPE NOTE (per business_model.md §6 [DECIDE] + infocrawl §11.2):
+#   This list is restricted to OPEN, PUBLICLY-PUBLISHED sources. Credentialed /
+#   ToS-restricted endpoints that carry the bulk of "personnel" data
+#   (LinkedIn, x.com, Crunchbase Pro, PitchBook data, The Information body text)
+#   are EXCLUDED — see the EXCLUDED block at the bottom. Do not add them to a
+#   COMMERCIAL crawl without a written docs/licensing.md determination.
+#
+# STRUCTURAL CAVEAT (spec §8.3): this is a news/blog corpus, not a citation
+#   graph. Inter-doc linking is sparse and boilerplate super-hubs (firm-site nav,
+#   substack chrome) over-bridge. Expect to lean on domain_links + semantic-kNN
+#   edges, down-weight structural_similarity (~0.05) and domain_links (~0.02),
+#   and use HDBSCAN cluster_selection_method="leaf" for regional labels.
+# =============================================================================
+
+
+# === 1. PRIMARY TECH TRADE PRESS & NEWS HUBS ================================
+https://techcrunch.com
+https://www.theverge.com
+https://arstechnica.com
+https://www.wired.com
+https://www.theinformation.com
+https://www.axios.com/technology
+https://www.sfstandard.com/category/tech
+https://www.businessinsider.com/sai
+https://www.bloomberg.com/technology
+https://www.semafor.com/technology
+https://restofworld.org
+https://www.404media.co
+https://fortune.com/section/term-sheet
+https://www.forbes.com/midas
+https://www.strictlyvc.com
+https://news.crunchbase.com
+https://pitchbook.com/news
+https://www.cbinsights.com/research
+https://sherwood.news
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://venturebeat.com
+https://siliconangle.com
+https://geekwire.com
+https://theregister.com
+https://thenextweb.com
+https://finextra.com
+https://finsmes.com
+https://fastcompany.com/technology
+https://kqed.org
+https://missionlocal.org
+https://sfist.com
+https://sfexaminer.com
+https://sfchronicle.com/tech
+https://mercurynews.com/business/technology
+https://sfgate.com/tech
+https://bizjournals.com/sanfrancisco/news/technology
+
+# --- 2026-06-17 expansion, pass 2 (verified live this session) ---
+https://www.techtarget.com/news
+https://www.ciodive.com
+https://www.infoworld.com
+https://www.cio.com
+https://www.cloudcomputing-news.net
+https://technologymagazine.com
+https://www.technologyreview.com
+https://builtin.com
+https://digiday.com
+https://adage.com
+https://www.adweek.com
+https://www.mediapost.com
+
+
+# === 2. INDEPENDENT TECH/VC MEDIA & NEWSLETTERS (substack-class) ============
+https://stratechery.com
+https://www.ben-evans.com/benedictevans
+https://www.newcomer.co
+https://www.notboring.co
+https://www.generalist.com
+https://www.platformer.news
+https://www.bigtechnology.com
+https://www.thediff.co
+https://www.netinterest.co
+https://every.to
+https://www.exponentialview.co
+https://www.saastr.com
+https://review.firstround.com
+https://www.lennysnewsletter.com
+https://newsletter.pragmaticengineer.com
+https://www.latent.space
+https://www.interconnects.ai
+https://semianalysis.com
+https://digitalnative.substack.com
+https://www.understandingai.org
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://digitalnative.tech
+https://gettheleverage.com
+https://softwareanalyst.substack.com
+https://kylepoyar.substack.com
+https://mostlymetrics.com
+https://therebooting.com
+https://techemails.com
+https://blog.bytebytego.com
+https://focusedchaos.co
+https://nextbigteng.substack.com
+https://datagravity.dev
+https://infinite-runway.com
+https://platformaeronaut.com
+https://madisonandwall.substack.com
+https://datadrivenvc.io
+https://contraryresearch.substack.com
+https://upstartsmedia.com
+
+# --- 2026-06-17 expansion, pass 2 (verified live this session) ---
+https://www.onlycfo.io
+https://www.generativevalue.com
+https://www.decodingdiscontinuity.com
+https://www.akashbajwa.co
+https://itspronounceddata.substack.com
+https://www.ai-street.co
+https://aspiringforintelligence.substack.com
+https://www.capitalefficient.info
+https://www.thediligencestack.com
+https://softwaremusings.substack.com
+https://verticalized.co
+https://www.infraplay.ai
+https://buckonsoftware.substack.com
+https://saasintelligence.substack.com
+https://techntonic.substack.com
+https://console.dev
+https://www.pointer.io
+https://read.technically.dev
+https://www.lastweekinaws.com
+https://www.viksnewsletter.com
+https://thesemiconductornewsletter.substack.com
+https://underfox3.substack.com
+https://thetranscript.substack.com
+https://thetransaction.substack.com
+https://www.thevccorner.com
+https://whoisnnamdi.substack.com
+https://venturecapitalarchive.substack.com
+https://altgoesmainstream.substack.com
+https://www.venturedailydigest.com
+https://www.theventurist.eu
+https://emergingvcs.substack.com
+https://murphcapital.substack.com
+https://insights4vc.substack.com
+https://thedownround.substack.com
+https://bigfootcapital.substack.com
+https://www.productmarketfit.tech
+https://hellooperator.substack.com
+https://www.peersignal.org
+https://goodbetterbest.substack.com
+https://lookingforleverage.substack.com
+https://koenstam.substack.com
+https://www.mrrunlocked.com
+https://thegtmnewsletter.substack.com
+https://newsletter.mkt1.co
+https://knowledge.gtmstrategist.com
+https://hybridgtm.com
+https://cfopilot.com
+https://secretcfonotebook.substack.com
+https://charliehills.substack.com
+https://sparrowone.substack.com
+https://humansofmartech.substack.com
+https://techwriters.substack.com
+https://theculturejournalist.substack.com
+https://mslotnick.substack.com
+https://lusheradvisory.substack.com
+https://sandykory.substack.com
+https://farrall.substack.com
+https://unzip.dev
+https://www.saasletter.com
+
+
+# === 3. TIER-1 VENTURE FIRMS (multistage) ===================================
+https://a16z.com
+https://a16z.com/news
+https://www.sequoiacap.com
+https://foundersfund.com
+https://www.benchmark.com
+https://greylock.com
+https://www.accel.com
+https://www.khoslaventures.com
+https://lsvp.com
+https://www.kleinerperkins.com
+https://www.nea.com
+https://www.bvp.com
+https://www.bvp.com/atlas
+https://www.indexventures.com
+https://www.generalcatalyst.com
+https://www.gv.com
+https://www.menlovc.com
+https://www.redpoint.com
+https://www.ivp.com
+https://www.battery.com
+https://www.mayfield.com
+https://nvp.com
+https://sparkcapital.com
+https://www.crv.com
+https://emcap.com
+https://www.scalevp.com
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://norwest.com/resources-blog
+https://madrona.com/insights
+https://foundry.vc/investments
+https://costanoa.vc/perspectives
+https://drivecapital.com/portfolio
+https://www.greycroft.com
+https://canaan.com/latest
+https://foundationcapital.com/ideas
+https://stormventures.com/blog
+https://notablecap.com/content
+https://baincapitalventures.com/insights
+https://wing.vc/content
+https://www.hydeparkvp.com/companies
+https://trinityventures.com/portfolio
+
+
+# === 4. GROWTH / CROSSOVER FUNDS ============================================
+https://www.thrivecap.com
+https://www.coatue.com
+https://www.tigerglobal.com
+https://www.insightpartners.com
+https://www.sapphireventures.com
+https://altimeter.com
+https://www.iconiqcapital.com
+https://www.dragoneer.com
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://tcv.com/news
+https://spectrumequity.com/insights
+https://stripes.co/investments
+https://generalatlantic.com/news-insights
+https://summitpartners.com/news
+https://ta.com/news
+https://jmi.com/media
+https://franciscopartners.com/investments
+https://capitalg.com/insights
+https://volitioncapital.com/news-insights
+https://www.sgep.com/news
+https://vistaequitypartners.com/insights
+https://thomabravo.com/insights
+https://silverlake.com/portfolio
+https://sagemount.com/insights
+https://psgequity.com
+https://updata.com/portfolio
+https://frontiergrowth.com/news-insights
+https://www.meritechcapital.com
+https://gsquared.com/portfolio
+https://sandscapital.com/news
+
+
+# === 5. SEED & EARLY-STAGE FIRMS ============================================
+https://www.ycombinator.com
+https://www.ycombinator.com/blog
+https://www.initialized.com
+https://www.felicis.com
+https://www.craftventures.com
+https://8vc.com
+https://www.socialcapital.com
+https://conviction.com
+https://www.amplifypartners.com
+https://decibel.vc
+https://www.signalfire.com
+https://pear.vc
+https://www.uncorkcapital.com
+https://boldstart.vc
+https://www.cowboy.vc
+https://www.floodgate.com
+https://www.foundercollective.com
+https://www.nfx.com
+https://www.nfx.com/library
+https://www.villageglobal.vc
+https://500.co
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://www.primary.vc/insights
+https://www.harpoon.vc/blog
+https://www.2048.vc/blog
+https://quiet.com/essays
+https://mucker.com/blog
+https://www.unusual.vc/blog
+https://refactor.com/posts
+https://kindredventures.com/research
+https://nextview.vc/blog
+https://www.longjourney.vc/news
+https://www.engineeringcapital.com/essays
+https://www.basisset.com/research
+https://www.acp.vc/thoughts
+https://www.heavybit.com/library
+https://baukunst.co/stories
+https://pillar.vc/playlist
+https://blog.blingcap.com
+
+
+# === 6. MICRO-FUNDS & SOLO GP VEHICLES (long-tail capital) ==================
+https://www.hustlefund.vc
+https://precursorvc.com
+https://www.homebrew.co
+https://www.susaventures.com
+https://www.bloombergbeta.com
+https://www.rootvc.com
+https://www.essence.vc
+https://www.calmfund.com
+https://southparkcommons.com
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://cake.vc/insights
+https://www.cleocap.com/blog
+https://basecase.vc/blog
+https://weekend.fund/writing
+https://streamlined.vc/news
+https://www.operatorcollective.com/insights
+https://anorak.vc/blog
+https://www.k9ventures.com/blog
+https://maplevc.com/blog
+https://www.gutter.cc/letters
+
+
+# === 6b. MICRO-FUND LPs / FUND-OF-FUNDS / SECONDARIES / EMERGING-MANAGER PLATFORMS ===
+# Where capital comes from + where new GPs are minted; LP/secondaries/EM content.
+https://openlp.sapphireventures.com
+https://recastcapital.com/insights
+https://www.nvc.vc/insights/gp-guide
+https://www.industryventures.com/insights
+https://www.stepstonegroup.com/news-insights
+https://truebridgecapital.com/insights
+https://www.adamsstreetpartners.com/insights
+https://www.weathergagecapital.com/news-insights
+https://www.cendanacapital.com/latest-news
+https://decilegroup.com/articles
+https://govclab.com/insights
+https://www.kauffmanfellows.org/resources
+https://www.moonfare.com/blog
+https://spearhead.co/blog
+https://www.allocations.com/insights
+https://www.behindgeniusventures.com/blog
+https://valueaddvc.com/blog
+
+
+# === 7. SOLO CAPITALIST & INVESTOR PERSONAL BLOGS ===========================
+https://eladgil.com
+https://avc.com
+https://tomtunguz.com
+https://abovethecrowd.com
+https://bothsidesofthetable.com
+https://feld.com
+https://continuations.com
+https://cdixon.org
+https://reactionwheel.net
+https://hunterwalk.com
+https://kwokchain.com
+https://www.bryce.vc
+https://www.collaborativefund.com/blog
+https://sarahtavel.com
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://semilshah.com/writing
+https://elizabethyin.com
+https://brianne.substack.com
+https://www.thisisgoingtobebig.com/blog
+https://sethlevine.com
+https://mattturck.com
+https://juliamaltby.substack.com
+https://www.whatshotit.vc
+https://chudson.substack.com
+https://nbt.substack.com
+https://sajithpai.com
+https://www.thespl.it
+https://fakepixels.substack.com
+https://investing101.substack.com
+https://cloudedjudgement.substack.com
+https://shomik.substack.com
+https://ellenchisa.substack.com
+https://taisiya.substack.com
+https://halletecco.substack.com
+https://susanjmontgomery.substack.com
+https://www.greaterstill.blog
+https://www.notoriousplg.ai
+https://auren.substack.com
+https://www.neverenough.com
+https://ventureunlocked.substack.com
+https://www.codingvc.com
+https://sriramkrishnan.substack.com
+https://illai.substack.com
+https://medium.com/@m2jr
+https://www.newinternet.tech
+https://medium.com/@villispeaks
+
+# --- 2026-06-17 expansion, pass 2 part B (verified live this session) ---
+https://yannickoswald.com/blog
+https://tremendous.blog
+https://operator.blog
+https://pitchingangels.com
+https://gothamgal.com
+https://www.vccafe.com
+https://scalesignals.substack.com
+https://philmorle.substack.com
+https://overlookvc.substack.com
+https://siyachandrie.substack.com
+https://venturethesis.substack.com
+https://jordsnel.substack.com
+https://postcardsfromistanbul.substack.com
+
+
+# === 8. FOUNDER / OPERATOR PERSONAL BLOGS ===================================
+https://www.paulgraham.com/articles.html
+https://blog.samaltman.com
+https://patrickcollison.com
+https://nat.org
+https://dcgross.com
+https://www.balajis.com
+https://nav.al
+https://www.reidhoffman.org
+https://andrewchen.com
+https://steveblank.com
+https://longform.asmartbear.com
+https://www.kalzumeus.com
+https://www.bitsaboutmoney.com
+https://www.joelonsoftware.com
+https://world.hey.com/dhh
+https://danluu.com
+https://apenwarr.ca
+https://www.eugenewei.com
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://lethain.com
+https://calv.info
+https://www.benkuhn.net/posts
+https://elidedbranches.com
+https://kellanem.com/notes
+https://charity.wtf
+https://larahogan.me/blog
+https://staysaasy.com
+https://commoncog.com/blog
+https://mitchellh.com/writing
+https://drewdevault.com
+https://sive.rs/blog
+https://ystrickler.com/blog
+https://www.lincolnquirk.com/blog.html
+https://swyx.io/ideas
+https://stephango.com/writing
+https://mattdavey.co.uk
+https://tynan.com
+https://guzey.com/archive
+https://tonsky.me
+https://brandur.org/articles
+https://brooker.co.za/blog
+https://aphyr.com
+https://blog.nelhage.com
+https://registerspill.thorstenball.com/archive
+https://benhoyt.com/writings
+https://nullprogram.com
+https://michael.stapelberg.ch/posts
+https://lemire.me/blog
+https://www.computerenhance.com/archive
+https://xeiaso.net/blog
+https://wingolog.org
+https://robertheaton.com
+https://raphlinus.github.io
+https://blog.plover.com
+https://simonwillison.net
+https://jvns.ca
+https://jacobian.org/posts
+https://www.hillelwayne.com
+https://vickiboykis.com
+https://eli.thegreenplace.net
+https://surfingcomplexity.blog
+https://www.scattered-thoughts.net
+https://martinfowler.com
+https://overreacted.io
+https://antfu.me/posts
+https://zachleat.com/web
+https://bradfrost.com/blog
+https://daverupert.com/archive
+https://joshcollinsworth.com/blog
+https://evanhahn.com/blog
+https://justinmiller.io/posts
+https://josh.works/blog
+
+# --- 2026-06-17 expansion, pass 2 (verified live this session) ---
+https://www.alexhyett.com/blog
+https://alexwlchan.net/articles
+https://arun.is/blog
+https://austinhenley.com/blog.html
+https://ben3d.ca
+https://benji.dog/articles
+https://boyter.org
+https://cowlark.com/index/blog.html
+https://danpalmer.me
+https://dotat.at
+https://evilsocket.net
+https://www.fortressofdoors.com
+https://harper.blog/posts
+https://idiallo.com/archives.html
+https://incoherency.co.uk
+https://invertedpassion.com/essays
+https://jakelazaroff.com/blog
+https://www.jeffgeerling.com/blog
+https://blog.jgc.org
+https://jmduke.com
+https://writing.kemitchell.com
+https://kevincox.ca/posts
+https://kevinlynagh.com/newsletter
+https://macwright.com/writing
+https://matteomanferdini.com/blog
+https://mattkeeter.com/blog
+https://mtlynch.io
+https://nickjanetakis.com/blog
+https://notes.eatonphil.com
+https://orlp.net/blog
+https://paulstamatiou.com
+https://petekeen.net/essays
+https://philipithomas.com
+https://pketh.org/archives
+https://prepend.com/archive
+https://righto.com
+https://seangoedecke.com
+https://seirdy.one/posts
+https://shkspr.mobi
+https://mahadk.com/posts
+https://smcleod.net/posts
+https://softwaredoug.com
+https://somebits.com
+https://specbranch.com
+https://startupceo.com
+https://susam.net
+https://swizec.com/blog
+https://taylor.town
+https://thebootstrappedfounder.com/archive
+https://www.theengineeringmanager.com
+https://zachholman.com
+
+
+# === 9. ACCELERATORS, STUDIOS & FELLOWSHIPS =================================
+https://www.techstars.com
+https://speedrun.a16z.com
+https://blog.southparkcommons.com
+https://www.hf0.com
+https://neo.com
+https://aigrant.com
+https://www.zfellows.com
+https://skydeck.berkeley.edu
+https://startx.com
+https://www.joinef.com
+https://www.antler.co
+https://f.inc
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://www.ycombinator.com/companies
+https://atomic.vc
+https://highalpha.com
+https://betaworks.com
+https://psl.com
+https://expa.com
+https://foundersfactory.com
+https://leadersintech.org
+
+
+# === 10. FOUNDER COMMUNITIES, EVENTS & SPACES (organizer-relevant) ==========
+https://www.tech-week.com
+https://foundersbay.com
+https://cerebralvalley.ai
+https://agihouse.org
+https://lu.ma
+https://shack15.com
+https://www.thebatterysf.com
+https://www.reforge.com
+https://www.beondeck.com
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://www.startupgrind.com/silicon-valley-san-francisco-bay-area
+https://foundersvillage.co
+https://foundersnetwork.com
+https://www.ai.engineer
+https://foundry.today
+https://www.sfparc.com
+https://sf.aitinkerers.org
+https://microconf.com
+https://www.womenfoundersbay.com
+https://www.garysguide.com/events
+https://www.tractionconf.io
+
+# --- 2026-06-17 expansion, pass 2 part B (verified live this session) ---
+https://slush.org
+https://aiconference.com
+https://stepsf.com
+https://www.ventureatlanta.org
+https://www.bitsandpretzels.com
+
+
+# === 11. AI — LABS, NEWS & RESEARCH NEWSLETTERS (dominant subfield) =========
+# Labs / company research blogs
+https://openai.com/news
+https://www.anthropic.com/news
+https://deepmind.google/discover/blog
+https://ai.meta.com/blog
+https://mistral.ai/news
+https://x.ai/news
+https://cohere.com/blog
+https://huggingface.co/blog
+https://scale.com/blog
+https://www.perplexity.ai/hub
+https://www.together.ai/blog
+https://www.databricks.com/blog
+https://transformer-circuits.pub
+# Academic / research
+https://bair.berkeley.edu/blog
+https://ai.stanford.edu/blog
+https://hai.stanford.edu
+https://crfm.stanford.edu
+https://thegradient.pub
+# Independent AI analysis & newsletters
+https://jack-clark.net
+https://www.deeplearning.ai/the-batch
+https://magazine.sebastianraschka.com
+https://www.oneusefulthing.org
+https://www.aisnakeoil.com
+https://thezvi.substack.com
+https://lastweekin.ai
+https://www.bensbites.com
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://groq.com/blog
+https://www.cerebras.ai/blog
+https://coreweave.com/blog
+https://lambda.ai/blog
+https://crusoe.ai/resources/blog
+https://modal.com/blog
+https://www.baseten.co/blog
+https://www.fireworks.ai/blog
+https://replicate.com/blog
+https://www.runpod.io/blog
+https://www.anyscale.com/blog
+https://vllm.ai/blog
+https://unsloth.ai/blog
+https://www.cursor.com/blog
+https://cognition.ai/blog
+https://sierra.ai/blog
+https://decagon.ai/resources/blog
+https://www.glean.com/blog
+https://www.harvey.ai/blog
+https://writer.com/blog
+https://contextual.ai/research
+https://imbue.com
+https://www.pinecone.io/blog
+https://www.llamaindex.ai/blog
+https://weaviate.io/blog
+https://qdrant.tech/blog
+https://www.trychroma.com/blog
+https://www.braintrust.dev/blog
+https://galileo.ai/blog
+https://www.langchain.com/blog
+https://www.surgehq.ai/blog
+https://elevenlabs.io/blog
+https://www.suno.com/blog
+https://runwayml.com/research
+https://lumalabs.ai
+https://www.physicalintelligence.company/blog
+https://www.figure.ai/news
+https://www.skild.ai
+https://sakana.ai/blog
+https://huyenchip.com/blog
+https://eugeneyan.com/writing
+https://lilianweng.github.io
+https://karpathy.github.io
+https://gwern.net
+https://hamel.dev
+https://www.danielcorin.com
+https://www.artfintel.com
+https://cameronrwolfe.substack.com
+https://newsletter.maartengrootendorst.com
+https://newsletter.artofsaience.com
+https://frontierai.substack.com
+https://jasmi.news
+https://datamachina.substack.com
+https://www.aitidbits.ai
+https://www.turingpost.com
+https://newsletter.towardsai.net
+https://www.artificialintelligencemadesimple.com
+https://www.thealgorithmicbridge.com
+https://www.ai-supremacy.com
+https://nathanbenaich.substack.com
+https://www.stateof.ai
+https://garymarcus.substack.com
+https://www.chinatalk.media
+https://hugobowne.substack.com
+https://jamwithai.substack.com
+
+# --- 2026-06-17 expansion, pass 2 part B (verified live this session) ---
+https://jxnl.co
+https://minimaxir.com
+https://www.philschmid.de
+https://mlabonne.github.io/blog
+https://newsletter.victordibia.com
+https://blog.codingconfessions.com
+https://aishwaryasrinivasan.substack.com
+https://www.augmentedswe.com
+https://joshbrake.substack.com
+https://kaitchup.substack.com
+https://newsletter.diamant-ai.com
+https://danjcleary.substack.com
+https://natesnewsletter.substack.com
+https://www.natebjones.com
+https://thenuancedperspective.substack.com
+https://www.strangeloopcanon.com
+https://jurgengravestein.substack.com
+https://www.whytryai.com
+https://www.gtmvault.co
+https://www.fdehub.org
+https://businessengineer.ai
+https://stanfordgsbai.substack.com
+https://robots4therestofus.substack.com
+https://www.humanityredefined.com
+https://www.fixhealth.ai
+https://oliverpatel.substack.com
+https://studioalpha.substack.com
+https://davidhdeans.substack.com
+https://spellbook.com/blog
+https://evenup.law/blog
+https://robinai.com/blog
+https://www.abridge.com/blog
+https://www.openevidence.com/announcements
+https://www.suki.ai/blog
+https://www.hebbia.com/blog
+https://rogo.ai/blog
+https://brightwave.io/blog
+https://www.clay.com/blog
+https://www.11x.ai/blog
+https://vapi.ai/blog
+https://cartesia.ai/blog
+https://www.synthesia.io/blog
+https://www.heygen.com/blog
+https://www.apptronik.com
+https://www.brightmachines.com/blog
+https://langfuse.com/blog
+https://www.confident-ai.com/blog
+
+
+# === 12. CRYPTO / WEB3 ======================================================
+# Firms
+https://a16zcrypto.com
+https://www.paradigm.xyz
+https://variant.fund
+https://multicoin.capital
+https://www.dragonfly.xyz
+https://panteracapital.com
+https://polychain.capital
+https://www.electriccapital.com
+https://standardcrypto.vc
+https://www.haun.co
+https://www.blockchaincapital.com
+# News & analysis
+https://www.theblock.co
+https://www.coindesk.com
+https://decrypt.co
+https://thedefiant.io
+https://messari.io
+https://newsletter.banklesshq.com
+# Builder writing
+https://vitalik.eth.limo
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://nansen.ai/research
+https://dune.com/blog
+https://blockworks.com
+https://galaxy.com/research
+https://www.binance.com/en/research
+https://research.glassnode.com
+https://l2beat.com
+https://ethresear.ch
+https://research.parity.io
+https://writings.flashbots.net
+https://hack.vc/insights
+https://placeholder.vc
+https://6thman.ventures
+https://cryptoismacro.com
+https://cryptopragmatist.com
+https://coinmetrics.substack.com
+https://newsletter.checkonchain.com
+https://hasu.substack.com
+https://blog.lopp.net
+https://blog.cryptographyengineering.com
+https://finematics.com
+https://lynalden.com
+https://web3isgoinggreat.com
+https://citationneeded.news
+https://www.chainalysis.com/blog
+https://cryptoquant.com
+https://www.elliptic.co/blog
+https://www.1confirmation.com
+https://shima.capital
+https://maven11.com
+https://insights.deribit.com
+
+
+# === 13. FINTECH ============================================================
+https://ribbitcap.com
+https://www.thisweekinfintech.com
+https://fintechbusinessweekly.substack.com
+https://sytaylor.substack.com
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://newsletter.fintechtakes.com
+https://lex.substack.com
+https://jasshah.substack.com
+https://www.paymentsculture.com
+https://ronshevlin.substack.com
+https://pkriaris.substack.com
+https://popularfintech.com
+https://payments.fm
+https://northeypoint.substack.com
+https://fintechunpacked.substack.com
+https://fintechinside.substack.com
+https://www.fintechwrapup.com
+https://fintechleaders.substack.com
+https://fintechtldr.substack.com
+https://fintechtris.substack.com
+https://www.fintechgrowthinsider.com
+https://www.tearsheet.co
+https://thepaypers.com
+https://www.pymnts.com
+https://www.fintechweekly.com
+https://qedinvestors.com/blog
+https://www.nyca.com
+https://www.commerce.vc
+https://flourishventures.com/insights
+https://btv.vc
+https://deciens.com
+https://fintech.io/articles
+https://quona.com
+https://cambrian.vc
+https://www.fintechv.com
+https://www.anthemis.com/insights
+https://www.greenvisorcapital.com
+https://thefinancialbrand.com
+https://fintechmagazine.com
+https://paymentswrapup.com
+
+# --- 2026-06-17 expansion, pass 2 part B (verified live this session) ---
+https://businessofpayments.substack.com
+https://rupakghose.substack.com
+https://makecents.substack.com
+https://aftfinance.substack.com
+https://fintechquad.substack.com
+https://wfintechs.substack.com
+https://wilsonh.substack.com
+https://www.paymentsdive.com
+https://fintechnews.africa
+https://fintech.global
+https://finovate.com/blog
+https://www.clocktowerventures.com
+https://upper90.io
+
+
+# === 14. BIOTECH / HEALTHTECH / LIFE SCIENCES ===============================
+# Firms (Mission Bay / SF cluster + national bio VCs)
+https://www.flagshippioneering.com
+https://www.archventure.com
+https://www.thirdrockventures.com
+https://www.versantventures.com
+https://5amventures.com
+https://sofinnova.com
+https://a16z.com/bio-health
+# News & analysis
+https://endpts.com
+https://www.statnews.com
+https://www.fiercebiotech.com
+https://rockhealth.com
+https://www.baybridgebio.com
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://dimensioncap.com/perspectives
+https://kdtvc.com
+https://racap.com
+https://atlasventure.com
+https://orbimed.com
+https://foresitecapital.com
+https://curie.bio
+https://venrock.com
+https://vidaventures.com
+https://civilizationventures.com
+https://galengrowth.com
+https://biopharmadive.com
+https://biospace.com
+https://genengnews.com
+https://medcitynews.com
+https://timmermanreport.com
+https://drugdiscoverytrends.com
+https://recursion.com
+https://insilico.com
+https://eikontx.com
+https://owkin.com
+https://centuryofbio.com
+https://decodingbio.substack.com
+https://biotechbio.substack.com
+https://scalingbiotech.substack.com
+https://mattbiotech.substack.com
+https://bioentrepreneur.substack.com
+https://thealiquot.substack.com
+https://reventvc.substack.com
+https://morgancheatham.substack.com
+https://outofpocket.health
+https://adus.substack.com
+https://marinatalamanou.substack.com
+https://www.lifescivc.com
+https://fprimecapital.com
+https://fiercehealthcare.com/digital-health
+https://www.labiotech.eu
+https://www.science.org/blogs/pipeline
+
+# --- 2026-06-17 expansion, pass 2 part B (verified live this session) ---
+https://atelfo.substack.com
+https://axial.substack.com
+https://blog.stephenturner.us
+https://oscillator.blog
+https://willalaynick.substack.com
+https://www.techlifesci.com
+https://flarecapital.com
+https://definevc.com
+https://healthy.vc
+https://digitalisventures.com
+https://7wireventures.com
+https://steelskyventures.com
+https://www.bio.org/bio-news
+
+
+# === 15. CLIMATE / ENERGY / DEEP TECH / HARDWARE ============================
+# Firms
+https://lowercarboncapital.com
+https://www.breakthroughenergy.org
+https://www.dcvc.com
+https://luxcapital.com
+https://eclipse.vc
+https://www.congruentvc.com
+https://preludeventures.com
+# News & analysis
+https://www.canarymedia.com
+https://heatmap.news
+https://www.volts.wtf
+https://www.ctvc.co
+https://www.latitudemedia.com
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://energyimpactpartners.com
+https://s2ginvestments.com
+https://obvious.com
+https://wireframevc.com
+https://climatecapital.co
+https://powerhouse-ventures.co
+https://utilitydive.com
+https://www.currence.ai
+https://cleaninvestmentmonitor.org
+https://keepcool.co
+https://theclimatebrink.com
+https://hax.co
+
+# --- 2026-06-17 expansion, pass 2 part B (verified live this session) ---
+https://entrepreneursforimpact.substack.com
+https://intercalationstation.substack.com
+https://climateinsiders.substack.com
+https://www.dertaskforce.com
+https://greatunwind.substack.com
+https://palebluedotvc.substack.com
+https://climateandenergy.substack.com
+https://billspindle.substack.com
+https://steelforfuel.substack.com
+https://www.worldfund.vc/knowledge
+https://climentum.com/insights
+https://www.systemiqcapital.com
+https://www.energy-storage.news
+https://www.ess-news.com
+https://netzeroinsights.com/resources
+https://electrotech-revolution.com
+https://texasenergyandpower.com
+
+
+# === 15b. ROBOTICS / SPACE / SEMICONDUCTORS & HARDWARE ====================
+# Physical-frontier deep tech: robotics/autonomy, spacetech, chips/compute hardware.
+https://constructcap.com
+https://lemnos.vc
+https://schematicventures.com
+https://ironspring.com
+https://seraphim.vc
+https://spacecapital.com
+https://spacevc.com
+https://airbusventures.vc
+https://spacefund.com
+https://celesta.vc
+https://therobotreport.com
+https://spacenews.com
+https://payloadspace.com/news
+https://spaceflightnow.com
+https://quiltyspace.com
+https://brycetech.com
+https://orbitalindex.com
+https://semiengineering.com
+https://techinsights.com
+https://thechipletter.substack.com
+https://robotsandstartups.substack.com
+https://roboticsobserver.substack.com
+https://hardwarefyi.substack.com
+
+# --- 2026-06-17 expansion, pass 2 part B (verified live this session) ---
+https://www.chipstrat.com
+https://irrationalanalysis.substack.com
+https://www.chiplog.io
+https://semiconalpha.substack.com
+https://cybernetix.vc
+https://grepvc.com
+https://up.partners/insights
+https://sixdegreesofrobotics.substack.com
+https://www.weeklyrobotics.com
+https://cantos.vc
+https://type1ventures.com
+https://e2mc.space
+https://spaceambition.substack.com
+https://cyclopspacetech.substack.com
+
+
+# === 16. PODCASTS (founder/investor interviews — people layer) =============
+https://www.acquired.fm
+https://www.allinpodcast.co
+https://no-priors.com
+https://www.thetwentyminutevc.com
+https://thisweekinstartups.com
+https://joincolossus.com
+https://a16z.com/podcasts
+https://lexfridman.com
+https://www.dwarkesh.com
+https://www.bg2pod.com
+
+# --- 2026-06-17 expansion (verified live this session) ---
+https://fullratchet.net
+https://mastersofscale.com
+https://thepitch.show
+https://www.mfmpod.com
+https://www.startupsfortherestofus.com
+https://www.starterstory.com
+
+# --- 2026-06-17 expansion, pass 2 part B (verified live this session) ---
+https://codestory.co/episodes
+https://saasclub.io/saas-podcast
+https://getlatka.com
+
+
+# === 17. PEOPLE & LANDSCAPE TRACKERS (open sources only) ====================
+https://www.forbes.com/lists/midas
+https://theorg.com
+https://wellfound.com
+https://www.builtinsf.com
+# --- added 2026-06-17: open, login-free directories/databases of founders,
+#     investors, funds & companies (anti-bot 403/JS-challenge noted where seen;
+#     content confirmed publicly served to browsers).
+https://www.openvc.app/investor-database
+https://www.vcsheet.com
+https://www.findfunding.vc
+https://www.vcbacked.co/startup-database
+https://growjo.com
+https://failory.com
+https://www.levels.fyi
+https://dealroom.co
+https://tracxn.com
+https://tech.eu
+https://sifted.eu
+https://websets.exa.ai/websets/directory
+
+
+# === 18. AGGREGATORS & FORUMS (soft-flagged per spec §6.5) ==================
+# NOTE: tag domains.is_aggregator=1 (soft, alpha-dim — do NOT hard-exclude).
+# Reddit requires the reddit_json transport/adapter (infocrawl §5.2).
+https://news.ycombinator.com
+https://lobste.rs
+https://www.techmeme.com
+https://www.producthunt.com
+https://www.reddit.com/r/startups
+https://www.reddit.com/r/venturecapital
+# --- added 2026-06-17: public-readable startup/founder community & aggregator
+#     entry points (posting may need login; threads readable without).
+https://www.indiehackers.com
+https://digg.com
+https://www.foundersbeta.com/startup-forum
+
+# --- 2026-06-17 expansion, pass 2 part B (verified live this session) ---
+https://dev.events/NA/US/CA/San_Francisco/tech
+
+
+# === 19. ENTERPRISE SAAS / DEV-TOOLS / INFRASTRUCTURE =====================
+# Company engineering/research blogs (widely-read, dense link-out) + infra/data/security startups.
+https://blog.cloudflare.com
+https://stripe.com/blog/engineering
+https://www.datadoghq.com/blog/engineering
+https://www.confluent.io/blog
+https://vercel.com/blog
+https://blog.sentry.io
+https://www.mongodb.com/blog/channel/engineering-blog
+https://www.snowflake.com/en/blog
+https://www.hashicorp.com/blog
+https://github.blog/engineering
+https://www.fivetran.com/blog
+https://www.twilio.com/en-us/blog
+https://www.getdbt.com/blog
+https://grafana.com/blog
+https://www.docker.com/blog
+https://tailscale.com/blog
+https://temporal.io/blog
+https://www.scylladb.com/blog
+https://www.cockroachlabs.com/blog
+https://www.figma.com/blog/engineering
+https://www.notion.com/blog/topic/eng
+https://supabase.com/blog
+https://www.wiz.io/blog
+https://snyk.io/blog
+https://blog.gitguardian.com
+https://stytch.com/blog
+https://slack.engineering
+
+
+# === 20. DEFENSE & GOVTECH / AMERICAN DYNAMISM ============================
+# The distinctly Bay-Area defense-tech / govtech thesis (Founders Fund / a16z American Dynamism).
+https://www.anduril.com/newsroom
+https://appliedintuition.com/blog
+https://www.skydio.com/blog
+https://shield.ai/newsroom
+https://vannevarlabs.com/blog
+https://blog.palantir.com
+https://www.saronic.com/newsroom
+https://www.castelion.com/news
+https://www.epirusinc.com/news
+https://www.astranis.com/newsroom
+https://hadrian.co/blog
+https://www.planet.com/pulse
+https://blog.skysafe.io
+https://breakingdefense.com
+https://defensescoop.com
+https://warontherocks.com
+https://www.twz.com
+https://www.nationaldefensemagazine.org
+https://p72.vc/defense-tech
+https://silentvc.com
+https://www.shieldcap.com
+https://www.govtech.com
+https://defenseacquisition.substack.com
+
+
+# === 21. TECH POLICY / REGULATION / ANTITRUST / THINK TANKS =================
+# Industry/business-facing tech-policy, antitrust & regulation coverage and
+# think tanks (not academic AI-safety). All publicly readable (some via
+# Cloudflare bot-challenge to automated fetchers; browser-readable confirmed).
+https://www.techpolicy.press
+https://itif.org
+https://techpolicyinstitute.org
+https://cset.georgetown.edu
+https://themarkup.org
+https://www.brookings.edu/topic/technology-innovation
+https://www.eff.org/issues
+https://cdt.org
+https://www.lawfaremedia.org/topic/artificial-intelligence
+https://www.thebignewsletter.com
+https://www.bigtechontrial.com
+https://pluralistic.net
+
+# --- 2026-06-17 expansion, pass 2 part B (verified live this session) ---
+https://www.aei.org/policy-areas/technology-and-innovation/
+https://datainnovation.org
+https://progresschamber.org
+https://www.openmarketsinstitute.org
+https://www.promarket.org
+https://www.rstreet.org/home/our-issues/technology-and-innovation/
+https://publicknowledge.org/competition-policy-and-antitrust-law/
+https://techoversight.org
+https://ainowinstitute.org
+https://techfreedom.org
+https://som.yale.edu/centers/thurman-arnold-project-at-yale
+
+
+# === 22. CONSUMER / SOCIAL / CREATOR ECONOMY / MARKETPLACES ===============
+# Consumer/social/creator-economy/marketplace companies, funds & analysts.
+https://maveron.com
+https://goodwatercap.com/insights
+https://lererhippeau.com
+https://m13.co
+https://footwork.vc
+https://imaginary.co
+https://lcatterton.com
+https://slow.co
+https://fjlabs.com
+https://chapterone.com
+https://kearnyjackson.com
+https://sugarcap.com
+https://shrug.vc
+https://hannahgrey.com
+https://sevensevensix.com
+https://usv.com
+https://news.patreon.com
+https://stockx.com
+https://blog.nextdoor.com
+https://faire.com/news
+https://newsroom.pinterest.com/company
+https://discord.com/newsroom
+https://liahaberman.substack.com
+https://linkinbio.news
+https://creatorspotlight.com
+https://kjlabuz.substack.com
+https://mbi-deepdives.com
+https://consumerstartups.substack.com
+https://eriktorenberg.substack.com
+https://drawingcapital.substack.com
+https://likeandsubscribenews.substack.com
+https://news.thepublishpress.com
+https://usermag.co
+https://garbageday.email
+https://marketplacepulse.com
+https://2pml.com
+https://afterschool.substack.com
+https://futuresocial.beehiiv.com
+https://sacra.com
+
+
+# === 23. GAMING / INTERACTIVE / AR-VR =====================================
+# Games & immersive-tech business: studios, gaming VCs, trade media & analysts.
+https://newsletter.gamediscover.co
+https://alineaanalytics.substack.com
+https://www.thegamebusiness.com
+https://www.gamefile.news
+https://naavik.co/digest
+https://investgame.net
+https://hushcrasher.com
+https://www.videogamesindustrymemo.com
+https://superjoost.substack.com
+https://mobilegamerbiz.substack.com
+https://gamedevreports.substack.com
+https://newsletter.hitpoints.co
+https://www.matthewball.co
+https://konvoy.vc
+https://bitkraft.vc
+https://www.gamesindustry.biz
+https://newzoo.com
+https://nikopartners.com
+https://ampereanalysis.com/reports
+https://www.drakestar.com/research
+https://www.pocketgamer.biz
+https://mcvuk.com
+https://www.gamedeveloper.com
+https://lancaric.substack.com
+https://gamedevrelay.substack.com
+https://www.marksargeant.com
+https://jasonschreier.substack.com
+https://opgamemarketing.substack.com
+https://sambarberie.substack.com
+https://www.deconstructoroffun.com
+https://www.gamemakers.com
+https://www.gamerefinery.com
+https://1upfund.com
+https://www.play.vc
+https://patron.fund
+https://www.transcend.fund
+https://galaxyinteractive.com
+https://griffingp.com/ggp-insights
+https://www.makersfund.com
+https://www.pushtotalk.gg
+https://mobiledevmemo.com
+https://www.thevrfund.com
+https://www.wxrfund.com
+https://gfrfund.com
+https://www.presencecap.com
+https://artilleryiq.com
+https://arinsider.co
+
+
+# === 24. CYBERSECURITY ====================================================
+# Security companies' research, security VCs, trade media & researcher blogs.
+https://forgepointcap.com
+https://cyberstarts.com
+https://www.1011vc.com
+https://www.ylventures.com
+https://www.nightdragon.com
+https://team8.vc
+https://www.allegiscyber.com
+https://www.returnonsecurity.com
+https://ventureinsecurity.net
+https://www.thecyberwhy.com
+https://www.resilientcyber.io
+https://stiennon.substack.com
+https://www.cybersecuritypulse.net
+https://www.detectionengineering.net
+https://www.detectionatscale.com
+https://cyberbuilders.substack.com
+https://cisotradecraft.substack.com
+https://franklyspeaking.substack.com
+https://blog.stackaware.com
+https://zendannyy.substack.com
+https://blog.ecapuano.com
+https://cloudsecurityguy.substack.com
+https://aphinia.substack.com
+https://blockthreat.com
+https://ransomwaresommelier.com
+https://www.vulnu.com
+https://blog.badsectorlabs.com
+https://this.weekinsecurity.com
+https://cyberweekly.substack.com
+https://thecybersecurityclub.beehiiv.com
+https://thisweekin4n6.com
+https://sourcesmethods.com
+https://www.infostealers.com
+https://apisecurity.io
+https://cloudseclist.com
+https://www.zerodayinitiative.com
+https://portswigger.net/research
+https://lock.cmpxchg8b.com
+https://www.troyhunt.com
+https://newsletter.danielmiessler.com
+https://blog.trailofbits.com
+https://www.zellic.io/blog
+https://spearbit.com
+https://cloud.google.com/blog/topics/threat-intelligence
+https://www.crowdstrike.com/en-us/blog
+https://www.group-ib.com/blog
+https://taosecurity.blogspot.com
+https://www.lastwatchdog.com
+https://securityaffairs.com
+https://gynvael.coldwind.pl
+https://www.cybersecuritydive.com
+https://www.nextgov.com/cybersecurity
+https://cyberscoop.com
+https://www.securityweek.com
+https://www.helpnetsecurity.com
+https://www.infosecurity-magazine.com
+https://www.scworld.com
+https://thecyberwire.com
+https://phrack.org
+https://labs.watchtowr.com
+https://projectdiscovery.io/blog
+https://samcurry.net
+https://databreaches.net
+
+
+# === 25. VERTICAL SAAS & SPECIFIC VERTICALS ===============================
+# Proptech / legaltech / edtech / insurtech / HR-work / logistics / retail specialists.
+https://metaprop.com
+https://www.fifthwall.com
+https://cambercreek.com
+https://www.navitascap.com
+https://ziggcap.com
+https://ninefour.vc
+https://shadow.vc
+https://buildingventures.com
+https://suffolktechnologies.com
+https://1984.vc
+https://labventures.co
+https://spark.jllt.com
+https://owlvc.com
+https://www.reachcapital.com
+https://gsv.ventures
+https://capria.vc
+https://www.aditventures.com
+https://iacapgroup.com
+https://corevc.com
+https://www.avantaventures.com
+https://www.expansionvc.com
+https://www.pivotinvestment.com
+https://www.brewerlane.com
+https://elefund.com
+https://www.acadianventures.com
+https://venture53.com
+https://dynamo.vc
+https://www.forerunnerventures.com
+https://brandedstrategic.com
+https://www.esqvest.com
+https://nextlawventures.vc
+https://legaltech.com
+https://www.artificiallawyer.com
+https://www.lawnext.com
+https://legaltechnology.com
+https://www.legaltechmonitor.com
+https://joshbersin.com
+https://hrexecutive.com
+https://hrtechfeed.com
+https://www.hr-brew.com
+https://www.freightwaves.com
+https://coverager.com
+https://insurtechdigital.com
+https://restauranttechnologynews.com
+https://theretailexec.com
+https://onedtech.philhillaa.com
+https://edtechbet.substack.com
+https://michaelbhorn.substack.com
+https://workforcefuturist.substack.com
+https://anitalettink.com
+https://thomasotter.substack.com
+https://directionallycorrectnews.substack.com
+https://nigelwalsh.substack.com
+https://cathyroberson.substack.com
+https://chainofsupply.substack.com
+https://amplifierlab.substack.com
+https://glennfelson.substack.com
+
+
+# === 26. DESIGN / CREATIVE TOOLS / NO-CODE / DEVREL / OSS (builder people-layer) ===
+# Individual design, DevRel, no-code & open-source-maintainer writing.
+https://stephaniewalter.design/blog
+https://sarasoueidan.com/blog
+https://maggieappleton.com
+https://blog.jim-nielsen.com
+https://una.im
+https://ethanmarcotte.com/wrote
+https://chriscoyier.net
+https://bram.us
+https://bell.bz
+https://dbushell.com/blog
+https://manuelmoreale.com
+https://blog.stephaniestimac.com
+https://zeldman.com
+https://chrbutler.com
+https://swiss-miss.com
+https://interconnected.org
+https://nathanacurtis.substack.com
+https://tessakriesel.com
+https://maxkatz.net
+https://frenck.dev
+https://addyosmani.com/blog
+https://ahmadawais.com
+https://kentcdodds.com/blog
+https://robinwieruch.de/blog
+https://taniarascia.com
+https://flaviocopes.com
+https://wesbos.com/blog
+https://khalilstemmler.com
+https://davidwalsh.name
+https://valentinog.com/blog
+https://nocodelife.com
+https://samdickie.me/writing
+https://femke.design/newsletter
+https://samanthaming.com
+
+
+# === 27. REGIONAL / INTERNATIONAL TECH ECOSYSTEMS =========================
+# Regional startup media, funds & communities feeding the global/Bay ecosystem.
+https://inc42.com
+https://yourstory.com
+https://entrackr.com
+https://tice.news
+https://indianstartupnews.com
+https://the-ken.com
+https://blume.vc
+https://a91partners.com
+https://stellarisvp.com
+https://dealstreetasia.com
+https://technode.global
+https://asiatechdaily.com
+https://startupnewsasia.com
+https://asia.nikkei.com/business/startups
+https://contentgrip.com
+https://kr-asia.com
+https://jungle.vc
+https://monkshill.com
+https://openspacecapital.com
+https://acv.vc
+https://contxto.com/en
+https://latamlist.com
+https://lavca.org/news
+https://latitud.com/blog
+https://refreshmiami.com
+https://juliadeluca.substack.com
+https://kaszek.com
+https://monashees.com
+https://hi.vc
+https://atlantico.vc
+https://distrito.me
+https://techcabal.com
+https://techpoint.africa
+https://disruptafrica.com
+https://techinafrica.com
+https://weetracker.com
+https://thecondia.com
+https://startup.africa
+https://startupgraveyard.africa
+https://launchbaseafrica.com
+https://followict.news
+https://partechpartners.com
+https://norrsken22.com
+https://tlcomcapital.com
+https://techround.co.uk
+https://uktechnews.info
+https://vestbee.com
+https://alexandre.substack.com
+https://wamda.com
+https://menabytes.com
+https://fwdstart.me
+https://technode.com
+https://pandaily.com
+https://techbuzzchina.com
+https://caixinglobal.com/business-and-tech
+https://deeptech.vc
+https://techfundingnews.com
+https://seedtable.com
+https://magnitt.com
+https://e27.co
+
+
+# === 28. CORPORATE VC + ANGEL GROUPS / SYNDICATES + UNIVERSITY ENTREPRENEURSHIP ===
+# CVC arms that publish, angel networks/syndicates, university startup centers.
+https://salesforceventures.com/perspectives
+https://m12.vc/news
+https://qualcommventures.com/insights
+https://samsungnext.com/blog
+https://comcastventures.com/news
+https://delltechnologiescapital.com/resources
+https://www.hitachi-ventures.com
+https://bmwiventures.com
+https://bosch.ventures
+https://toyota.ventures
+https://sky-vc.com
+https://ventures.workday.com
+https://ventures.hsbc.com/ventures
+https://contrary.com
+https://tcaventuregroup.com
+https://goldenseeds.com/news
+https://newyorkangels.com/blog
+https://bandangels.com
+https://sandhillangels.com/portfolio
+https://pasadenaangels.com
+https://allianceofangels.com
+https://hpa.vc
+https://launchpadventuregroup.com
+https://pipelineangels.org/featurednews
+https://houstonangelnetwork.org
+https://entrepreneurship.wharton.upenn.edu
+https://innovationlabs.harvard.edu/stories
+https://scet.berkeley.edu
+https://stvp.stanford.edu/ecorner
+https://www.freeventures.org
+https://blog.dormroomfund.com
+https://entrepreneurship.mit.edu/blog
+https://www.gsb.stanford.edu/experience/about/centers-institutes/ces
+https://nventures.ai
+https://intelcapital.com
+https://gaingels.com
+https://zli.umich.edu/blog
+
+
+# === UNVERIFIED — real, agent-verified earlier, but my curl+WebFetch were blocked
+#   at the TLS/connection layer from this host THIS session (Substack/Cloudflare TLS
+#   fingerprinting, datacenter-IP blocks, or self-signed certs). Re-check from an open
+#   network/browser before committing; almost certainly live. ============================
+# https://thebarefootvc.com
+# https://rachelbythebay.com/w
+# https://nadiaeghbal.com
+# https://underfitted.svpino.com
+# https://matthuang.com
+# https://joelmonegro.com
+# https://newsletter.thedailygwei.io
+# https://asimov.press
+# https://asianometry.com
+# https://fabricatedknowledge.com
+# https://www.eetimes.com
+# https://taoofmac.com
+# https://fundament.design
+# https://news.aakashg.com
+# https://cummulative.io
+# https://nocodery.com
+# https://visualdevco.com
+# https://unileverventures.com
+# https://roughdraft.vc
+# https://keiretsuforum.com
+# https://appeconomyinsights.com
+# https://wip.co
+# https://midstage.org/podcast
+# https://jasonball.com
+# https://www.fintechfutures.com
+# https://www.seventures.com
+
+
+# =============================================================================
+# CHANGELOG  (first expansion pass — 2026-06-17)
+# =============================================================================
+# Method: 13 parallel web-search + fetch agents, one per section-cluster, aimed at
+#   the gaps (thin/absent clusters) rather than the already-saturated tier-1 VCs.
+#   Discovery was hub/blogroll-harvesting + live fetch, NOT recall-from-memory.
+#   The main thread then deduped by canonical host+path against the existing list,
+#   one-canonical-per-domain, and ran a consolidated liveness gate (curl, browser
+#   UA, follow-redirects) over every candidate — agent self-reports were only a
+#   prefilter. Triage: 200 keep; 3xx canonicalized to final; 403/429/202 = live
+#   bot-block, kept; true 404/dead dropped; TLS/conn-blocked -> UNVERIFIED block.
+#
+#   475 verified NEW hosts added; 12 parked in the UNVERIFIED block above.
+#   ~248 -> ~750 active URLs. Long-tail-weighted (personal/operator/engineer blogs,
+#   micro-funds, niche substacks, subsector firms) per the dual-mandate.
+#
+# NEW SUBSECTIONS / SECTIONS opened this pass:
+#   6b  LP / fund-of-funds / secondaries / emerging-manager platforms
+#   15b robotics / space / semiconductors & hardware
+#   19  enterprise SaaS / dev-tools / infrastructure (eng & research blogs)
+#   20  defense & govtech / American Dynamism
+#   17/18 expanded + 21 (tech policy / antitrust / think tanks) added in-line.
+#
+# CANONICAL FIXES applied during verification:
+#   greycroft.com/perspectives (404) -> www.greycroft.com (root)
+#   meritechcapital.com/blog (->substack) -> www.meritechcapital.com (firm+comps)
+#   sightlineclimate.com -> www.currence.ai (Sightline Climate rebranded to Currence)
+#   binance.com -> www.binance.com (canonical host)
+#   kaiko.com/research (404) and atoneventures.com (dead) -> DROPPED.
+#
+# NOTE: section 21 (and the §17/§18 expansion) were written into this file directly
+#   by the people-trackers research agent; all of its 27 entries were re-checked
+#   live by the main thread and confirmed (200, or known bot-blocked 403/429).
+# =============================================================================
+
+
+# =============================================================================
+# CHANGELOG  (second expansion pass — 2026-06-17)
+# =============================================================================
+# Method: same as pass 1 — parallel web-search + fetch agents, then a main-thread
+#   curl liveness gate (browser UA, follow-redirects) over every candidate, dedup
+#   by canonical host+path against BOTH seeds_bay_area_tech.txt and
+#   removed_urls_bay_area_tech.txt, one-canonical-per-domain.
+#
+#   596 verified NEW hosts added this pass (420 part A + 176 part B; 13 clusters).
+#   ~1346 active URLs total after pass 2.
+#
+# NEW SECTIONS opened (whole new verticals/people-layers):
+#   22 consumer / social / creator-economy / marketplaces
+#   23 gaming / interactive / AR-VR
+#   24 cybersecurity (dedicated)
+#   25 vertical SaaS (proptech/legal/ed/insur/HR/logistics/retail)
+#   26 design / creative tools / no-code / DevRel / OSS (builder people-layer)
+#   27 regional / international tech ecosystems (India/SEA/LatAm/Africa/EU/MENA/China)
+#   28 corporate VC + angel groups/syndicates + university entrepreneurship
+#   plus round-2 deepening of §1 trade media, §2 newsletters, §7 investor blogs,
+#   §8 founder/eng blogs, §10 events, §11 AI, §13-15b verticals, §16 podcasts,
+#   §18 forums, §21 tech policy.
+#
+# CANONICAL FIXES this pass: ben3d.ca/blog->ben3d.ca; danpalmer.me/posts->danpalmer.me;
+#   hitachi-ventures.com/news->www.hitachi-ventures.com; newsletter.blockthreat.io->
+#   blockthreat.com; vulnu.mattjay.com->www.vulnu.com; blog.projectdiscovery.io->
+#   projectdiscovery.io/blog; saasletter.com PROMOTED from UNVERIFIED (needs www).
+#   Dropped/parked unfixable: taoofmac.com (404 to bots) -> UNVERIFIED.
+#
+# PART B (folded in): the 5 clusters interrupted mid-run during part A were
+#   re-run in the background and merged here — §22 consumer/social (39), §11 AI
+#   round 2 (47), §7 investor blogs round 2 (13), §13-15b verticals round 2 (57),
+#   §16/18/10/21 podcasts/forums/events/policy round 2 (20). All curl-verified;
+#   cross-deduped against part A and each other.
+#
+# CANONICAL FIXES (part B): blockthreat / vulnu / projectdiscovery as above;
+#   dertaskforce.com needs www; ventureatlanta/aei/openmarkets/promarket need www.
+#   TLS/conn-blocked this session -> UNVERIFIED block: appeconomyinsights.com, wip.co,
+#   midstage.org, jasonball.com, fintechfutures.com, seventures.com.
+# =============================================================================
+
+
+# =============================================================================
+# EXCLUDED — do NOT add to a commercial crawl without docs/licensing.md:
+#   - https://www.linkedin.com/...        (ToS; primary personnel data, hard block)
+#   - https://x.com / twitter.com/...     (ToS; credentialed; infocrawl twitter adapter)
+#   - https://www.zhihu.com/...           (credentialed; infocrawl zhihu adapter)
+#   - The Information / paywalled body text beyond headlines (license required)
+#   These are the highest-signal "personnel" sources AND the highest legal risk.
+#   They are exactly the [DECIDE] in business_model.md §6 — resolve licensing first.
+# =============================================================================

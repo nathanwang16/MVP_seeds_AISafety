@@ -1,0 +1,214 @@
+# =============================================================================
+# REMOVED / DO-NOT-RE-ADD URLS  (blocklist for seeds_bay_area_tech.txt)
+# Vertical: Bay Area Tech Leadership / Investor / High-Profile-Personnel Landscape
+# =============================================================================
+# Purpose: URLs deliberately removed from, or rejected for, seeds_bay_area_tech.txt.
+# A future curation pass should dedupe candidate URLs against THIS file too, not
+# just the active list, so removed entries are never silently reintroduced.
+#
+# Format: one URL/host per line; '#' lines are comments/section headers.
+# Two tiers:
+#   HARD  — never re-add (dead, parked, moved, paywalled, cross-dup, off-scope).
+#   SOFT  — excluded for now but may qualify later (a dormant blog that resumes,
+#           a thin firm site that starts publishing). Re-evaluate, don't auto-add.
+# Origin: drops from the 2026-06-17 first expansion pass (13 research agents +
+#   main-thread liveness gate). See the CHANGELOG in seeds_bay_area_tech.txt.
+# =============================================================================
+
+
+# ---------------------------------------------------------------------
+# HARD — DEAD / PARKED / NXDOMAIN (do not re-add)
+# ---------------------------------------------------------------------
+https://atone.vc
+https://atoneventures.com
+https://shasta.vc
+https://amplomanagement.com
+https://topt.com
+https://robotventures.com
+https://kaiko.com/research
+
+
+# ---------------------------------------------------------------------
+# HARD — MOVED / SUPERSEDED (canonical kept in the active list is noted)
+#   left  = dropped URL ; right (comment) = the canonical entry that replaced it
+# ---------------------------------------------------------------------
+https://sightlineclimate.com
+# -> kept: https://www.currence.ai  (Sightline Climate rebranded to Currence)
+https://glassnode.com/insights
+# -> kept: https://research.glassnode.com
+https://nextviewventures.com
+# -> kept: https://nextview.vc/blog
+https://costanoavc.com
+# -> kept: https://costanoa.vc/perspectives
+https://weathergage.com
+# -> kept: https://www.weathergagecapital.com/news-insights
+https://decile.group
+# -> kept: https://decilegroup.com/articles
+https://ggvc.com
+# -> kept: https://notablecap.com/content  (Notable Capital = GGV's US successor)
+https://powerhouse.fund
+# -> kept: https://powerhouse-ventures.co
+https://s2gventures.com
+# -> kept: https://s2ginvestments.com
+https://spacevc.co
+# -> kept: https://spacevc.com
+https://lennyspodcast.com
+# -> kept: https://www.lennysnewsletter.com/podcast
+
+
+# ---------------------------------------------------------------------
+# HARD — CROSS-DUPLICATE / SAME ENTITY (canonical kept; do not re-add the alias)
+# ---------------------------------------------------------------------
+https://huggingface.co/papers
+# -> kept: https://huggingface.co/blog
+https://sebastianraschka.com/blog
+# -> kept: https://magazine.sebastianraschka.com
+https://thegradientpub.substack.com
+# -> kept: https://thegradient.pub
+https://flashbots.net
+# -> kept: https://writings.flashbots.net
+https://speedrun.substack.com
+# -> kept: https://speedrun.a16z.com  (same a16z Speedrun entity)
+
+
+# ---------------------------------------------------------------------
+# HARD — PAYWALLED / LOGIN-WALLED (violates the open/publicly-published rule)
+# ---------------------------------------------------------------------
+https://delphidigital.io
+https://www.biocentury.com
+https://carta.com/data
+https://www.harrisonmetal.com/library
+https://kerman.substack.com
+
+
+# ---------------------------------------------------------------------
+# HARD — OFF-VERTICAL / OFF-SCOPE (not the tech/VC/founder people-landscape)
+#   diversified mega-PE & generic asset managers active only as crossovers,
+#   generic-business / consumer-gadget media, defunct/redirecting sites.
+# ---------------------------------------------------------------------
+https://www.kkr.com
+https://www.tpg.com
+https://www.warburgpincus.com
+https://www.eofire.com
+https://nakamoto.com
+https://moxie.org
+https://www.adept.ai
+https://aiengineer.com
+https://www.theblockcrunch.com
+
+
+# ---------------------------------------------------------------------
+# HARD — TOS / CREDENTIALED (mirror of the EXCLUDED block; never crawl commercially
+#   without a docs/licensing.md determination — primary personnel data, high risk)
+# ---------------------------------------------------------------------
+# https://www.linkedin.com/...
+# https://x.com/...   (twitter.com)
+# https://www.zhihu.com/...
+# https://www.theinformation.com/... (paywalled body text beyond public headlines)
+# https://www.crunchbase.com/... (Pro/login data)   [news.crunchbase.com headlines OK]
+# https://pitchbook.com/... (data behind login)     [pitchbook.com/news headlines OK]
+
+
+# ---------------------------------------------------------------------
+# SOFT — STALE / DORMANT real people (dropped for >18mo inactivity in pass 1;
+#   re-add if the author resumes regular posting)
+# ---------------------------------------------------------------------
+https://lisnewsletter.com
+# Li Jin (last ~2024-06)
+https://davidgcohen.com
+# David Cohen, Techstars (last ~2024-10)
+https://sacks.substack.com
+# David Sacks (last ~2024-10)
+https://informationarbitrage.com
+# Roger Ehrenberg (dormant since ~2016)
+https://jessfraz.com
+# Jessie Frazelle (last ~2021)
+https://without.boats
+# withoutboats / Rust (last ~2024)
+https://thume.ca
+# Tristan Hume (last ~2023)
+
+
+# ---------------------------------------------------------------------
+# SOFT — HOMEPAGE-ONLY / NO LINK-DENSITY (real firms, but the site is a thin
+#   SPA/landing with no /blog/research frontier; re-add if they start publishing)
+# ---------------------------------------------------------------------
+https://www.boxgroup.com
+https://www.freestyle.vc
+https://www.haystack.vc
+
+
+# =============================================================================
+# PASS 2 DROPS (2026-06-17) — rejects from the second expansion pass.
+#   (Sibling-dups kept elsewhere in the active list, and real AI/vertical
+#    companies merely *capped* to avoid over-listing, are NOT blocklisted here.)
+# =============================================================================
+
+# ---------------------------------------------------------------------
+# HARD — DEAD / NXDOMAIN / PARKED / 404
+# ---------------------------------------------------------------------
+https://patron.xyz
+https://animalcapital.co
+https://munichreventures.com
+https://revtech.vc
+https://ph-associates.com
+https://tmtbreakout.com
+https://cuppa.io
+https://dothingsthatdontscale.com
+https://azhenley.net
+https://2ality.com
+
+# ---------------------------------------------------------------------
+# HARD — MOVED / REDIRECT-DUP (canonical kept in active list)
+# ---------------------------------------------------------------------
+https://calacanis.com
+# -> redirects to a Linktree; no crawlable surface
+https://100daysofnocode.com
+# -> redirects to an unrelated AI-training site
+https://overlooked.dev
+# -> kept: https://alexandre.substack.com
+https://en.36kr.com
+# -> kept: https://kr-asia.com (36kr's English outlet)
+https://condia.co
+https://benjamindada.com
+# -> both kept as: https://thecondia.com
+https://nat.io
+# -> kept: https://nat.org (same person, Nat Friedman)
+
+# ---------------------------------------------------------------------
+# HARD — PAYWALL / LOGIN-WALLED
+# ---------------------------------------------------------------------
+https://smallbets.com
+
+# ---------------------------------------------------------------------
+# HARD — OFF-VERTICAL / OFF-SCOPE (generic news, vendor blogs, spam, non-tech)
+# ---------------------------------------------------------------------
+https://www.moneycontrol.com
+https://36kr.com
+https://nrev.ai
+https://secretsofprivacy.com
+https://luhhu.com
+https://bizwarriors.com
+https://www.frontline.vc
+https://connectventures.co
+https://roadtovr.com
+
+# ---------------------------------------------------------------------
+# SOFT — DORMANT / THIN / OFF-CLUSTER (real, but excluded for now; revisit)
+# ---------------------------------------------------------------------
+https://christophjanz.blogspot.com
+https://pawel.ch
+https://freddestin.com
+https://brightball.com
+https://craigkerstiens.com
+https://feross.org
+https://daveceddia.com
+https://aiproductcraft.com
+https://the-founders-corner.com
+https://daringfireball.net
+https://danwang.co
+https://nintil.com
+https://neal.fun
+https://dynomight.net
+https://thirdway.org
+https://www.mercatus.org

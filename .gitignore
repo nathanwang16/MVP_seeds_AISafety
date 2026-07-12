@@ -1,0 +1,8 @@
+.DS_Store
+._*
+*.bak
+*.bak.*
+_*
+.tmp_*
+AGENTS.md
+CLAUDE.md

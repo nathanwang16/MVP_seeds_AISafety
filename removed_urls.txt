@@ -1,0 +1,191 @@
+# =====================================================================
+# REMOVED / DO-NOT-RE-ADD URLS  (blocklist for the AI-safety seed list)
+# =====================================================================
+# Purpose: URLs deliberately removed from or rejected for ai_safety_seeds.txt.
+# A future curation pass should dedupe candidate URLs against THIS file too,
+# not just the active list, so removed entries are never reintroduced.
+# Format: one URL per line; '#' lines are comments/section headers.
+#
+# ---------------------------------------------------------------------
+# A. CROSS-FORUM DUPLICATES (removed 2026-06-14, twenty-seventh pass)
+#    Alignment Forum auto-crossposts to LessWrong, so these AF pages are a
+#    strict subset of the kept lesswrong.com equivalent. Do NOT re-add the
+#    AF copy; the LW page is the canonical entry.
+# ---------------------------------------------------------------------
+#
+# AF user profiles (LW profile kept):
+https://www.alignmentforum.org/users/abramdemski
+https://www.alignmentforum.org/users/adele-lopez
+https://www.alignmentforum.org/users/ajeya-cotra
+https://www.alignmentforum.org/users/alex-mallen
+https://www.alignmentforum.org/users/beth-barnes
+https://www.alignmentforum.org/users/buck
+https://www.alignmentforum.org/users/callummcdougall
+https://www.alignmentforum.org/users/daniel-kokotajlo
+https://www.alignmentforum.org/users/davidad
+https://www.alignmentforum.org/users/elifland
+https://www.alignmentforum.org/users/evhub
+https://www.alignmentforum.org/users/geoffrey-irving
+https://www.alignmentforum.org/users/jacob_hilton
+https://www.alignmentforum.org/users/jan_kulveit
+https://www.alignmentforum.org/users/janleike
+https://www.alignmentforum.org/users/janus-1
+https://www.alignmentforum.org/users/joe-carlsmith
+https://www.alignmentforum.org/users/johnswentworth
+https://www.alignmentforum.org/users/lauro-langosco
+https://www.alignmentforum.org/users/lawrencec
+https://www.alignmentforum.org/users/leogao
+https://www.alignmentforum.org/users/michaelcohen
+https://www.alignmentforum.org/users/mikita-balesni
+https://www.alignmentforum.org/users/nora_ammann
+https://www.alignmentforum.org/users/paul-colognese
+https://www.alignmentforum.org/users/paulfchristiano
+https://www.alignmentforum.org/users/raymond-douglas
+https://www.alignmentforum.org/users/rogergrosse
+https://www.alignmentforum.org/users/rohin-shah
+https://www.alignmentforum.org/users/ryan_greenblatt
+https://www.alignmentforum.org/users/scott-garrabrant
+https://www.alignmentforum.org/users/tamsin-leake
+https://www.alignmentforum.org/users/teun-van-der-weij
+https://www.alignmentforum.org/users/turntrout
+https://www.alignmentforum.org/users/vanessa-kosoy
+https://www.alignmentforum.org/users/vlad-mikulik
+https://www.alignmentforum.org/users/zac-hatfield-dodds
+#
+# AF topic tags (LW tag kept):
+https://www.alignmentforum.org/tag/ai-control
+https://www.alignmentforum.org/tag/automating-alignment
+https://www.alignmentforum.org/tag/corrigibility
+https://www.alignmentforum.org/tag/deceptive-alignment
+https://www.alignmentforum.org/tag/eliciting-latent-knowledge
+https://www.alignmentforum.org/tag/factored-cognition
+https://www.alignmentforum.org/tag/inner-alignment
+https://www.alignmentforum.org/tag/interpretability-ml-and-ai
+https://www.alignmentforum.org/tag/iterated-amplification
+https://www.alignmentforum.org/tag/mesa-optimization
+https://www.alignmentforum.org/tag/reward-hacking
+https://www.alignmentforum.org/tag/rlhf
+https://www.alignmentforum.org/tag/scalable-oversight
+https://www.alignmentforum.org/tag/scaling-laws
+https://www.alignmentforum.org/tag/shard-theory
+https://www.alignmentforum.org/tag/singular-learning-theory
+https://www.alignmentforum.org/tag/sycophancy
+https://www.alignmentforum.org/tag/value-learning
+#
+# ---------------------------------------------------------------------
+# B. OFF-SCOPE / NON-QUALIFYING (rejected; do NOT re-add)
+#    Verified not to meet the relevance/quality bar. Reason after each.
+# ---------------------------------------------------------------------
+#
+# Dev tooling / products mis-pitched as safety research:
+https://luthien.cc
+https://luthienresearch.org
+https://virtueai.com
+https://tilderesearch.com
+https://sensity.ai
+# luthien.cc/luthienresearch.org = developer tooling for Claude Code (off-scope);
+# virtueai.com = enterprise product platform; tilderesearch.com = primarily a
+# capabilities lab; sensity.ai = deepfake threat-intel vendor, product>research.
+#
+# Org defunct / suspended:
+https://www.centeraipolicy.org
+# Center for AI Policy suspended most operations ~May 2025; low ongoing frontier.
+#
+# Logistics / networking / no substantive published content:
+https://aisafetyanz.com.au
+https://enais.co
+https://constellation.org
+https://oaisi.org
+https://aisafety.tokyo
+https://caish.org
+https://sus.cat
+https://aisafety.ae
+https://linch.substack.com
+#
+# Thin / off-topic / general-leaderboard pages:
+https://hal.cs.princeton.edu
+https://classes.cornell.edu/browse/roster/FA25/class/CS/5434
+https://www.lesswrong.com/tag/multi-agent-safety
+https://www.lesswrong.com/tag/mechanism-design
+https://www.lesswrong.com/tag/gradient-descent
+# hal = general agentic leaderboard (only partly safety); Cornell CS5434 = bare
+# catalog stub; the three LW tags = stub/off-topic/too-thin.
+#
+# ---------------------------------------------------------------------
+# C. DEAD / PARKED / UNVERIFIABLE  (re-verify live BEFORE re-adding)
+#    May resolve later; do not add on a stale prior unless re-fetched OK.
+# ---------------------------------------------------------------------
+#
+# Dead or parked domains:
+https://lasr-lab.org
+https://lasr.co.uk
+https://getreal.com
+https://gabriel-weil.com
+https://www.lawyershub.org/AI-Policy-Lab
+# (note: getrealsecurity.com is the live, kept entry — getreal.com is parked.)
+#
+# JS-only shells returning no fetchable body (real orgs; need a render-capable fetch):
+https://beijing-aisi.ac.cn
+https://ai-development-and-safety-network.cn
+https://agile-index.ai
+#
+# Real but bot/crawler-blocked (403) or unverifiable; handle with care:
+https://openai.com/index/introducing-superalignment
+# (manifund.org removed from this list — re-verified live in 32nd pass, promoted to §9)
+#
+# Forum tag/topic slugs that 404'd when checked (concept real; slug may differ —
+# re-verify the exact slug before adding):
+https://www.alignmentforum.org/tag/superalignment
+https://www.alignmentforum.org/tag/automated-alignment-research
+https://www.alignmentforum.org/tag/reward-modeling
+https://forum.effectivealtruism.org/topics/digital-minds
+# (lesswrong.com/tag/specification-gaming and /tag/weak-to-strong-generalization
+#  removed — promoted to active in 32nd pass; confirmed real via web search)
+#
+# AF tag slugs confirmed hard-404 in 33rd pass (tried alternate forms — all dead):
+https://www.alignmentforum.org/tag/superalignment
+https://www.alignmentforum.org/tag/automated-alignment-research
+https://www.alignmentforum.org/tag/reward-modeling
+# superalignment: no such AF tag; topic covered by ai-assisted-alignment (now §20).
+# automated-alignment-research: replaced by live slug ai-assisted-alignment (§20).
+# reward-modeling: tried reward-model, scalable-reward-modeling — all 404; topic
+#   covered by outer-alignment + rlhf already in list.
+#
+# Dead / wrong URLs confirmed in 32nd pass:
+https://www.aisafety.indiaai.gov.in/
+# aisafety.indiaai.gov.in — subdomain ECONNREFUSED; no standalone India AISI
+# subdomain deployed as of June 2026; indiaai.gov.in already seeded in §41.
+https://impactrio.org/
+# impactrio.org — ECONNREFUSED; ImpactRIO is a real org (first AI safety group
+# in Brazil, founded July 2023) but root domain not deployed; aisafetybrazil.org
+# already covers Brazil.
+#
+# ---------------------------------------------------------------------
+# D. REMOVED IN VERIFICATION PASS (2026-06-14 — full liveness + relevance audit)
+#    All 971 URLs liveness-checked (HTTP) + relevance-graded; 12 dead/moved
+#    URLs fixed in place, these 4 removed. Reasons after each.
+# ---------------------------------------------------------------------
+#
+# Redundant — redirect to an already-seeded entry:
+https://aisafety.world/
+https://aisafetyfundamentals.com/
+# aisafety.world now 301-redirects to aisafety.com's landscape map (already
+# seeded as aisafety.com/map). aisafetyfundamentals.com now 301-redirects to
+# bluedot.org (already seeded as bluedot.org/courses) — AISF rebranded to BlueDot
+# and the domain hosts no distinct content.
+#
+# Dead forum tag slugs whose topic is already covered by a live seed:
+https://www.alignmentforum.org/tag/model-organisms-of-misalignment
+https://www.alignmentforum.org/tag/goal-misgeneralization
+# Both 404 on AF/LW/GreaterWrong (no such tag slug exists). model-organisms ⊂
+# the live lesswrong.com/tag/deceptive-alignment (§12); goal-misgeneralization ⊂
+# the live lesswrong.com/tag/inner-alignment (§18). Removed to avoid dead links;
+# topics remain covered.
+#
+# Dormant/empty publication that redirects off its own subdomain to a bare
+# substack.com profile (project anti-pattern — see linch.substack.com above):
+https://ailawpolicy.substack.com/
+# "Trials & Errors" (Peter Henderson, Princeton Polaris Lab). 302-redirects to
+# substack.com/@ailawpolicy; WebFetch shows no post titles/dates and the RSS feed
+# returns empty item titles + no pubDates = no published content. Real author,
+# but the subdomain no longer serves a substantive publication. Low link-out.

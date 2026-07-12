@@ -1,0 +1,3561 @@
+# =====================================================================
+# AI SAFETY LANDSCAPE ATLAS — CRAWL SEED URLS
+# =====================================================================
+# Format: one URL per line. Lines beginning with '#' are comments.
+#   No inline comments on URL lines — keep them clean so any naive
+#   parser ignores only the '#'-prefixed lines.
+#
+# Purpose: open the crawl frontier across the full AI-safety field and
+#   all subfields per CLAUDE.md taxonomy §§1-42. Seeds are entry
+#   points; the crawler expands BFS/DFS outward from these.
+#
+# Curated: 2026-06-13. Full-breadth scope: technical alignment,
+#   interpretability, evals, control, robustness, agent foundations,
+#   security/misuse, governance, forecasting, existential risk, ethics/
+#   society, digital minds, advocacy, field-building, and the long tail.
+#   Mix of dense hubs + distant small-web primary sources.
+#
+# SEEDING STRATEGY (read before editing):
+#   - Forums are seeded at AI-SCOPED entry points (tags/topics), NOT
+#     bare roots, so the frontier stays on-topic.
+#   - Org lines point at /research, /publications, or /blog where
+#     denser link-out exists; root otherwise.
+#   - arXiv is reached mainly via citation/link-following from org +
+#     forum + blog pages; only a few curated entry points are seeded
+#     directly (§6) because raw arXiv listings are too broad.
+#   - Pure logistics orgs (coworking, job boards, bare grant portals)
+#     are largely omitted: low literature value for a research atlas.
+#   - DEDUP: Alignment Forum auto-crossposts to LessWrong, so AF /users/ and
+#     /tag/ pages are subsets of their LW twins — seed only ONE per pair (LW).
+#   - BEFORE ADDING any URL, check it against removed_urls.txt (the
+#     do-not-re-add blocklist) as well as the active list below.
+
+
+# =====================================================================
+# A — HUBS, INDEXES & INFRASTRUCTURE
+# =====================================================================
+
+# § 1  HUBS / AGGREGATORS / DATABASES / LIVING MAPS
+# =====================================================================
+https://aisafety.com/map
+https://aisafety.com/communities
+https://aisafety.com/media-channels
+https://aisafety.info/
+https://airisk.mit.edu/
+https://aiwatch.issarice.com/
+https://theguardrail.net/
+https://www.airiskexplorer.com/
+https://ai-plans.com/
+https://www.aisafetysupport.org/
+https://alignment.dev/
+https://theaidigest.org/
+https://www.lesswrong.com/tag/ai
+https://www.alignmentforum.org/
+https://www.lightconeinfrastructure.com/
+https://aisafety.davidveksler.com/
+https://github.com/Giskard-AI/awesome-ai-safety
+https://github.com/awesomelistsio/awesome-ai-safety-alignment
+https://futureoflife.org/ai-safety-index-winter-2025/
+https://agora.eto.tech/
+https://aiagentindex.mit.edu/
+https://www.aigl.blog/
+https://shallowreview.ai
+
+# § 2  DISCUSSION FORUMS  (AI-scoped entry points — not bare roots)
+# =====================================================================
+https://www.lesswrong.com/tag/ai-risk
+https://www.lesswrong.com/tag/interpretability-ml-and-ai
+https://www.lesswrong.com/tag/ai-control
+https://www.lesswrong.com/tag/agent-foundations
+https://www.lesswrong.com/tag/ai-governance
+https://www.lesswrong.com/tag/ai-alignment-fieldbuilding
+https://www.lesswrong.com/tag/scalable-oversight
+https://www.lesswrong.com/tag/artificial-general-intelligence
+https://www.lesswrong.com/tag/ai-rights-welfare
+https://www.lesswrong.com/tag/ai-debate
+https://forum.effectivealtruism.org/topics/ai-safety
+https://forum.effectivealtruism.org/topics/ai-governance
+https://forum.effectivealtruism.org/topics/existential-risk
+https://www.alignmentforum.org/tag/research-agendas
+https://www.lesswrong.com/tag/alignment-tax
+https://www.lesswrong.com/tag/value-extrapolation
+https://www.lesswrong.com/tag/instrumental-convergence
+https://forum.effectivealtruism.org/topics/ai-risk
+https://forum.effectivealtruism.org/topics/biosecurity
+https://forum.effectivealtruism.org/topics/forecasting
+
+# § 3  NEWSLETTERS & ANALYSIS
+# =====================================================================
+https://jack-clark.net/
+https://www.transformernews.ai/
+https://newsletter.safe.ai/
+https://newsletter.mlsafety.org/
+https://aipolicyinsights.substack.com/
+https://chinai.substack.com/
+https://www.chinatalk.media/
+https://aisafetychina.substack.com/
+https://aisafetyfrontier.substack.com/
+https://www.aipolicybulletin.org/
+https://www.ai-frontiers.org/
+https://newsletter.for-all.dev/
+https://www.normaltech.ai/
+https://www.understandingai.org/
+https://alignment.substack.com/
+https://clear-eyed.ai/
+https://brief.montrealethics.ai/
+https://artificialintelligenceact.substack.com/
+https://futurematters.substack.com/
+https://aipolicyus.substack.com/
+https://gcrpolicy.substack.com/
+https://aiglobalgovernance.substack.com/
+https://hightechir.substack.com/
+https://europeanai.substack.com/
+https://www.navigatingrisks.ai/
+https://www.luizasnewsletter.com/
+https://ailabwatch.substack.com/
+https://garymarcus.substack.com/
+https://www.hyperdimensional.co/
+https://oliverpatel.substack.com/
+https://jonasfreund.substack.com/
+https://aisafetypapers.substack.com/
+https://epochai.substack.com/
+https://aievaluation.substack.com/
+https://safeai.news/
+https://aisafetysouthafrica.substack.com/
+https://effisciences.substack.com/
+https://cesiafr.substack.com/
+https://legrandcontinent.eu/fr/
+https://alisarmustafa.substack.com
+https://www.aipolicyperspectives.com
+https://www.statecraft.pub
+
+# § 4  EDUCATION / CURRICULA / READING LISTS
+# =====================================================================
+https://bluedot.org/courses
+https://www.arena.education/
+https://www.aisafetybook.com/
+https://aisafety.dance/
+https://www.aisafety.com/self-study
+https://lensacademy.org/
+https://www.whiteboxresearch.org/
+https://80000hours.org/articles/11-essential-resources-ai-risk/
+https://ai-safety-atlas.com/
+https://course.mlsafety.org/
+https://vkrakovna.wordpress.com/ai-safety-resources/
+https://web.stanford.edu/class/cs120/
+https://web.stanford.edu/class/sts14/index.html
+https://stanfordaiethics.github.io/
+https://boazbk.github.io/mltheoryseminar/
+https://sites.google.com/view/cos598aisafety/
+https://xrisk.uchicago.edu/ai-safety-fundamentals/
+https://aegai.nd.edu/the-course/readings/
+https://aialignment.mit.edu/aisf/
+https://www.aisig.org/courses
+https://cs521.stanford.edu
+https://sfu-tai.github.io/tdl-spring-2025
+https://uchicago-llm-course.github.io
+https://lionellevine.github.io/MAIS
+https://rdi.berkeley.edu/understanding_llms/s24
+https://robreich.people.stanford.edu/files/ai-gov-syllabus.pdf
+https://robots.ox.ac.uk/~fazl/aisaa/
+https://www.safeailondon.org/course
+
+# § 5  ACADEMIC LABS & CENTERS
+# =====================================================================
+https://humancompatible.ai/
+https://wp.nyu.edu/arg/
+https://algorithmicalignment.csail.mit.edu/
+https://www.kasl.ai/publications/
+https://www.cser.ac.uk/
+https://lcfi.ac.uk/
+https://cbl.eng.cam.ac.uk/
+https://people.csail.mit.edu/dhm/
+https://aigi.ox.ac.uk/
+https://fair-uba.com/
+https://eurosafe.ai.toronto.edu/
+https://brsl.berkeley.edu/
+https://www.cs.toronto.edu/~duvenaud/
+https://aisst.ai/
+https://jsteinhardt.stat.berkeley.edu/
+https://aisafety.stanford.edu/
+https://saferobotics.princeton.edu/
+https://www.imperial.ac.uk/frontier-ai/
+https://oatml.cs.ox.ac.uk/
+https://spylab.ai/
+https://kempnerinstitute.harvard.edu/
+https://srinstitute.utoronto.ca/
+https://mila.quebec/en/research/strategic-priorities/responsible-ai
+https://crfm.stanford.edu/
+https://lamarr-institute.org/
+https://hessian.ai/
+https://tuebingen.ai/
+https://ntu.edu.sg/dtc
+https://aisi.dev/
+https://pli.princeton.edu/
+https://ai.ethz.ch/
+https://www.sei.cmu.edu/securing-ai/
+https://cerai.iitm.ac.in/
+https://ntu.edu.sg/dtc/aisi
+https://cetys.lat/en
+https://www.inria.fr/en/regalia
+https://ai.kuleuven.be/
+https://aiig.tsinghua.edu.cn/en/
+https://ai.nus.edu.sg/research/ai-governance-and-policy/
+https://www.ai.pku.edu.cn/en/Faculty/AI_Humanities_and_Social_Sciences_Centers/Center_for_AI_Safety_and_Governance.htm
+https://neurai.sites.northeastern.edu/research/ai-interpretability
+https://interpretability.web.illinois.edu
+https://www.cs.umd.edu/~sfeizi
+https://trustworthyailab.snu.ac.kr
+https://www.ml.informatik.tu-darmstadt.de/research/trustworthy
+https://mai-alignment.github.io
+https://aisec.cs.umass.edu
+https://gillianhadfield.org/the-normativity-lab/
+https://www.riken.jp/en/research/labs/aip/math/ai_saf_rely/index.html
+https://sites.google.com/g.ecc.u-tokyo.ac.jp/ema/home
+
+# § 6  arXiv & PAPER-INDEX ENTRY POINTS
+# =====================================================================
+https://arxiv.org/search/?searchtype=author&query=Dan+Hendrycks
+https://arxiv.org/search/?searchtype=author&query=Jacob+Steinhardt
+https://arxiv.org/search/?searchtype=author&query=Neel+Nanda
+https://arxiv.org/search/?searchtype=author&query=Evan+Hubinger
+https://arxiv.org/a/olah_c_1
+https://arxiv.org/a/bowman_s_1
+https://arxiv.org/a/irving_g_1
+https://arxiv.org/a/everitt_t_1
+
+
+# =====================================================================
+# B — ORGANIZATIONS & LABS
+# =====================================================================
+
+# § 7  FRONTIER LABS — safety / alignment & research pages
+# =====================================================================
+https://www.anthropic.com/research
+https://alignment.anthropic.com/
+https://www.anthropic.com/news
+https://www.anthropic.com/research/core-views-on-ai-safety
+https://openai.com/safety/
+https://openai.com/index/
+https://alignment.openai.com
+https://deepmind.google/research/
+https://deepmindsafetyresearch.medium.com/
+https://ssi.inc/
+https://x.ai/
+https://www.deepseek.com/
+https://astera.org/neuro-agi/
+https://thinkingmachines.ai
+
+# § 8  TECHNICAL ALIGNMENT & EMPIRICAL SAFETY ORGS
+# =====================================================================
+https://www.redwoodresearch.org/
+https://metr.org/research
+https://www.apolloresearch.ai/
+https://far.ai/research
+https://www.conjecture.dev/
+https://safe.ai/
+https://www.eleuther.ai/
+https://transluce.org/
+https://truthful.ai/
+https://ought.org/
+https://www.sequent.org/
+https://lawzero.org/
+https://geodesicresearch.ai/
+https://palisaderesearch.org/
+https://www.simplexaisafety.com/
+https://cadenzalabs.org/
+https://contramont.org/
+https://neoresearch.ai/
+https://www.softmax.com/
+https://buildaligned.ai/
+https://www.beneficialaifoundation.org/
+https://www.grayswan.ai/
+https://meaningalignment.org/
+https://ai.objectives.institute/
+https://www.ae.studio/alignment
+https://research.ae.studio/
+https://cavendishlabs.org/
+https://princint.ai/
+https://princint.ai/research
+https://www.wiserhuman.ai/
+https://www.lasrlabs.org/
+https://www.guidelabs.ai/
+https://www.decoderesearch.org/
+https://www.microsoft.com/en-us/research/group/stac-sociotechnical-alignment-center/publications/
+https://labs.scale.com/papers
+https://apartresearch.com/
+
+# § 9  FUNDERS & GRANTMAKERS WITH RESEARCH ARMS
+# =====================================================================
+https://www.openphilanthropy.org/research/
+https://www.longview.org/artificial-intelligence/
+https://survivalandflourishing.fund/
+https://www.founderspledge.com/research
+https://schmidtsciences.org/
+https://funds.effectivealtruism.org/funds/far-future
+https://manifund.org
+https://halcyonfutures.org
+
+
+# =====================================================================
+# C — TECHNICAL ALIGNMENT RESEARCH
+# =====================================================================
+
+# §10  LEARNING FROM HUMAN FEEDBACK & SCALABLE OVERSIGHT
+# =====================================================================
+https://www.lesswrong.com/tag/iterated-amplification
+https://www.lesswrong.com/tag/rlhf
+https://huggingface.co/blog/rlhf
+https://rlhfbook.com/
+https://interconnects.ai/
+https://www.alignmentforum.org/s/EmDuGeRw749sD3GKd
+https://www.lesswrong.com/users/jacob_hilton
+https://www.lesswrong.com/users/paulfchristiano
+https://www.alignmentforum.org/s/N7nDePaNabJdnbXeE
+https://openai.com/index/weak-to-strong-generalization/
+https://www.alignmentforum.org/w/scalable-oversight
+https://www.lesswrong.com/users/geoffrey-irving
+https://www.eleuther.ai/projects/elk
+https://alignment.anthropic.com/2025/recommended-directions/
+https://www.alignmentforum.org/users/akbir-khan
+https://www.lesswrong.com/users/zac-hatfield-dodds
+https://www.lesswrong.com/users/janleike
+https://www.lesswrong.com/users/rogergrosse
+https://www.alignmentforum.org/users/jared-kaplan
+https://www.alignmentforum.org/users/sam-ringer
+https://www.alignmentforum.org/users/john-schulman
+https://www.alignmentforum.org/users/tom-brown
+https://www.lesswrong.com/tag/weak-to-strong-generalization
+
+# §11  MECHANISTIC INTERPRETABILITY
+# =====================================================================
+https://transformer-circuits.pub/
+https://distill.pub/
+https://www.neelnanda.io/mechanistic-interpretability
+https://colah.github.io/
+https://neuronpedia.org/
+https://www.goodfire.ai/
+https://github.com/apartresearch/mechanisticinterpretability
+https://www.lesswrong.com/tag/sparse-autoencoders-saes
+https://www.lesswrong.com/users/leogao
+https://www.alignmentforum.org/users/neel-nanda-1
+https://www.alignmentforum.org/users/rhaps0dy
+https://www.lesswrong.com/users/paul-colognese
+https://www.alignment.org/blog
+https://arthurconmy.github.io/
+https://www.lesswrong.com/users/tao-lin
+https://github.com/TransformerLensOrg/TransformerLens
+https://github.com/jbloomAus/SAELens
+https://github.com/andyzoujm/representation-engineering
+https://www.alignmentforum.org/users/joseph-bloom
+https://www.lesswrong.com/users/callummcdougall
+https://www.alignmentforum.org/users/hoagy
+https://timaeus.co/research
+https://deepmind.google/models/gemma/gemma-scope/
+https://www.eleuther.ai/interpretability
+https://www.alignmentforum.org/posts/jP9KDyMkchuv6tHwm/how-to-become-a-mechanistic-interpretability-researcher
+https://www.alignmentforum.org/users/christopher-olah
+https://www.alignmentforum.org/users/adam-jermyn
+https://www.alignmentforum.org/users/lee_sharkey
+https://www.alignmentforum.org/users/nina-panickssery
+https://www.alignmentforum.org/users/senthooran-rajamanoharan
+https://www.alignmentforum.org/users/noa-nabeshima
+https://www.alignmentforum.org/users/johnny-lin
+https://heimersheim.eu
+https://amakelov.github.io
+https://nemiconf.github.io
+
+# §12  DECEPTION, SCHEMING & MODEL ORGANISMS
+# =====================================================================
+https://www.apolloresearch.ai/research
+https://www.lesswrong.com/tag/deceptive-alignment
+https://www.lesswrong.com/tag/sycophancy
+https://www.anthropic.com/research/sleeper-agents-training-deceptive-llms-that-persist-through-safety-training
+https://www.alignmentforum.org/s/r9tYkB2a8Fp4DN8yB
+https://www.lesswrong.com/users/evhub
+https://www.lesswrong.com/users/sil-ver
+https://www.lesswrong.com/users/joe-carlsmith
+https://www.lesswrong.com/users/teun-van-der-weij
+https://www.alignmentforum.org/users/vivek-1
+https://www.anthropic.com/research/emergent-misalignment-reward-hacking
+https://www.alignmentforum.org/tag/deception
+https://www.alignmentforum.org/w/sandbagging-ai
+https://www.alignmentforum.org/users/marius-hobbhahn
+https://www.alignmentforum.org/users/carson-denison
+https://www.alignmentforum.org/users/johannes_treutlein
+https://www.alignmentforum.org/users/jan-betley
+https://www.alignmentforum.org/users/ethan-perez
+https://www.alignmentforum.org/users/sam-marks
+https://www.lesswrong.com/tag/emergent-misalignment
+
+# §13  EVALUATIONS & DANGEROUS-CAPABILITY TESTING
+# =====================================================================
+https://www.aisi.gov.uk/
+https://www.nist.gov/caisi
+https://www.harmonyintelligence.com/
+https://ailabwatch.org/
+https://www.themidasproject.com/
+https://incidentdatabase.ai/
+https://www.lesswrong.com/users/jsteinhardt
+https://aiimpacts.org/research/
+https://www.lesswrong.com/users/alex-mallen
+https://inspect.aisi.org.uk/
+https://www.alignmentforum.org/tag/ai-evaluations
+https://github.com/centerforaisafety/wmdp
+https://www.wmdp.ai/
+https://www.alignmentforum.org/users/scasper
+https://mlcommons.org/ailuminate/safety/
+https://dashboard.safe.ai/
+https://openai.com/safety/evaluations-hub/
+https://www.alignmentforum.org/users/daniel-paleka
+https://www.alignmentforum.org/users/tomas-gavenciak
+https://www.lesswrong.com/users/mikita-balesni
+https://www.lesswrong.com/users/beth-barnes
+https://www.alignmentforum.org/users/owain_evans
+https://andonlabs.com
+https://irregular.com
+https://cybench.github.io
+https://cybercapabilities.org
+https://github.com/thu-coai/AISafetyLab
+https://aisc.ssu.ac.kr
+
+# §14  AI CONTROL & MONITORING
+# =====================================================================
+https://www.lesswrong.com/tag/corrigibility
+https://www.lesswrong.com/tag/eliciting-latent-knowledge
+https://www.lesswrong.com/tag/myopia
+https://www.lesswrong.com/tag/shutdown-problem
+https://www.lesswrong.com/tag/interruptibility
+https://www.anthropic.com/research/alignment-faking
+https://www.redwoodresearch.org/research
+https://www.lesswrong.com/users/lawrencec
+https://www.lesswrong.com/users/buck
+https://www.lesswrong.com/users/ryan_greenblatt
+https://www.lesswrong.com/users/koen-holtman
+https://www.alignmentforum.org/users/lukas-finnveden
+https://www.alignmentforum.org/s/PC3yJgdKvk8kzqZyA
+https://www.alignmentforum.org/users/fabien-roger
+https://www.alignmentforum.org/users/joe-benton
+https://www.alignmentforum.org/users/tomek-korbak
+https://www.alignmentforum.org/users/joshc
+https://www.alignmentforum.org/users/thomas-larsen
+https://www.alignmentforum.org/w/corrigibility-1
+https://www.alignmentforum.org/users/david-lindner
+https://www.alignmentforum.org/users/zac_kenton
+https://controlconf.org
+
+# §15  ROBUSTNESS & ADVERSARIAL ML
+# =====================================================================
+https://nicholas.carlini.com/
+https://www.alignmentforum.org/tag/adversarial-training
+https://robustbench.github.io/
+https://www.cleverhans.io/
+https://www.lesswrong.com/tag/adversarial-examples
+https://jailbreakbench.github.io/
+https://llm-attacks.org/
+https://www.lesswrong.com/users/ofer
+https://satml.org/
+https://www.alignmentforum.org/tag/machine-unlearning
+https://github.com/chrisliu298/awesome-llm-unlearning
+https://locuslab.github.io/tofu/
+https://muse-bench.github.io/
+https://github.com/centerforaisafety/HarmBench
+https://www.alignmentforum.org/users/andy-arditi
+https://www.alignmentforum.org/users/bilalchughtai
+https://www.alignmentforum.org/users/andy-zou
+https://www.alignmentforum.org/users/adam-gleave
+https://rwku-bench.github.io
+https://x-teaming.github.io
+https://javirando.com
+
+# §16  AGENT FOUNDATIONS & FORMAL ALIGNMENT
+# =====================================================================
+https://intelligence.org/
+https://www.alignment.org/
+https://arbital.greaterwrong.com/explore/ai_alignment/
+https://orxl.org/
+https://acsresearch.org/
+https://coral-research.org/
+https://dovetailresearch.org/
+https://www.iliad.ac/
+https://eq-network.org/
+https://formationresearch.com/
+https://www.romanyampolskiy.com/
+https://www.lesswrong.com/users/scott-garrabrant
+https://www.alignmentforum.org/s/Rm6oQRJJmhGCcLvxh
+https://www.alignmentforum.org/s/mzgtmmTKKn5MuCzFJ
+https://www.alignmentforum.org/s/n945eovrA3oDueqtq
+https://www.lesswrong.com/users/abramdemski
+https://www.lesswrong.com/users/davidad
+https://www.lesswrong.com/users/michaelcohen
+https://www.lesswrong.com/tag/acausal-trade
+https://www.alignmentforum.org/w/logical-induction
+https://www.alignmentforum.org/w/functional-decision-theory
+https://www.alignmentforum.org/w/updateless-decision-theory
+https://www.alignmentforum.org/w/agent-foundations
+https://www.alignmentforum.org/users/diffractor
+https://www.alignmentforum.org/users/logical_lunatic
+https://www.alignmentforum.org/users/erik-jenner
+https://www.alignmentforum.org/users/nora-belrose
+https://www.lesswrong.com/users/tamsin-leake
+https://www.alignmentforum.org/users/donald-hobson
+https://www.alignmentforum.org/tag/embedded-agency
+https://www.alignmentforum.org/tag/decision-theory
+https://alexaltair.com
+https://uaiasi.com
+https://www.ocf.berkeley.edu/~nethsven/
+https://www.katz-lab.com/
+https://cgi.csc.liv.ac.uk/~xiaowei/
+https://causalincentives.com
+
+# §17  COOPERATIVE AI & MULTI-AGENT SAFETY
+# =====================================================================
+https://www.cooperativeai.com/
+https://www.modelingcooperation.com/
+https://www.lesswrong.com/tag/game-theory
+https://casparoesterheld.com/
+https://www.lesswrong.com/tag/voting-theory
+https://teamcore.seas.harvard.edu/ai-and-game-theory-public-safety-and-security/
+https://www.alignmentforum.org/users/caspar-oesterheld
+https://www.cs.cmu.edu/~focal
+https://coopai.kcl.ac.uk/
+
+# §18  SPECIFICATION, REWARD MODELING & GENERALIZATION
+# =====================================================================
+https://www.lesswrong.com/tag/mesa-optimization
+https://www.lesswrong.com/tag/reward-hacking
+https://www.lesswrong.com/tag/inner-alignment
+https://www.alignmentforum.org/s/7CdoznhJaLEKHwvJW
+https://www.lesswrong.com/tag/shard-theory
+https://www.lesswrong.com/users/lauro-langosco
+https://www.lesswrong.com/tag/value-learning
+https://www.lesswrong.com/tag/inverse-reinforcement-learning
+https://vkrakovna.wordpress.com/2018/04/02/specification-gaming-examples-in-ai/
+https://allenai.org/evaluation-frameworks
+https://huggingface.co/spaces/allenai/reward-bench
+https://www.lesswrong.com/users/vlad-mikulik
+https://www.alignmentforum.org/tag/outer-alignment
+https://www.lesswrong.com/tag/specification-gaming
+
+# §19  SCIENCE OF DEEP LEARNING & LEARNING THEORY
+# =====================================================================
+https://timaeus.co/
+https://singularlearningtheory.com/
+https://www.lesswrong.com/tag/singular-learning-theory
+https://www.jessehoogland.com/
+https://www.lesswrong.com/tag/scaling-laws
+https://www.alignmentforum.org/users/jesse-hoogland
+https://www.alignmentforum.org/users/daniel-murfet
+https://www.alignmentforum.org/users/liam-carroll
+https://www.alignmentforum.org/users/zach-furman
+https://aisagroup.substack.com
+https://www.liamcarroll.au/mathematics/SLT/
+
+# §20  AUTOMATED ALIGNMENT & AI-FOR-AI-SAFETY
+# =====================================================================
+https://www.lesswrong.com/tag/ai-safety-via-debate
+https://www.lesswrong.com/tag/factored-cognition
+https://www.lesswrong.com/tag/automating-alignment
+https://www.anthropic.com/research/automated-alignment-researchers
+https://promisingness-of-automating-alignment.github.io/
+https://coordinal.org
+https://www.alignmentforum.org/tag/ai-assisted-alignment
+https://www.alignmentforum.org/s/NdovveRcyfxgMoujf
+
+
+# =====================================================================
+# D — SECURITY, MISUSE & DUAL-USE
+# =====================================================================
+
+# §21  AI × CYBERSECURITY
+# =====================================================================
+https://cltc.berkeley.edu/
+https://www.heronsec.ai/
+https://www.grayswan.ai/research
+https://blog.trailofbits.com/
+https://aivillage.org/
+https://www.ornl.gov/caiser
+https://www.turing.ac.uk/research/research-projects/laboratory-ai-security-research-lasr
+https://aicyberchallenge.com/
+https://red.anthropic.com/
+https://projectzero.google/
+https://genai.owasp.org/
+https://cyber.gouv.fr/enjeux-technologiques/intelligence-artificielle/
+
+# §22  AI × BIOSECURITY & CBRN
+# =====================================================================
+https://securebio.org/ai/
+https://councilonstrategicrisks.org/
+https://www.biosecuritycentral.org/
+https://gcsp.ch/
+https://www.lesswrong.com/tag/biosecurity
+https://www.nti.org/
+https://centerforhealthsecurity.org/
+https://centerforhealthsecurity.org/our-work/aixbio
+https://www.stimson.org/program/converging-technologies-and-global-security/
+https://biosafe-gen-ai.github.io/
+https://gcbrupdates.substack.com
+https://biosecurity.world
+
+# §23  MODEL-WEIGHT & INFRASTRUCTURE SECURITY
+# =====================================================================
+https://www.rand.org/global-and-emerging-risks/centers/ai-security-and-technology.html
+https://www.nist.gov/artificial-intelligence
+https://atlas.mitre.org/
+https://airc.nist.gov/
+https://www.adversa.ai/blog
+https://hiddenlayer.com/research
+https://www.lakera.ai/research
+https://mindgard.ai/blog
+
+# §24  MISUSE, DISINFORMATION & EPISTEMIC SECURITY
+# =====================================================================
+https://dfrlab.org/
+https://graphika.com/
+https://contentauthenticity.org/
+https://c2pa.org/
+https://www.lesswrong.com/tag/information-hazards
+https://syntheticmedia.partnershiponai.org/
+https://www.truepic.com/learning/authenticity-research
+https://realitydefender.com/research
+https://misinforeview.hks.harvard.edu/
+https://knightcolumbia.org/research
+https://www.getrealsecurity.com/labs
+https://gen-ai.witness.org
+
+# §25  AUTONOMOUS WEAPONS & MILITARY AI
+# =====================================================================
+https://www.stopkillerrobots.org/
+https://www.sipri.org/research/armament-and-disarmament/emerging-military-and-security-technologies/autonomy-weapon-systems
+https://www.icrc.org/en/law-and-policy/autonomous-weapons
+https://www.article36.org/
+https://autonomousweapons.org/
+https://www.ieee-ras.org/robot-ethics
+https://unidir.org/ai
+https://www.cnas.org/research/technology-and-national-security/artificial-intelligence
+https://paxforpeace.nl/what-we-do/programmes/killer-robots/
+https://automatedresearch.org/
+https://lieber.westpoint.edu/articles-of-war/topics/artificial-intelligence/
+https://dig.watch/processes/gge-laws
+https://futureoflife.org/project/autonomous-weapons-systems/
+
+
+# =====================================================================
+# E — GOVERNANCE, POLICY & STRATEGY
+# =====================================================================
+
+# §26  AI GOVERNANCE & DOMESTIC POLICY
+# =====================================================================
+https://cset.georgetown.edu/publications/
+https://www.iaps.ai/research
+https://www.rand.org/global-and-emerging-risks.html
+https://clair-ai.org/
+https://carma.org/
+https://www.longtermresilience.org/
+https://concordia-ai.com/
+https://thefuturesociety.org/
+https://safer-ai.org/
+https://www.cesia.org/
+https://fathom.org/
+https://effectiveinstitutionsproject.org/
+https://theaipi.org/
+https://ari.us/
+https://encodeai.org/
+https://secureaiproject.org/
+https://vistainstituteai.org/
+https://www.ilinaprogram.org/
+https://www.odysseaninstitute.org/
+https://www.thecompendium.ai/
+https://www.narrowpath.co/
+https://www.lawfaremedia.org/
+https://www.sciencepolicyjournal.org/
+https://www.caidp.org/reports/
+https://digital-strategy.ec.europa.eu/en/policies/ai-office
+https://cigionline.org/topics/technology-and-innovation/artificial-intelligence/
+https://iapp.org/resources/article/global-ai-legislation-tracker/
+https://institute.global/insights/tech-and-digitalisation
+https://www.oii.ox.ac.uk/research/projects/research-programme-on-ai-government-and-policy/
+https://nbr.org/program/the-evolution-of-ai-governance-and-regulation-in-the-indo-pacific/
+https://itif.org/issues/artificial-intelligence/
+https://georgetownlawtechreview.org/
+https://fas.org/publication/scaling-ai-safety/
+https://www.arq.foundation
+https://www.interface-eu.org/programmes/artificial-intelligence
+https://www.ania.org.mx/documentos
+https://mapping-ai.org
+https://digital-strategy.ec.europa.eu/en/policies/artificial-intelligence
+https://frontiersecurityinstitute.org
+https://www.jdla.org/en/en-document/en-ai-governance-eco-system/
+
+# §27  INTERNATIONAL COORDINATION
+# =====================================================================
+https://internationalaisafetyreport.org/
+https://oecd.ai/
+https://www.iaseai.org/
+https://www.un.org/techenvoy/ai-advisory-body
+https://www.brookings.edu/topic/artificial-intelligence/
+https://gppi.net/issue-area/economic-security-critical-technologies
+https://www.chathamhouse.org/topics/technology-governance
+https://www.cfr.org/artificial-intelligence-ai
+https://www.belfercenter.org/topics/artificial-intelligence
+https://aiforgood.itu.int/newsroom/publications-and-reports/
+https://carnegieendowment.org/programs/technology-and-international-affairs/artificial-intelligence
+https://global-governance.ai/
+https://soumu.go.jp/hiroshimaaiprocess/en/documents.html
+https://www.stimson.org/research/trade-tech/artificial-intelligence/
+https://ised-isde.canada.ca/site/ised/en/canadian-artificial-intelligence-safety-institute
+https://www.pdpc.gov.sg/ai
+https://idais.ai
+https://ircai.org
+https://digichina.stanford.edu
+https://www.un.org/global-dialogue-ai-governance/en
+https://www.un.org/independent-international-scientific-panel-ai/en
+https://saif.org
+
+# §28  COMPUTE GOVERNANCE
+# =====================================================================
+https://www.governance.ai/research
+https://www.nist.gov/chips
+https://www.csis.org/programs/strategic-technologies-program
+https://www.aspi.org.au/programs/critical-technology-tracker/
+https://www.cnas.org/
+https://ifp.org/category/emerging-technology/
+https://epoch.ai/trends
+https://cset.georgetown.edu/topic/hardware-and-compute/
+https://cfg.eu/program/advanced-ai/
+https://takshashila.org.in/pages/research-areas/high-technology-geopolitics-program.html
+https://www.iaps.ai/compute-policy-hub
+https://www.aria.org.uk/programme-safeguarded-ai/
+
+# §29  STANDARDS, AUDITING & FRONTIER SAFETY FRAMEWORKS
+# =====================================================================
+https://averi.org/
+https://www.aistandardslab.org/
+https://oecd.ai/en/ai-principles
+https://standards.ieee.org/industry-connections/ec/autonomous-systems/
+https://partnershiponai.org/
+https://facctconference.org/
+https://www.europarl.europa.eu/topics/en/article/20230601STO93804/eu-ai-act-first-regulation-on-artificial-intelligence
+https://digital-strategy.ec.europa.eu/en/policies/european-approach-artificial-intelligence
+https://deepmind.google/models/model-cards
+https://cifar.ca/ai/caisi/
+https://www.anthropic.com/responsible-scaling-policy
+https://deepmind.google/blog/strengthening-our-frontier-safety-framework/
+https://frontiermodelforum.org/publications/
+https://frontiermodelforum.org/ai-safety-fund/
+https://metr.org/blog
+https://www.isaca.org/credentialing/aaia
+https://www.iso.org/standard/42006
+https://cloudsecurityalliance.org/artifacts/guidelines-for-auditing-ai
+https://www.coalitionforsecureai.org
+https://aiverifyfoundation.sg
+https://humane-intelligence.org
+https://thealliance.ai
+https://peren.gouv.fr/en/travaux/
+https://artificialintelligenceact.eu
+https://alignmentproject.aisi.gov.uk
+https://www.economie.gouv.fr/actualites/la-france-se-dote-dun-institut-national-pour-levaluation-et-la-securite-de-lintelligence
+https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Kuenstliche-Intelligenz/kuenstliche-intelligenz_node.html
+https://www.sgdsn.gouv.fr/nos-missions/anticiper-et-prevenir/evaluer-et-securiser-lia
+
+# §30  LAW, LIABILITY & ECONOMICS OF TRANSFORMATIVE AI
+# =====================================================================
+https://law-ai.org/
+https://www.techpolicy.press/
+https://www.eff.org/ai
+https://cyberlaw.stanford.edu/
+https://www.fpf.org/
+https://legalsafetylab.org/
+https://www.law.georgetown.edu/tech-institute/research-insights/
+https://www.nber.org/programs-projects/projects-and-centers/8470-digital-economics-and-artificial-intelligence-2023-2025
+https://piie.com/research/economic-issues/technology-ai
+https://jolt.law.harvard.edu/digest
+https://www.imf.org/en/Publications/Publications-By-Subject?subject=Artificial+intelligence
+https://law.stanford.edu/areas_of_interest/artificial-intelligence
+https://www.ali.org/project/principles-law-civil-liability-artificial-intelligence
+https://law.washu.edu/about/ai-initiative
+https://laweconcenter.org/tag/artificial-intelligence/
+https://techreg.org
+
+
+# =====================================================================
+# F — FORECASTING & MACROSTRATEGY
+# =====================================================================
+
+# §31  FORECASTING, TIMELINES & TRENDS
+# =====================================================================
+https://epoch.ai/
+https://epoch.ai/blog
+https://www.lesswrong.com/users/daniel-kokotajlo
+https://www.alignmentforum.org/users/katjagrace
+https://www.lesswrong.com/users/ajeya-cotra
+https://nunosempere.com/
+https://aiimpacts.org/
+https://www.aifutures.org/
+https://blog.aifutures.org/
+https://ai-2027.com/
+https://aifuturesmodel.com/
+https://forecastingresearch.org/
+https://futuretech.mit.edu/
+https://hai.stanford.edu/ai-index
+https://quantifieduncertainty.org/
+https://transformative.org/
+https://www.metaculus.com/questions/?topic=ai
+https://mediangroup.org/
+https://www.lesswrong.com/users/elifland
+https://www.alignmentforum.org/users/nikola-jurkovic
+https://samotsvety.org/
+https://forecastingresearch.substack.com/
+https://manifold.markets/topic/technical-ai-timelines
+https://polymarket.com/predictions/ai-development
+https://randforecastinginitiative.org/
+https://elilifland.com/
+https://futuresearch.ai/blog/
+https://www.gjopen.com/challenges
+https://www.metaculus.com/aib/
+https://kalshi.com/category/science/ai
+https://80000hours.org/2025/03/when-do-experts-expect-agi-to-arrive/
+
+# §32  EXISTENTIAL RISK & GLOBAL PRIORITIES
+# =====================================================================
+https://futureoflife.org/
+https://globalprioritiesinstitute.org/
+https://rethinkpriorities.org/
+https://gcri.org/
+https://www.forethought.org/
+https://www.existentialriskobservatory.org/
+https://longtermrisk.org/
+https://www.foresight.org/
+https://seri.stanford.edu/research
+https://xrisk.uchicago.edu/
+
+# §33  STRUCTURAL & SYSTEMIC RISK
+# =====================================================================
+https://www.convergenceanalysis.org/
+https://forum.effectivealtruism.org/topics/s-risks
+https://www.lesswrong.com/tag/power-seeking-ai
+https://www.lesswrong.com/tag/multipolar-scenarios
+https://www.lesswrong.com/users/capybaralet
+https://www.alignmentforum.org/users/tobias_baumann
+https://gradual-disempowerment.ai/
+https://80000hours.org/problem-profiles/extreme-power-concentration/
+https://www.lesswrong.com/users/raymond-douglas
+https://www.lesswrong.com/users/nora_ammann
+https://www.alignmentforum.org/users/deger-turan-1
+https://www.lesswrong.com/users/jan_kulveit
+https://ash.harvard.edu/issues/democracy-and-ai/
+https://rebootdemocracy.ai/blog/
+https://journalofdemocracy.org/artificial-intelligence-and-democracy/
+https://futureoflife.org/grant-program/mitigate-ai-driven-power-concentration/
+
+
+# =====================================================================
+# G — ETHICS, SOCIETY & MINDS
+# =====================================================================
+
+# §34  AI ETHICS, FAIRNESS & ACCOUNTABILITY
+# =====================================================================
+https://dair-institute.org/
+https://ainowinstitute.org/
+https://www.adalovelaceinstitute.org/
+https://algorithmwatch.org/
+https://www.ajl.org/
+https://fairmlbook.org/
+https://standards.ieee.org/initiatives/autonomous-intelligence-systems/
+https://declarationmontreal-iaresponsable.com/
+https://aiethics.world/
+https://aiethicsinitiative.org/
+https://researchictafrica.net/project/africa-just-ai/
+https://cipesa.org/tag/ai-ethics-africa/
+https://itforchange.net/
+https://peopleplus.ai/
+https://cenia.cl/en/research/
+https://ai4d.ai/about-ai4d/
+https://africanobservatory.ai/
+https://alltechishuman.org/responsible-ai
+https://ai-ethics-and-governance.institute/
+https://edri.org/policy-files/ai-proposals/
+https://algorithmwatch.ch/en/
+https://www.unesco.org/ethics-ai/en
+https://digitalrightsfoundation.pk/research
+https://kinit.sk/research
+https://ai.kisdi.re.kr/eng/main/main.do
+
+# §35  SOCIOTECHNICAL & SOCIETAL IMPACT
+# =====================================================================
+https://datasociety.net/
+https://digitaleconomy.stanford.edu/
+https://cyber.harvard.edu/research/ai
+https://www.humanetech.com/
+https://airesponsibly.net/
+https://www.aiethicslab.com/
+https://dataprivacybr.org/en/
+https://pollicy.org/
+https://abebabirhane.com/
+https://ai-futures.ucla.edu/
+https://folab.org/
+https://www.hiig.de/en/research/ai-and-society-lab/
+https://scai.duke.edu/
+https://www.nber.org/programs-projects/projects-and-centers/8025-technology-automation-and-inequality
+https://www.rathenau.nl/nl/kunstmatige-intelligentie
+
+# §36  DIGITAL MINDS & AI WELFARE
+# =====================================================================
+https://eleosai.org/
+https://prism-global.com/
+https://www.lesswrong.com/tag/ai-consciousness
+https://www.sentienceinstitute.org/research
+https://www.lesswrong.com/users/adele-lopez
+https://www.anthropic.com/research/exploring-model-welfare
+https://experiencemachines.substack.com/
+https://digitalminds.news/
+https://jeffsebo.net/
+https://80000hours.org/problem-profiles/moral-status-digital-minds
+https://forum.effectivealtruism.org/topics/digital-person
+https://personal.lse.ac.uk/birchj1
+https://faculty.ucr.edu/~eschwitz/
+https://schwitzsplinters.blogspot.com/
+https://wp.nyu.edu/consciousness
+https://joecarlsmith.com/
+https://robertlong.online/
+https://www.fau.edu/future-mind
+https://rethinkpriorities.org/digital-consciousness/
+https://www.sentientfutures.ai/
+https://consc.net
+https://patrickbutlin.com
+https://schneiderwebsite.com
+https://cd.kg
+https://derekshiller.com
+https://meditationsondigitalminds.substack.com
+https://conscium.com
+https://cimc.ai
+https://futureimpact.group/ai-sentience
+https://nonhumanminds.org
+https://www.hedweb.com/hedab.htm
+
+# §37  MORAL PHILOSOPHY & VALUE THEORY
+# =====================================================================
+https://plato.stanford.edu/entries/ethics-ai/
+https://plato.stanford.edu/entries/moral-realism/
+https://www.lesswrong.com/tag/metaethics
+https://www.lesswrong.com/tag/moral-uncertainty
+https://forum.effectivealtruism.org/topics/moral-philosophy
+https://luciuscaviola.com/
+https://plato.stanford.edu/entries/grounds-moral-status/
+https://plato.stanford.edu/entries/moral-animal/
+https://plato.stanford.edu/entries/computing-responsibility/
+https://plato.stanford.edu/entries/artificial-intelligence/
+https://iep.utm.edu/artificial-intelligence/
+https://plato.stanford.edu/entries/moral-responsibility/
+https://plato.stanford.edu/entries/autonomy-moral/
+https://plato.stanford.edu/entries/well-being/
+https://plato.stanford.edu/entries/consciousness/
+https://journals.ub.uni-koeln.de/index.php/phai
+https://philpapers.org/browse/ethics-of-artificial-intelligence
+https://philpapers.org/browse/moral-status-of-artificial-systems
+https://plato.stanford.edu/entries/moral-decision-uncertainty/
+https://plato.stanford.edu/entries/justice-intergenerational/
+https://plato.stanford.edu/entries/contractualism/
+https://www.williammacaskill.com/research
+
+
+# =====================================================================
+# H — ADVOCACY, FIELD-BUILDING & THE LONG TAIL
+# =====================================================================
+
+# §38  ADVOCACY & PUBLIC AWARENESS
+# =====================================================================
+https://pauseai.info/
+https://controlai.com/
+https://www.stopai.info/
+https://www.lesswrong.com/users/joepio
+https://secureainow.org/
+https://evitable.com/
+https://existentialsafety.org/
+https://humansincontrol.org/
+https://lasst.org/
+https://aisafetyawarenessproject.org/
+https://www.aisfoundation.ai/
+https://aigsi.org/
+https://moratorium.ai/
+https://transparencycoalition.ai/
+https://action.safe.ai/
+https://publicfirstaction.us
+https://thesecureai.org
+
+# §39  FIELD-BUILDING & CAREERS
+# =====================================================================
+https://80000hours.org/ai/
+https://matsprogram.org/
+https://sparai.org/
+https://fieldbuilding.substack.com/
+https://berkeleyaisafety.com/
+https://aisafety.camp/
+https://stampy.ai/
+https://mlsafety.org/
+https://www.aisafetyideas.com/
+https://www.lesswrong.com/users/Raemon
+https://kairos-project.org/
+https://ml4good.org/
+https://pivotal-research.org/
+https://algoverseairesearch.org/ai-safety-fellowship
+https://aisafetyeventsandtraining.substack.com/
+https://globalaisafetyfellowship.com/
+https://safe.ai/fellowship
+https://alignment.openai.com/safety-fellowship/
+https://erafellowship.org/fellowship
+https://www.cbai.ai/summer-research-fellowship-26
+https://baseresearch.org/base-fellowship
+https://mila.quebec/en/ai4humanity/ai-governance-policy-and-inclusion/mila-ai-policy-fellowship
+https://www.cai-research-fellowship.com/
+https://futureimpact.group/fellowship
+https://efektivni-altruismus.cz/en/ai-safety
+https://catalyze-impact.org
+https://safeaigermany.org
+https://safeainetherlands.org
+https://ryankidd.ai
+
+# §40  INDIVIDUAL RESEARCHER BLOGS & SUBSTACKS
+# =====================================================================
+https://thezvi.wordpress.com/
+https://lilianweng.github.io/
+https://www.cold-takes.com/
+https://bounded-regret.ghost.io/
+https://ai-alignment.com/
+https://joecarlsmith.substack.com/
+https://www.thinkingcomplete.com/
+https://vkrakovna.wordpress.com/blog/
+https://aligned.substack.com/
+https://rohinshah.com/
+https://scottaaronson.blog/
+https://gwern.net/
+https://www.planned-obsolescence.org/
+https://helentoner.substack.com/
+https://milesbrundage.substack.com/
+https://peterwildeford.substack.com/
+https://newsletter.danielpaleka.com/
+https://aiprospects.substack.com/
+https://www.obsolete.pub/
+https://writing.antonleicht.me/
+https://www.dwarkesh.com/
+https://www.astralcodexten.com/
+https://www.lesswrong.com/users/janus-1
+https://www.lesswrong.com/users/vanessa-kosoy
+https://www.alignmentforum.org/s/HzcM2dkCq7fwXBej8
+https://blog.redwoodresearch.org/
+https://forecastingaifutures.substack.com/
+https://paulfchristiano.com/
+https://yoshuabengio.org/
+https://turntrout.com/
+https://www.beren.io/
+https://www.yudkowsky.net/
+https://adamjermyn.com/
+https://ethanperez.net/
+https://owainevans.github.io/
+https://evhub.github.io/
+https://acritch.com/
+https://jan.leike.name/
+https://www.lesswrong.com/users/johnswentworth
+https://musingsandroughdrafts.com/
+https://www.lesswrong.com/users/lukeprog
+https://www.lesswrong.com/users/so8res
+https://simonwillison.net/
+https://collinpburns.com/
+https://adam.scherlis.com/
+https://www.alignmentforum.org/s/FaEBwhhe3otzYKGQt
+https://www.nickbostrom.com/
+https://www.tobyord.com/
+https://katjagrace.com/
+https://www.lesswrong.com/users/quintin-pope
+https://www.lesswrong.com/users/matthew-barnett
+https://www.lesswrong.com/users/david-johnston
+https://nintil.com/
+https://www.lesswrong.com/users/vaniver
+https://www.alignmentforum.org/users/mark-xu
+https://www.lesswrong.com/users/wei_dai
+https://www.lesswrong.com/users/cousin_it
+https://www.lesswrong.com/users/orthonormal
+https://www.lesswrong.com/users/habryka4
+https://www.lesswrong.com/users/nostalgebraist
+https://jesseclifton.substack.com/
+https://brianchristian.org/
+https://www.lesswrong.com/users/eliezer_yudkowsky
+https://www.lesswrong.com/users/ricraz
+https://www.lesswrong.com/users/turntrout
+https://www.lesswrong.com/users/lc
+https://jacquesthibodeau.com/
+https://www.alignmentforum.org/users/riceissa
+https://issarice.com/
+https://danielfilan.com/
+https://jessic.at/
+https://leesharkey.github.io/
+https://www.lesswrong.com/users/rohin-shah
+https://www.lesswrong.com/users/nate-thomas
+https://alexirpan.com/
+https://ziyuewang.substack.com/
+https://darioamodei.com/
+https://stephencasper.com/
+https://fbarez.github.io/
+https://leonardbereska.github.io/
+https://www.rosiecampbell.xyz/
+https://michaeltrazzi.com/
+https://www.mariushobbhahn.com/
+https://markusanderljung.com/blog
+https://joshclymer.substack.com/
+https://tomekkorbak.com/
+https://krasheninnikov.github.io/
+https://mindingourway.com/
+https://www.neelnanda.io/blog
+https://sjbyrnes.com/agi.html
+https://thezvi.substack.com/
+https://therealartificialintelligence.substack.com/
+https://haggstrom.substack.com/
+https://windowsontheory.org/
+https://forourposterity.com/
+https://lukasfinnveden.substack.com/
+https://blog.heim.xyz/
+https://blog.ninapanickssery.com/
+https://sleepinyourhat.github.io/blog/
+https://jeffreyladish.com/
+https://riakalluri.com/writing/
+https://www.trentonbricken.com
+https://roadtolarissa.com
+https://wesg.me
+https://adamkarvonen.github.io
+https://andyrdt.com
+https://bilalchughtai.co.uk
+https://srgonao.github.io
+https://ericwtodd.github.io
+https://cogconfluence.com
+https://far.in.net
+https://julianmichael.org
+https://idavidrein.com
+https://jiaxin-wen.github.io
+https://cassidylaidlaw.com
+https://jacobpfau.com
+https://www.shlegeris.com
+https://alexmeinke.de
+https://sbp354.github.io
+https://teunvanderweij.com
+https://starship006.github.io
+https://joejbenton.com
+https://alexandrasouly.com
+https://johannestreutlein.com
+https://robertkirk.github.io
+https://sam-manning.com
+https://jeffreyjding.github.io/research
+https://www.korinek.com/research
+https://sethlazar.org
+https://rishibommasani.github.io/policy
+https://andriushchenko.me
+https://aaronmueller.github.io
+https://nsaphra.net
+https://laurolangosco.com
+https://davidlindner.me
+https://chanlawrence.me
+https://ejenner.com
+https://gleave.me
+https://joschkacbraun.github.io
+https://mikitabalesni.com
+https://paulcolognese.com
+https://jesse.mu
+https://ettf.land
+https://simondgoldstein.com
+https://soren-mindermann.com
+https://avitalbalwit.com
+https://elgatoylacaja.com/tag/inteligencia-artificial
+https://askell.blog
+https://www.tomeveritt.se
+https://jaimesevilla.me
+https://lukemuehlhauser.com
+https://eitan-sprejer.github.io
+https://peterbhase.github.io
+https://atticusg.github.io
+https://sfeucht.github.io
+
+# §41  REGIONAL & NON-WESTERN ORGS
+# =====================================================================
+https://aisafety.asia/
+https://aigs.ca/
+https://aisafetybrazil.org/
+https://www.aisafetysa.com/
+https://cfg.eu/
+https://www.simoninstitute.ch/
+https://www.aisafetyindia.org/
+https://rediai.org/
+https://www.aisafety.sg/
+https://aisi.go.jp/
+https://www.aisi.re.kr/
+https://www.gradientinstitute.org/
+https://australiansforaisafety.com.au/
+https://www.aisafetyaotearoa.org/
+https://www.globalcenter.ai/
+https://www.aipolicy.africa/
+https://ai.uct.ac.za/african-hub-ai-safety-peace-security
+https://makini.tech/
+https://www.aismx.org/
+https://baish.com.ar/
+https://www.tutke.org/en
+https://alter.org.il/
+https://aisafetynigeria.com/
+https://aisafety.org.pl/
+https://aiasiapacific.org/
+https://aiforpeaceafrica.com/
+https://cair.org.za/
+https://aishungary.com/
+https://techforgoodinstitute.org/
+https://menaobservatory.ai/
+https://arab-reform.net/program/tech-society/
+https://isis.org.my/
+https://cipit.strathmore.edu/artificial-intelligence/
+https://amaniafrica-et.org/artificial-intelligence-governance-peace-and-security-in-africa/
+https://smartafrica.org/
+https://idfi.ge/en/global_index_on_responsible_ai_girai
+https://europeanaifund.org/
+https://sdaia.gov.sa/en/default.aspx
+https://caire.hkust.edu.hk/ai-ethics-and-governance-lab
+https://www.etda.or.th/en/Our-Service/AIGC.aspx
+https://www.iseas.edu.sg/category/articles-commentaries/iseas-perspective/
+https://ia.derechosdigitales.org/
+https://aesia.digital.gob.es
+https://indiaai.gov.in/article/india-takes-the-lead-establishing-the-indiaai-safety-institute-for-responsible-ai-innovation
+https://responsibleaifuture.com
+https://aipaturkey.org/en
+https://kglabs.org/artificial-intelligence-governance-central-asia
+https://isoc.kg/responsible-ai-central-asia
+https://www.aisgechaptersrilanka.org
+https://techglobalinstitute.com/issues/artificial-intelligence
+https://digitalsociety.id
+https://asiacentre.org/ai-hub
+https://chineseperspectives.ai
+https://ai45.shlab.org.cn/research
+https://sds.cuhk.edu.cn/en/page/2122
+https://www.aiec.org.tw/en
+https://cgaig.fudan.edu.cn
+https://www.fair.cr
+https://itsrio.org/en/areas/artificial-intelligence
+https://hiperderecho.org/a/inteligencia-artificial
+https://ciepunsam.org/observatorio-ia
+https://ai-4ai.org
+https://equiano.institute
+https://casa-ai.org
+https://globalsouth.ai
+https://c4ir.rw/insights
+https://sgaisi.sg
+https://www.aisafety.org.au
+https://aisafety.no
+https://www.dlr.de/en/ki/about-us/the-institute-for-ai-safety-and-security
+https://www.industry.gov.au/science-technology-and-innovation/technology/artificial-intelligence/ai-safety-institute
+https://www.ai-governance.jp/
+https://ai.gov.my/governance/
+https://lirneasia.net/dap
+https://www.pids.gov.ph/publication/economic-policy-monitor/reimagining-governance-in-the-age-of-ai
+https://cnaisi.cn
+https://www.antoan.ai
+https://seaobservatory.org
+https://lanais.org
+
+
+# =====================================================================
+# I — MEDIA (optional; enable only if transcripts are in scope)
+# =====================================================================
+
+# §42  VIDEO / PODCAST / TRANSCRIPTS
+# =====================================================================
+# https://www.youtube.com/@RobertMilesAI
+# https://www.youtube.com/@RationalAnimations
+# https://www.youtube.com/@FARAIResearch
+# https://axrp.net/
+# https://80000hours.org/podcast/
+# https://theinsideview.ai/
+
+
+# =====================================================================
+# UNVERIFIED  (plausible but not confirmed via live fetch)
+# =====================================================================
+# The following slugs 404'd (bot-block vs. true 404 uncertain) or
+# were not live-fetched. Verify exact slug before promoting to active.
+#
+# AF tag slugs — still uncertain (SPA-blocked; concept is real):
+# https://forum.effectivealtruism.org/topics/digital-minds
+#
+# AF tag slugs CONFIRMED 404 in 33rd pass (dropped — see removed_urls.txt):
+#   alignmentforum.org/tag/superalignment — hard 404; no such AF tag slug;
+#     correct slug for automated alignment research is ai-assisted-alignment (→ §20)
+#   alignmentforum.org/tag/automated-alignment-research — hard 404; replaced by
+#     ai-assisted-alignment above
+#   alignmentforum.org/tag/reward-modeling — hard 404 (tried reward-model,
+#     scalable-reward-modeling — all 404); concept covered by outer-alignment + rlhf
+#
+# PROMOTED TO ACTIVE in 34th pass:
+#   nonhumanminds.org → §36 (NYU Center for Mind, Ethics & Policy / Jeff Sebo;
+#   confirmed live 403 = bot-block, not dead; $6M endowment, permanent NYU center)
+#
+# SPA / JS-only (confirmed real via third-party sources; no text body):
+# https://agile-index.ai               (40-country AI readiness index; SPA; confirmed real via WEF coverage)
+# https://openai.com/index/introducing-superalignment  (returned 403; exists but blocks crawlers)
+#
+# PROMOTED TO ACTIVE in 32nd pass (verified real via web search):
+#   lesswrong.com/tag/specification-gaming → §18
+#   lesswrong.com/tag/weak-to-strong-generalization → §10
+#   mapping-ai.org → §26
+#   industry.gov.au/…/ai-safety-institute → §41
+#
+# DROPPED (domain dead / wrong URL; see removed_urls.txt):
+#   aisafety.indiaai.gov.in — subdomain ECONNREFUSED; indiaai.gov.in already seeded
+#   impactrio.org — ECONNREFUSED; aisafetybrazil.org already covers Brazil
+
+
+# =====================================================================
+# CHANGELOG  (since 2026-06-13 update)
+# =====================================================================
+#
+# VERIFICATION / QC PASS (thirty-first pass — 2026-06-14):
+#   Method: LIVENESS verified empirically per-URL (curl, browser UA,
+#   follow-redirects) + a page-title/body-size scan for parked/soft-404 pages;
+#   ~22 flagged anomalies deep-verified via WebFetch/WebSearch. RELEVANCE graded
+#   holistically (URL + section + page title, spot-checks on borderlines)
+#   against CLAUDE.md's BROAD-INCLUSION bar — not a per-URL relevance verdict.
+#   Against that broad bar, relevance-based removals were ~0 (a stricter prune,
+#   e.g. trimming weak frontier-lab roots or generalist blogs, would be a
+#   separate pass). Result: 966 active URLs (was 971). Bias = keep; removal
+#   required positive evidence (dead, parked, exact duplicate, dormant/empty).
+#   The 25 HTTP-403 and several timeout hosts are bot-blocks, not deaths
+#   (e.g. openai.com, x.ai, chathamhouse.org, nber.org, sdaia.gov.sa,
+#   soumu.go.jp, consc.net) — domains confirmed alive (note: 403 confirms the
+#   host, not that each specific deep path still resolves) and KEPT.
+#
+#   MOVED / FIXED (dead or redirected → correct canonical URL; 12):
+#     §2  lesswrong.com/tag/ai-welfare → /tag/ai-rights-welfare (correct slug).
+#     §6  4 arxiv.org/a/<id> author pages (hendrycks_d_1, steinhardt_j_1,
+#         nanda_n_1, hubinger_e_1) 404'd — those authors never claimed an
+#         arXiv "a/" id; switched to author-SEARCH listings
+#         (arxiv.org/search/?searchtype=author&query=<Name>). NB: search-result
+#         pages, a slight deviation from §6's author-anchor pattern, but stable
+#         and dense link-out to /abs/.
+#     §3  navigatingrisks.ai → www. (bare host refuses; www serves).
+#     §5  sei.cmu.edu/research-development/securing-ai/ →
+#         www.sei.cmu.edu/securing-ai/ (SEI restructured; same Secure-AI Lab).
+#     §26 oii.ox.ac.uk/.../research-programme-on-ai-government-and-policy/ → www.
+#     §27 gppi.net/topics/technology-digital-society/ →
+#         gppi.net/issue-area/economic-security-critical-technologies (restructure).
+#     §29 isaca.org/credentialing/artificial-intelligence-audit →
+#         /credentialing/aaia (renamed to the AAIA certification).
+#     §40 mariushobbhahn.com → www. (bare host times out; www serves).
+#     §41 iseas.edu.sg/articles-commentaries/iseas-perspective/ (soft-404 to
+#         homepage) → /category/articles-commentaries/iseas-perspective/ (the
+#         stable, non-year-pinned ISEAS Perspective listing).
+#
+#   REMOVED (5 — see removed_urls.txt section D):
+#     §1  aisafety.world — now 301s to aisafety.com landscape map (dup of the
+#         already-seeded aisafety.com/map).
+#     §4  aisafetyfundamentals.com — now 301s to bluedot.org (dup of the
+#         already-seeded bluedot.org/courses; AISF rebranded to BlueDot).
+#     §2  alignmentforum.org/tag/model-organisms-of-misalignment — dead slug
+#         (404); topic already covered by live lesswrong.com/tag/deceptive-alignment.
+#     §2  alignmentforum.org/tag/goal-misgeneralization — dead slug (404);
+#         topic already covered by live lesswrong.com/tag/inner-alignment.
+#     §40 ailawpolicy.substack.com — dormant/empty publication; 302s off its own
+#         subdomain to a bare substack.com/@handle profile (project anti-pattern),
+#         no posts in WebFetch or RSS. (Removed against the verifier subagent's
+#         own recommendation after a confirming RSS check.)
+#
+# ADDED (thirtieth pass — 2026-06-14 — verified via live fetch):
+#
+#   §1  Hubs & Aggregators — shallowreview.ai (Shallow Review of Technical AI
+#     Safety 2025; third annual review by Gavin Leech & Tomáš Gavenčiak,
+#     supported by QURI; covers 800+ papers/posts across 80+ research agendas;
+#     processed every arXiv alignment paper, all AF posts, and a year of
+#     Twitter; organized by research agenda — interpretability, control,
+#     scalable oversight, multi-agent, and more; dense outlinks to primary
+#     sources across the full technical AI safety field).
+#
+#   §5  Academic Labs — mai-alignment.github.io (mAI Alignment Lab, University
+#     of Bonn; Dr. Florian Mai's junior research group; scalable oversight,
+#     value alignment, emergent misalignment, reasoning models, LLM training;
+#     active publications with 2026 papers on detecting hidden LLM behaviors).
+#
+#   §11 Mech Interp — amakelov.github.io (Alex Makelov; MIT PhD under Aleksander
+#     Madry; primary site for research on sparse autoencoders — ICML 2024
+#     Spotlight — and "Persona Features Control Emergent Misalignment" preprint;
+#     also ICLR 2025 paper on principled SAE evaluations for interpretability
+#     and control).
+#
+#   §30 Law, Liability & Economics — laweconcenter.org/tag/artificial-intelligence/
+#     (ICLE AI archive; International Center for Law & Economics; publishes
+#     issue briefs, working papers, and agency comments on AI labor, economics,
+#     and regulatory approaches; 2026 brief covers 80+ empirical studies on
+#     AI-labor market effects); techreg.org (Technology and Regulation; Tilburg
+#     Law School; peer-reviewed open-access journal; covers EU AI Act
+#     implementation, AI risk regulation, AI legal personhood, digital
+#     sovereignty — most-read article on AI recognition and personhood).
+#
+# ADDED (twenty-ninth pass — 2026-06-14 — verified via live fetch):
+#
+#   §15 Robustness & Adversarial ML — javirando.com (Javier Rando; Anthropic
+#     Safeguards team / ETH Zurich PhD; 19+ publications on adversarial ML,
+#     data poisoning attacks on frontier LLMs, LLM agent vulnerabilities, and
+#     large-scale red-teaming; personal site with blog and publications page).
+#
+#   §29 Standards & Auditing — artificialintelligenceact.eu (EU AI Act Tracker;
+#     independent analysis platform maintained by Future of Life Institute;
+#     detailed article analysis, compliance tools, and biweekly newsletter with
+#     40,000+ subscribers; distinct from official EC pages in §29 — provides
+#     third-party structured analysis of Act implementation and enforcement).
+#
+#   §36 Digital Minds & AI Welfare — meditationsondigitalminds.substack.com
+#     (Bradford Saad; Oxford philosopher / NYU; launched Aug 2025; covers
+#     digital minds governance, AI consciousness, moral status, preventive
+#     approaches to digital-minds policy; distinct from digitalminds.news —
+#     different author and philosophical angle).
+#
+# UNVERIFIED (twenty-ninth pass — WebFetch timed out; URL confirmed by search):
+#   industry.gov.au/science-technology-and-innovation/technology/
+#     artificial-intelligence/ai-safety-institute — Australia AISI (Dept. of
+#     Industry, Science & Resources; $29.8M funded; member of international
+#     AISI network; operational early 2026).
+#
+# ADDED (twenty-eighth pass — 2026-06-14 — verified via live fetch):
+#
+#   §7  Frontier Labs — alignment.openai.com (OpenAI Alignment Research Blog;
+#     informal research updates from the OpenAI team covering safety monitoring,
+#     evaluations, interpretability with SAEs, chain-of-thought analysis, and
+#     reward model interpretability; distinct from openai.com/safety/ hub and
+#     alignment.openai.com/safety-fellowship/ already in §39).
+#
+#   §11 Mech Interp — heimersheim.eu (Stefan Heimersheim personal site;
+#     mechanistic interpretability researcher, formerly Apollo Research + FAR.AI;
+#     published research on LayerNorm removal, circuits, feature visualization;
+#     own domain, primary research portal).
+#
+#   §12 Deception — lesswrong.com/tag/emergent-misalignment (LW tag, 8 posts;
+#     covers generalization of misaligned behavior from narrow training examples
+#     to broad contexts; 2025 GPT-4o emergent-misalignment experiment cluster).
+#
+#   §27 International Coordination — digichina.stanford.edu (DigiChina,
+#     Stanford Cyber Policy Center; translates and analyzes Chinese-language tech
+#     policy; covers China AI governance, CnAISDA, 15th Five-Year Plan AI
+#     provisions, open-weight LLM ecosystem; key primary source for China AI
+#     safety and governance coverage).
+#
+#   §29 Standards & Auditing — thealliance.ai (AI Alliance; 180+ member
+#     coalition: Meta, IBM, AMD, Linux Foundation, ETH Zurich, CERN and others;
+#     safety work includes evaluation/benchmarking/red-teaming for open AI and
+#     advocacy for responsible open-source AI regulation; 501(c)(3) as of June
+#     2025); peren.gouv.fr/en/travaux/ (PEReN, French regulatory tech eval
+#     center; co-leads INESIA alongside ANSSI/Inria/LNE; publishes AI safety
+#     evals — LLM multilingual testing with international AISI network, AI agent
+#     evaluation, AI privacy audit tools, and "Shedding light on…" tech analyses).
+#
+#   §38 Advocacy — publicfirstaction.us (Public First Action; 501(c)(4) bipartisan
+#     US advocacy org; founded 2025 by former US Representatives Chris Stewart and
+#     Brad Carson; Anthropic-funded ($20M, Feb 2026); policy focus: AI lab
+#     transparency, semiconductor export controls, state AI regulation, child safety;
+#     cites polling on AI risk; distinct from pure lobbying — publishes issue briefs).
+#
+#   §39 Field-Building — catalyze-impact.org (Catalyze; global AI safety
+#     incubator and accelerator; 501(c)(3); helped launch 11+ orgs in Winter 24/25
+#     London cohort including Timaeus, Wiser Human, Coordinal, Cadenza Labs;
+#     publishes blog on founding opportunities and new ventures in AI safety).
+#
+#   §40 Researcher Blogs — andriushchenko.me (Maksym Andriushchenko; Max Planck
+#     Institute for Intelligent Systems AI Safety & Alignment group lead; co-authored
+#     JailbreakBench and AgentHarm benchmarks adopted by Anthropic, DeepMind, Meta;
+#     chapter lead for International AI Safety Report 2026; primary site for his
+#     research on autonomous LLM agent alignment and frontier AI risk communication).
+#
+# UNVERIFIED (twenty-eighth pass — fetched 403):
+#   mapping-ai.org — interactive US AI policy landscape map (stakeholders,
+#     orgs, beliefs) by a Stanford/Cyber Policy Center–affiliated project;
+#     confirmed real via multiple search hits but WebFetch returned 403.
+#
+# ADDED (new sections / new entries, with brief justification):
+#
+#   §2 Forums — added 12 AF/LW topic tags covering RLHF, reward-hacking,
+#     goal-misgeneralization, model-organisms, AGI, AI welfare, debate, and
+#     existential-risk to open those frontiers from forum seeds.
+#
+#   §4 Education — added 80000hours.org reading list (dense, high-signal).
+#
+#   §5 Academic Labs — added brsl.berkeley.edu (Berkeley Risk & Security Lab).
+#     Removed aigi.ox.ac.uk duplicate (appears in §26 as primary placement).
+#
+#   §6 arXiv — added hubinger_e_1 (Evan Hubinger author page, deception/
+#     model-organisms primary source).
+#
+#   §9 Funders (NEW) — longview.org/artificial-intelligence, SFF, Founders
+#     Pledge research, Schmidt Sciences; all publish substantive AI safety
+#     content. openphilanthropy.org/research moved here from former §8.
+#
+#   §10 RLHF & Scalable Oversight (NEW section) — AF reward-modeling tag,
+#     debate tag, paulfchristiano.com (IDA / scalable oversight primary author).
+#
+#   §11 Mech Interp — transformer-circuits.pub moved here (was duplicated in
+#     former frontier-labs section).
+#
+#   §12 Deception & Scheming (NEW section) — apolloresearch.ai/research,
+#     model-organisms AF tag; Apollo Research focuses on scheming evals.
+#
+#   §13 Evals — harmonyintelligence.com, ailabwatch.org, themidasproject.com
+#     moved here from former mixed §7.
+#
+#   §15 Robustness — adversarial-training AF tag added.
+#     nicholas.carlini.com moved here from former mixed §7.
+#
+#   §16 Agent Foundations — longtermrisk.org moved from §32 (fits both; primary
+#     research agenda is agent/decision theory). acsresearch.org kept here.
+#
+#   §17 Cooperative AI — modelingcooperation.com moved from former agent-
+#     foundations section.
+#
+#   §18 Specification — AF tags for reward-hacking, goal-misgeneralization.
+#
+#   §19 Science of Deep Learning (NEW section) — timaeus.co (SLT / dev interp),
+#     singularlearningtheory.com (primary resource for SLT in AI safety).
+#
+#   §20 Automated Alignment (NEW section) — superalignment and automated-
+#     alignment-research AF tags.
+#
+#   §21 AI×Cyber — cltc.berkeley.edu, heronsec.ai, grayswan.ai/research moved
+#     from former mixed §7.
+#
+#   §22 AI×Biosecurity (NEW section) — securebio.org/ai (develops CBRN
+#     evals for frontier models, cited in model cards), councilonstrategicrisks.org
+#     (AIxBio landscape analyses).
+#
+#   §24 Disinformation (NEW section) — dfrlab.org (Atlantic Council DFRL),
+#     graphika.com (social network / disinfo analysis), contentauthenticity.org
+#     and c2pa.org (Content Authenticity Initiative / C2PA standard).
+#
+#   §25 Autonomous Weapons (NEW section) — stopkillerrobots.org (coalition
+#     campaigning for LAWS treaty), sipri.org autonomy-in-weapons-systems
+#     research page.
+#
+#   §26 AI Governance — partnershiponai.org added (major multi-stakeholder body
+#     with substantive research arm). iaseai.org moved to §27. law-ai.org and
+#     aistandardslab.org redistributed to §29/§30 where they fit better.
+#
+#   §27 International Coordination (NEW section) — internationalaisafetyreport.org
+#     (2025/2026 Bengio-led IAISR), oecd.ai (OECD AI Policy Observatory),
+#     iaseai.org (international standard-setting association).
+#
+#   §29 Standards & Auditing (NEW entries) — averi.org (Miles Brundage's
+#     AI Verification & Evaluation Research Institute, frontier AI auditing).
+#
+#   §30 Law & Economics (NEW section) — law-ai.org (law+AI institute),
+#     lawfaremedia.org (US/international policy analysis).
+#
+#   §31 Forecasting — blog.aifutures.org (AI Futures Project Substack),
+#     aifuturesmodel.com (quantitative timelines model, Kokotajlo et al.).
+#
+#   §32 X-Risk & Global Priorities (NEW section) — globalprioritiesinstitute.org
+#     (Oxford GPI), rethinkpriorities.org (RP, primary x-risk + AI welfare
+#     research), longtermrisk.org, gcri.org, forethought.org,
+#     existentialriskobservatory.org moved from advocacy.
+#
+#   §33 Structural & Systemic Risk (NEW section) — convergenceanalysis.org,
+#     longtermrisk.org (structural/competitive-dynamics focus).
+#
+#   §34 AI Ethics & Fairness (NEW section) — dair-institute.org (Timnit Gebru),
+#     ainowinstitute.org (AI Now), adalovelaceinstitute.org, partnershiponai.org,
+#     algorithmwatch.org, ajl.org (Algorithmic Justice League), fairmlbook.org.
+#
+#   §35 Sociotechnical Impact (NEW section) — datasociety.net (Data & Society),
+#     digitaleconomy.stanford.edu (Stanford Digital Economy Lab).
+#
+#   §36 Digital Minds & AI Welfare (NEW section) — eleosai.org (Eleos AI
+#     nonprofit on AI moral patienthood), prism-global.com (PRISM — world's
+#     first org dedicated to AI consciousness research, launched March 2025),
+#     ai-welfare LW tag.
+#
+#   §37 Moral Philosophy (NEW section) — GPI (foundational value theory
+#     research), Stanford Encyclopedia of Philosophy ethics-ai entry.
+#
+#   §38 Advocacy — stopkillerrobots.org added (autonomous weapons campaign).
+#     futureoflife.org kept here (prominent advocacy campaigns + FLI grants).
+#
+#   §39 Field-Building (NEW section) — 80000hours.org/ai, matsprogram.org (MATS
+#     research fellowship), sparai.org (SPAR part-time fellowship, 130+ projects),
+#     berkeleyaisafety.com (BAISI student initiative).
+#
+#   §40 Researcher Blogs — blog.redwoodresearch.org (Buck Shlegeris / Ryan
+#     Greenblatt / AI control posts), forecastingaifutures.substack.com (Alvin
+#     Ånestrand, scheming / timelines), paulfchristiano.com (scalable oversight
+#     primary author), yoshuabengio.org (Bengio safety writing + LawZero co-PI).
+#
+#   §41 Regional Orgs (NEW entries) — aisafetybrazil.org (AI Safety Brazil),
+#     aisafetysa.com (AI Safety South Africa, runs AISI fellowships).
+#     simoninstitute.ch moved here from governance as EU/Swiss regional org.
+#
+# ADDED (eleventh pass — 2026-06-13):
+#   §12 Deception — alignmentforum.org/s/r9tYkB2a8Fp4DN8yB (Hubinger et al.,
+#     "Risks from Learned Optimization" — foundational 5-part mesa-optimizer /
+#     inner alignment sequence; verified slug).
+#   §16 Agent Foundations — alignmentforum.org/s/Rm6oQRJJmhGCcLvxh (Garrabrant
+#     & Demski, "Embedded Agency" — 7-part MIRI embedded agency sequence;
+#     verified slug); alignmentforum.org/s/mzgtmmTKKn5MuCzFJ (Richard Ngo,
+#     "AGI Safety from First Principles" — 6-part sequence deriving AGI risk
+#     from first principles); alignmentforum.org/s/n945eovrA3oDueqtq (Rob
+#     Bensinger ed., "2021 MIRI Conversations" — Yudkowsky–Ngo and
+#     Yudkowsky–Christiano exchange logs on alignment difficulty).
+#   §18 Specification — alignmentforum.org/s/7CdoznhJaLEKHwvJW (TurnTrout,
+#     "Reframing Impact" — 15+ posts on impact measures, power-seeking, AUP).
+#   §32 X-Risk — foresight.org (Foresight Institute, Secure AI + Existential
+#     Hope programs; verified live).
+#   §40 Researcher Blogs — ailawpolicy.substack.com (Peter Henderson, "Trials
+#     & Errors" — AI law and policy from Princeton/Stanford JD-PhD researcher).
+#
+# ADDED (twelfth pass — 2026-06-13):
+#   §4 Education — ai-safety-atlas.com (CeSIA open AI Safety Atlas textbook;
+#     8 chapters, technical + governance tracks; endorsed by BlueDot/ML4Good).
+#   §7 Frontier Labs — anthropic.com/research/core-views-on-ai-safety
+#     (Anthropic's 2023 foundational position document on AI risks and safety
+#     strategy; distinct dense primary source from the research index).
+#   §10 Scalable Oversight — lesswrong.com/users/jacob_hilton and
+#     alignmentforum.org/users/jacob_hilton (Jacob Hilton, ARC; InstructGPT/
+#     RLHF researcher, scalable oversight). Real slug is jacob_hilton
+#     (underscore); hyphenated slug 404s.
+#   §11 Mech Interp — lesswrong.com/users/leogao (Leo Gao; sparse autoencoders,
+#     mech interp research); alignmentforum.org/users/neel-nanda-1 (Neel Nanda AF
+#     profile, 15K karma, 2216 posts; distinct from neelnanda.io already in list);
+#     alignmentforum.org/users/rhaps0dy (Adrià Garriga-Alonso; causal scrubbing,
+#     circuit discovery; real slug is rhaps0dy not adria-garriga-alonso).
+#   §12 Deception — lesswrong.com/users/evhub and alignmentforum.org/users/evhub
+#     (Evan Hubinger; both profiles distinct from evhub.github.io already in list).
+#   §13 Evals — lesswrong.com/users/jsteinhardt (Jacob Steinhardt; 6K karma,
+#     503 posts; forecasting, cognitive security, AI capabilities evals).
+#   §14 AI Control — lesswrong.com/users/lawrencec and
+#     alignmentforum.org/users/lawrencec (Lawrence Chan; METR/Redwood; AI control,
+#     oversight mechanisms; real slug is lawrencec not lawrence-chan).
+#   §16 Agent Foundations — lesswrong.com/users/abramdemski (Abram Demski;
+#     22K karma, 296 posts; embedded agency, logical uncertainty, decision theory;
+#     real slug abramdemski not abram-demski); alignmentforum.org/users/johnswentworth
+#     (John Wentworth AF profile; 63K karma; distinct from LW profile already
+#     in list).
+#   §40 Researcher Blogs — lesswrong.com/users/eliezer_yudkowsky (163K karma,
+#     1070+ posts; distinct from yudkowsky.net already in list);
+#     lesswrong.com/users/ricraz (Richard Ngo; 23K karma, 186 posts);
+#     lesswrong.com/users/turntrout (Alex Turner; 23K karma; distinct from
+#     turntrout.com already in list).
+#
+# ADDED (thirteenth pass — 2026-06-13):
+#   §10 Scalable Oversight — lesswrong.com/users/paulfchristiano (28K karma;
+#     distinct LW profile from paulfchristiano.com already in §40).
+#   §14 AI Control — lesswrong.com/users/buck and alignmentforum.org/users/buck
+#     (Buck Shlegeris; Redwood Research CEO; AI control primary author; 18K karma);
+#     lesswrong.com/users/ryan_greenblatt (26K karma; Redwood chief scientist;
+#     distinct LW profile from AF profile already in list).
+#   §15 Robustness — lesswrong.com/users/ofer (1K karma; adversarial robustness,
+#     corrigibility, x-risk posts).
+#   §16 Agent Foundations — lesswrong.com/users/davidad and
+#     alignmentforum.org/users/davidad (David Dalrymple; ARIA; formal verification
+#     + safeguarded AI; 2.3K karma).
+#   §19 Science of DL — jessehoogland.com (Jesse Hoogland; Timaeus co-founder;
+#     Singular Learning Theory research papers and essays).
+#   §22 Biosecurity — lesswrong.com/tag/biosecurity (66 tagged LW posts on
+#     biorisks, pandemic response, AI uplift in bio).
+#   §31 Forecasting — lesswrong.com/users/daniel-kokotajlo and
+#     alignmentforum.org/users/daniel-kokotajlo (35K karma; AI Futures Project;
+#     AI 2027 co-author; timelines + deceptive alignment).
+#   §36 Digital Minds — lesswrong.com/users/adele-lopez (7.1K karma; AI
+#     welfare, philosophy of mind, digital minds posts).
+#   §39 Field-Building — aisafetyideas.com (AI Safety Ideas bounty platform;
+#     235 open research questions; 501(c)(3); vetted-expert-curated).
+#   §40 Researcher Blogs — lesswrong.com/users/lc (13K karma; critical AGI
+#     analysis, AGI Ruin commentary, cybersecurity/AI safety overlap);
+#     jacquesthibodeau.com (30+ AI alignment articles 2021–2026; automated
+#     safety research, misalignment risks).
+#
+# ADDED (fourteenth pass — 2026-06-13):
+#   §5 Academic Labs — aisst.ai (Harvard AI Safety Student Team; haist.ai
+#     permanently redirects here; papers, fellowship curricula, policy guides).
+#   §10 Scalable Oversight — alignmentforum.org/users/paulfchristiano (Paul
+#     Christiano AF profile; 90 posts; scalable oversight, responsible scaling,
+#     ARC Evals; distinct from paulfchristiano.com and LW profile already in list).
+#   §11 Mech Interp — lesswrong.com/users/paul-colognese (ACS Research; 14 posts
+#     on mech interp and inner alignment); alignment.org/blog (ARC active research
+#     blog; interpretability challenges, white-box methods; distinct from
+#     alignment.org root in §16).
+#   §12 Deception — lesswrong.com/users/sil-ver (Rafael Harth; 55 posts; inner
+#     alignment "Explain like I'm 12", AI timelines, independent researcher).
+#   §14 AI Control — lesswrong.com/users/koen-holtman (corrigibility and utility
+#     preservation; 9 posts but directly on-topic independent researcher).
+#   §16 Agent Foundations — lesswrong.com/users/michaelcohen (Stuart Russell
+#     group; 16 posts; formal alignment, asymptotically unambitious AGI, value
+#     learning); alignmentforum.org/users/abramdemski (Abram Demski AF profile;
+#     132 posts; agent foundations, embedded agency; distinct from LW profile);
+#     alignmentforum.org/users/adele-lopez (logic, Chu spaces, optimization
+#     provenance); alignmentforum.org/users/michaelcohen (Michael Cohen AF;
+#     IRL in general environments, formal alignment).
+#   §33 Structural Risk — lesswrong.com/users/capybaralet (David Krueger;
+#     105 posts, 3216 karma; gradual disempowerment, systemic x-risk, Mila/
+#     Cambridge).
+#
+# ADDED (fifteenth pass — 2026-06-13):
+#   §11 Mech Interp — arthurconmy.github.io (Arthur Conmy, Google DeepMind;
+#     47+ publications on mech interp, sparse autoencoders, steering vectors).
+#   §13 Evals — aiimpacts.org/research (AI Impacts formal research reports
+#     sub-page; 10 studies on timelines, expert surveys, x-risk; distinct from
+#     aiimpacts.org root already in §31).
+#   §14 AI Control — alignmentforum.org/users/lukas-finnveden (Lukas Finnveden,
+#     Redwood Research; posts on AI-enabled coups, misalignment scenarios,
+#     automating alignment research).
+#   §29 Standards — deepmind.google/models/model-cards (DeepMind model card
+#     directory; Gemini/Gemma/Veo transparency documentation; distinct from
+#     deepmind.google/research in §7).
+#   §34 AI Ethics — aiethicsinitiative.org (MIT Media Lab + Harvard Berkman-
+#     Klein AI Ethics Initiative; AI and Justice, Information Quality, Autonomy
+#     programs; Knight/Hoffman/Hewlett funded).
+#
+# ADDED (sixteenth pass — 2026-06-13):
+#   §10 Scalable Oversight — alignmentforum.org/s/N7nDePaNabJdnbXeE (janus,
+#     "Simulators" sequence — LLMs-as-simulators framework, Waluigi Effect,
+#     semiotic physics; foundational interpretability/alignment theory).
+#   §31 Forecasting — alignmentforum.org/users/katjagrace (Katja Grace; 10K+
+#     karma, 17 years; AI x-risk, deceleration arguments, AI Impacts founder;
+#     distinct AF profile from katjagrace.com already in §40).
+#   §33 Structural Risk — alignmentforum.org/users/tobias_baumann (Tobias
+#     Baumann; 148 posts; s-risks, AI welfare, longtermist ethics).
+#   §40 Researcher Blogs — alignmentforum.org/users/riceissa (Issa Rice;
+#     decision theory, HRAD, AI safety timelines); issarice.com (Issa Rice
+#     personal site — AI Watch hub, timeline projects; distinct from
+#     aiwatch.issarice.com already in §1); danielfilan.com (Daniel Filan;
+#     AXRP podcast host; interpretability, IRL; PhD under Stuart Russell).
+#
+# ADDED (seventeenth pass — 2026-06-13):
+#   §8 Technical Orgs — princint.ai (Principles of Intelligence / PIBBSS
+#     rebranded; AI safety fellowship org; alumni at Anthropic/Google/Oxford);
+#     princint.ai/research (2023–2025 fellow publications on interp/governance/
+#     multi-agent/alignment; denser entry point than root).
+#   §13 Evals — lesswrong.com/users/alex-mallen (Alex Mallen, Redwood Research;
+#     27 posts on behavioral selection, fitness-seeking AIs, misalignment
+#     detection).
+#   §39 Field-Building — lesswrong.com/users/Raemon (Raymond Arnold, LW admin;
+#     community/field-building essays; dense link-out to AI safety meta-work).
+#   §40 Researcher Blogs — alignmentforum.org/users/rohin-shah (Rohin Shah
+#     AF profile; 75 posts; distinct from rohinshah.com already in list).
+#
+# ADDED (eighteenth pass — 2026-06-13):
+#   §3 Newsletters — aipolicyinsights.substack.com (Mathias Bonde; AI policy
+#     developments newsletter).
+#   §11 Mech Interp — alignmentforum.org/users/paul-colognese (AF profile;
+#     mech interp, objective detection, deception prevention; distinct from
+#     LW profile already in §11).
+#   §13 Evals — alignmentforum.org/users/alex-mallen (AF profile; behavioral
+#     selection, fitness-seeking AI, misalignment detection; distinct from
+#     LW profile already in §13).
+#   §16 Agent Foundations — lesswrong.com/tag/acausal-trade (71+ posts;
+#     acausal cooperation, multiverse game theory, decision theory).
+#   §17 Cooperative AI — lesswrong.com/tag/voting-theory (64+ posts; voting
+#     mechanisms, social choice for coordination/cooperative AI).
+#   §18 Specification — lesswrong.com/tag/shard-theory and
+#     alignmentforum.org/tag/shard-theory (57+/36+ posts; shard theory of
+#     value formation in RL agents; core alignment research program).
+#   §40 Researcher Blogs — jessic.at (Jessica Taylor; decision theory,
+#     quantilizers, alignment, formal methods; MIRI decision theory primary
+#     researcher); leesharkey.github.io (Lee Sharkey, Metawondering; AI
+#     safety policy, neuroscience-for-AI, PRISM group);
+#     lesswrong.com/users/rohin-shah (Rohin Shah LW profile; correct slug
+#     is rohin-shah with hyphen; distinct from rohinshah.com);
+#     lesswrong.com/users/nate-thomas (mech interp, causal scrubbing,
+#     adversarial training; Redwood Research).
+#
+# ADDED (nineteenth pass — 2026-06-13):
+#   §5 Academic Labs — jsteinhardt.stat.berkeley.edu (Jacob Steinhardt
+#     Berkeley page; interpretability, robustness, reward hacking, Transluce
+#     founder; distinct from jsteinhardt LW profile in §13).
+#   §11 Mech Interp — lesswrong.com/users/tao-lin (causal scrubbing,
+#     induction heads, paren balance; METR-affiliated mech interp).
+#   §18 Specification — lesswrong.com/users/lauro-langosco and
+#     alignmentforum.org/users/lauro-langosco (Lauro Langosco; inner
+#     alignment, objective robustness; distinct LW + AF profiles).
+#   §31 Forecasting — lesswrong.com/users/ajeya-cotra (3181 karma; bio
+#     anchors timelines, ELK, transformative AI risk; Open Philanthropy);
+#     alignmentforum.org/users/ajeya-cotra (AF profile; distinct entry);
+#     nunosempere.com (Nuno Sempere; Samotsvety forecasting + Sentinel
+#     global-catastrophic-risk monitoring; dense personal hub).
+#   §38 Advocacy — lesswrong.com/users/joepio (Joep Meindertsma; PauseAI
+#     founder; pause-AI advocacy; canonical slug is joepio).
+#   §40 Researcher Blogs — alexirpan.com (Alex Irpan; Google DeepMind AGI
+#     Safety; "Sorta Insightful" RL/alignment blog).
+#
+# MOVED (URL same, section changed for better taxonomy fit):
+#   transformer-circuits.pub  §3→§11 (mech interp primary source, not a lab page)
+#   openphilanthropy.org      §8→§9  (funder with research arm)
+#   harmonyintelligence.com   §8→§13 (evals/dangerous-capabilities focus)
+#   ailabwatch.org            §8→§13 (evals/dangerous-capabilities focus)
+#   themidasproject.com       §8→§13 (evals/dangerous-capabilities focus)
+#   nicholas.carlini.com      §7→§15 (adversarial ML / robustness primary)
+#   cltc.berkeley.edu         §7→§21 (AI×cyber research center)
+#   heronsec.ai               §7→§21 (AI security org)
+#   grayswan.ai/research      §8→§21 (AI security research; root stays in §8)
+#   timaeus.co                §8→§19 (SLT / science of deep learning primary)
+#   acsresearch.org           §14→§16 (agent foundations; removed §14 dup)
+#   aigi.ox.ac.uk             §8,§14→§5 (academic center; removed §8,§14 dups)
+#   longtermrisk.org          §6→§32 (existential risk / longtermism primary)
+#   modelingcooperation.com   §6→§17 (cooperative AI primary)
+#   iaseai.org                §8→§27 (international standard-setting body)
+#   aistandardslab.org        §8→§29 (standards/auditing fit)
+#   law-ai.org                §8→§30 (law and AI fit)
+#   gcri.org                  §8→§32 (existential risk research)
+#   forethought.org           §8→§32 (global priorities / post-AGI research)
+#   existentialriskobservatory.org §9→§32 (x-risk observatory, not advocacy)
+#   convergenceanalysis.org   §8→§33 (structural/systemic risk focus)
+#   cfg.eu                    §8→§41 (EU regional org)
+#   simoninstitute.ch         §8→§41 (Swiss/European regional think tank)
+#   aisafety.asia             §8→§41 (Asia regional org)
+#   aigs.ca                   §8→§41 (Canada regional org)
+#   newsletter.mlsafety.org   §7→§3  (newsletter, not an evals org)
+#
+# VERIFIED / SLUG-CORRECTED (live-fetched during curation):
+#   lesswrong.com/tag/debate → corrected to /tag/ai-debate (actual slug)
+#   lesswrong.com/tag/specification-gaming → 404; replaced with
+#     /tag/mesa-optimization in §18 (verified EXISTS)
+#   alignmentforum.org/tag/weak-to-strong-generalization → 404;
+#     moved to UNVERIFIED; §10 uses lesswrong.com/tag/iterated-amplification
+#   alignmentforum.org/tag/superalignment → 404; moved to UNVERIFIED
+#   alignmentforum.org/tag/automated-alignment-research → 404;
+#     §20 replaced with alignmentforum.org/tag/iterated-amplification
+#   alignmentforum.org/tag/reward-modeling → 404; moved to UNVERIFIED
+#   forum.effectivealtruism.org/topics/digital-minds → 404;
+#     §36 replaced with lesswrong.com/tag/ai-consciousness (verified EXISTS)
+#   secureaidproject.org → typo fixed to secureaiproject.org
+#
+# ADDED (2026-06-13 tenth pass — verified via live fetch):
+#
+#   §40 — lesswrong.com/users/wei_dai (Wei Dai; 46k karma, 152 posts;
+#     foundational Updateless Decision Theory and AI alignment work),
+#     lesswrong.com/users/cousin_it (cousin_it; 33k karma, 145 posts;
+#     decision theory and agent foundations),
+#     lesswrong.com/users/orthonormal (18k karma; AI safety and MIRI-
+#     adjacent alignment), lesswrong.com/users/habryka4 (Ben Habryka;
+#     61k karma, 296 posts; runs Lightcone/LessWrong; meta-research),
+#     lesswrong.com/users/nostalgebraist (9k karma; ML/safety crossover,
+#     language models and alignment-adjacent topics),
+#     jesseclifton.substack.com (Jesse Clifton, CLR; moral uncertainty,
+#     decision theory, EA epistemology through 2025),
+#     brianchristian.org (Brian Christian; author of The Alignment Problem;
+#     mainstream AI alignment communication)
+#
+#   NOTE: University AI safety student group websites (Harvard, Stanford,
+#   MIT, CMU, Oxford, UCL, Yale, Cornell, UChicago, Columbia) were all
+#   verified and found to either fail DNS or have inaccessible pages —
+#   these groups lack crawlable web presence and were not added.
+#
+# ADDED (2026-06-13 ninth pass — verified via live fetch):
+#
+#   §3  — alignment.substack.com ('Alignment at All Levels' newsletter;
+#     AI ethics and alignment across technical and societal dimensions)
+#
+#   §5  — cs.toronto.edu/~duvenaud/ (David Duvenaud, UofT / Anthropic
+#     sabbatical; AGI governance, catastrophic risk, sabotage evals)
+#
+#   §20 — lesswrong.com/tag/factored-cognition (decomposing complex
+#     reasoning into subtasks; linked to IDA and scalable oversight),
+#     alignmentforum.org/tag/factored-cognition (AF mirror of same)
+#
+#   §28 — aspi.org.au/programs/critical-technology-tracker/ (ASPI
+#     Australian critical technology tracker; AI, semiconductor,
+#     and compute competition tracking)
+#
+#   §34 — aiethics.world (AI ethics training, consulting, certification;
+#     AI governance and cultural frameworks)
+#
+#   §40 — nickbostrom.com (Nick Bostrom; superintelligence, AGI
+#     governance, x-risk, digital minds), tobyord.com (Toby Ord;
+#     The Precipice, Oxford AI Governance, existential risk),
+#     katjagrace.com (Katja Grace; AI Impacts founder, timelines,
+#     empirical x-risk questions), lesswrong.com/users/quintin-pope
+#     (alignment, shard theory of values), lesswrong.com/users/matthew-barnett
+#     (Epoch researcher; AI timelines, safety discourse),
+#     lesswrong.com/users/david-johnston (interpretability, anomaly
+#     detection, AI control), nintil.com (José Ricón; Claude's
+#     constitution, longevity/AI), lesswrong.com/users/vaniver
+#     (MIRI-affiliated; alignment and existential risk strategy),
+#     alignmentforum.org/users/mark-xu (ELK, deceptive alignment,
+#     ontology identification, ARC), alignmentforum.org/users/
+#     ryan_greenblatt (Redwood Research chief scientist; alignment
+#     faking, AI control, reward hacking)
+#
+# ADDED (2026-06-13 eighth pass — verified via live fetch):
+#
+#   §14 — lesswrong.com/tag/myopia (myopic training as AI control; 40+ posts),
+#     lesswrong.com/tag/shutdown-problem (safe-shutdown / indifference to
+#     stopping), lesswrong.com/tag/interruptibility (safe interruptibility for
+#     RL agents; Orseau & Armstrong canonical), anthropic.com/research/
+#     alignment-faking (Dec 2024 landmark paper on strategic deception during
+#     training), redwoodresearch.org/research (publications index: AI control
+#     protocols, BashArena, adversarial training — primary AI control org)
+#
+#   §21 — blog.trailofbits.com (security blog; prompt injection, agentic
+#     browser vulns, LLM code analysis), aivillage.org (DEF CON AI Village;
+#     AI security hacker/researcher community)
+#
+#   §22 — gcsp.ch (Geneva Centre for Security Policy; agentic AI,
+#     military AI implications, CBRN/emerging threats)
+#
+#   §25 — article36.org (UK advocacy for legal controls on LAWS),
+#     autonomousweapons.org (research and advocacy hub on LAWS; tracks
+#     national positions and systems in development),
+#     ieee-ras.org/robot-ethics (IEEE RAS ethics committee; lethal
+#     force authorization, autonomous systems ethics),
+#     unidir.org/ai (UNIDIR AI portal; military AI governance, inadvertent
+#     escalation, hosts 2026 Global Conference on AI, Security and Ethics)
+#
+#   §26 — sciencepolicyjournal.org (Journal of Science Policy & Governance;
+#     peer-reviewed, covers AI governance; UNESCO/AAAS partnerships)
+#
+#   §30 — cyberlaw.stanford.edu (Stanford Center for Internet & Society;
+#     AI law, deepfakes, copyright, platform liability),
+#     fpf.org (Future of Privacy Forum; AI legislation, biometrics,
+#     state privacy laws as of June 2026)
+#
+# ADDED (2026-06-13 seventh pass — verified via live fetch):
+#
+#   §1  — lightconeinfrastructure.com (Lightcone Infrastructure; nonprofit
+#     that builds and operates LessWrong and the Alignment Forum)
+#
+#   §10 — interconnects.ai (Nathan Lambert, 70k+ subscribers; RLHF,
+#     post-training alignment, open-source AI analysis),
+#     alignmentforum.org/s/EmDuGeRw749sD3GKd (Paul Christiano's 24-post IDA
+#     sequence on iterated amplification and scalable oversight)
+#
+#   §16 — lesswrong.com/users/scott-garrabrant (embedded agents, Goodhart
+#     taxonomy, finite factored sets; formal agent-foundations research)
+#
+#   §17 — casparoesterheld.com (Caspar Oesterheld; cooperative AI, UDT/CDT
+#     decision theory, multiverse ethics, mechanism design for alignment)
+#
+#   §40 — lesswrong.com/users/lukeprog (Luke Muehlhauser; 418 posts, AI
+#     safety, open philanthropy alignment, metaethics over 17 years),
+#     lesswrong.com/users/so8res (Nate Soares / MIRI; correct slug so8res,
+#     not nate-soares; corrigibility, deceptiveness, alignment hardness),
+#     simonwillison.net (Simon Willison; prompt injection, AI governance,
+#     data exfiltration risks; extensive AI safety practitioner coverage),
+#     collinpburns.com (Collin Burns; ELK, weak-to-strong generalization,
+#     interpretability; correct URL collinpburns.com not collinburns.com),
+#     adam.scherlis.com (Adam Scherlis; inner misalignment in LLMs,
+#     interpretability of GPT-2 embeddings, mesa-optimization),
+#     alignmentforum.org/s/FaEBwhhe3otzYKGQt (Pragmatic AI Safety sequence;
+#     ML-grounded, sociotechnical framing of x-risk problems)
+#
+# ADDED (2026-06-13 sixth pass — verified via live fetch):
+#
+#   §10 — huggingface.co/blog/rlhf (widely cited 3-stage RLHF primer),
+#     rlhfbook.com (open textbook on RLHF and post-training methods)
+#
+#   §12 — anthropic.com/research/sleeper-agents-... (Sleeper Agents paper;
+#     backdoor behaviors that persist through safety fine-tuning; model
+#     organisms of deceptive alignment)
+#
+#   §23 — atlas.mitre.org (MITRE ATLAS adversarial ML threat matrix),
+#     airc.nist.gov (NIST AI RMF Resource Center; TEVV guidance),
+#     adversa.ai/blog (red-teaming, jailbreaks, AI risk assessment),
+#     hiddenlayer.com/research (AI security; supply chain, agentic risks),
+#     lakera.ai/research (prompt injection defenses, autonomous AI security)
+#
+#   §40 — jan.leike.name (Jan Leike, Anthropic alignment science lead;
+#     ex-OpenAI safety team), lesswrong.com/users/johnswentworth
+#     (John Wentworth; natural abstractions, macro interpretability),
+#     musingsandroughdrafts.com (Abram Demski; decision theory,
+#     agent foundations, rough-draft alignment ideas)
+#
+# ADDED (2026-06-13 fifth pass — verified via live fetch):
+#
+#   §3  — normaltech.ai (formerly aisnakeoil.com; Narayanan & Kapoor
+#     AI policy/governance analysis), understandingai.org (Timothy Lee;
+#     policy-focused AI explanations, 265k subscribers)
+#
+#   §6  — arxiv.org/a/olah_c_1 (Chris Olah; mechanistic interpretability,
+#     sparse autoencoders, neural network features)
+#
+#   §9  — funds.effectivealtruism.org/funds/far-future (Long-Term Future
+#     Fund; grants for technical AI safety and global catastrophic risk work)
+#
+#   §29 — facctconference.org (ACM FAccT; leading venue on fairness,
+#     accountability, transparency), europarl.europa.eu EU AI Act overview,
+#     digital-strategy.ec.europa.eu EU AI policy hub
+#
+#   §33 — lesswrong.com/tag/power-seeking-ai (27 posts on instrumental
+#     convergence / power accumulation as safety property),
+#     lesswrong.com/tag/multipolar-scenarios (29 posts on competitive
+#     dynamics / no-single-dominant-agent futures)
+#
+#   §34 — standards.ieee.org/initiatives/autonomous-intelligence-systems/
+#     (IEEE 7000-series ethical AI; CertifAIEd certification — distinct
+#     from industry-connections page in §29), declarationmontreal-iaresponsable.com
+#     (Montreal Declaration for Responsible AI; University of Montreal;
+#     multilateral ethics principles in 10 languages)
+#
+#   §40 — evhub.github.io (Evan Hubinger; 'Risks from Learned Optimization'
+#     and 11 AI safety proposals), acritch.com (Andrew Critch; ARCHES,
+#     societal-scale AI safety, game-theoretic approaches)
+#
+# ADDED (2026-06-13 fourth pass — verified via live fetch):
+#
+#   §20 — lesswrong.com/tag/ai-safety-via-debate (debate as scalable
+#     oversight mechanism; Beth Barnes, Paul Christiano et al. posts)
+#
+#   §24 — lesswrong.com/tag/information-hazards (Bostrom typology;
+#     dual-use / misuse potential of information relevant to AI)
+#
+#   §31 — hai.stanford.edu/ai-index (Stanford HAI AI Index; annual
+#     authoritative report tracking AI trends, governance, and policy)
+#
+#   §40 — yudkowsky.net (Eliezer Yudkowsky; foundational AI safety
+#     essays and AGI risk arguments), adamjermyn.com (Adam Jermyn,
+#     Anthropic; AI safety/agency blog), ethanperez.net (Ethan Perez,
+#     Anthropic; deceptive AI detection, red-teaming, jailbreak defenses),
+#     owainevans.github.io (Owain Evans; TruthfulQA, emergent misalignment,
+#     situational awareness, out-of-context reasoning)
+#
+#   §41 — aisafetyindia.org (AI Safety India Network; training and
+#     community for Indian researchers), rediai.org (REDIA; Mexican
+#     AI regulation and responsible development org),
+#     aisafety.sg (Singapore AI Safety Hub; SE Asia entry point)
+#
+# ADDED (2026-06-13 third pass — verified via live fetch):
+#
+#   §13 — incidentdatabase.ai (AI Incident Database; real-world AI failures
+#     catalogue used for evaluations, red-teaming, and responsible deployment)
+#
+#   §15 — robustbench.github.io (standardized adversarial robustness
+#     benchmark with leaderboards), cleverhans.io (Papernot & Goodfellow ML
+#     security blog), lesswrong.com/tag/adversarial-examples,
+#     jailbreakbench.github.io (standardized LLM jailbreak benchmark),
+#     llm-attacks.org (GCG adversarial suffix attack project site)
+#
+#   §17 — lesswrong.com/tag/game-theory (rational actor incentives,
+#     cooperation/conflict dynamics relevant to multi-agent AI safety)
+#
+#   §19 — lesswrong.com/tag/singular-learning-theory,
+#     alignmentforum.org/tag/singular-learning-theory (Watanabe SLT tags)
+#
+#   §23 — nist.gov/artificial-intelligence (NIST AI hub: AI RMF, trust
+#     frameworks, standards; distinct from /chips §28 and /caisi §13)
+#
+#   §28 — csis.org/programs/strategic-technologies-program (CSIS strategic
+#     tech; semiconductor competition, chip policy, AI geopolitics)
+#
+# UPDATED (third pass):
+#   far.ai/ → far.ai/research (denser research page per entry-point rules)
+#
+# ADDED (2026-06-13 second pass — verified via live fetch):
+#
+#   §10 — lesswrong.com/tag/rlhf (LW RLHF tag; AF rlhf already in §2)
+#
+#   §12 — lesswrong.com/tag/sycophancy, alignmentforum.org/tag/sycophancy
+#     (sycophancy / undeserved agreement; reward tampering & consistency)
+#
+#   §14 — lesswrong.com/tag/eliciting-latent-knowledge,
+#     alignmentforum.org/tag/eliciting-latent-knowledge
+#     (ELK: extracting AI's hidden beliefs to prevent deceptive outcomes)
+#
+#   §18 — lesswrong.com/tag/reward-hacking (LW; AF version in §2),
+#     lesswrong.com/tag/inner-alignment, alignmentforum.org/tag/inner-alignment
+#     (mesa-optimizer / inner misalignment thread)
+#
+#   §22 — biosecuritycentral.org (Georgetown biosafety/biosecurity library)
+#
+#   §25 — icrc.org/en/law-and-policy/autonomous-weapons
+#     (ICRC primary hub; position papers & advocacy through 2026)
+#
+#   §27 — un.org/techenvoy/ai-advisory-body (32-expert UN HLAB on AI;
+#     globally inclusive AI governance roadmap)
+#     brookings.edu/topic/artificial-intelligence/ (Brookings AI policy hub)
+#
+#   §28 — nist.gov/chips (CHIPS and Science Act hub; US semiconductor policy)
+#
+#   §29 — oecd.ai/en/ai-principles (OECD AI Principles; 47 adherents),
+#     standards.ieee.org/industry-connections/ec/autonomous-systems/ (IEEE 7000
+#     series on ethics of autonomous and intelligent systems),
+#     partnershiponai.org (150+ member org; responsible AI frameworks)
+#
+#   §30 — techpolicy.press (nonprofit AI/tech governance media),
+#     eff.org/ai (EFF; civil-liberties angle on AI law and liability)
+#
+#   §35 — cyber.harvard.edu/research/ai (Berkman Klein AI ethics),
+#     humanetech.com (Center for Humane Technology),
+#     airesponsibly.net (NYU Center for Responsible AI),
+#     aiethicslab.com (Cambridge AI Ethics Lab; global principles mapping)
+#
+#   §36 — sentienceinstitute.org/research (digital minds, AI moral
+#     patienthood, AIMS survey on public perceptions of AI sentience)
+#
+#   §37 — plato.stanford.edu/entries/moral-realism/ (SEP metaethics
+#     foundational entry), lesswrong.com/tag/moral-uncertainty,
+#     forum.effectivealtruism.org/topics/moral-philosophy
+#
+#   §39 — aisafety.camp (10 hrs/week 3.5-month research training program),
+#     stampy.ai (AI safety education Q&A platform),
+#     mlsafety.org (CAIS education hub; courses, newsletter, community)
+#
+#   §40 — turntrout.com (Alex Turner / TurnTrout; AUP, shard theory, interp),
+#     beren.io (Beren Millidge; AI safety, post-AGI futures, neuro-ML)
+#
+# UPDATED (URL corrected):
+#   metr.org/ → metr.org/research (denser research page per entry-point rules)
+#
+# REMOVED (second pass):
+#   luthienresearch.org — redirects to luthien.cc (dev tooling for Claude
+#     Code; not AI safety research — off-scope)
+#
+# REMOVED (duplicates eliminated):
+#   transformer-circuits.pub  duplicate in former §3 (kept in §11 only)
+#   acsresearch.org           duplicate in former §14 (kept in §16 only)
+#   aigi.ox.ac.uk             duplicate in former §8 and §14 (kept in §5 only)
+#
+# ADDED (twentieth pass — 2026-06-13 — verified via live fetch):
+#
+#   §3  Newsletters — clear-eyed.ai (Steven Adler, ex-OpenAI safety researcher;
+#     newsletter on AI safety analysis and policy, 6,000+ subscribers).
+#
+#   §8  Technical Orgs — wiserhuman.ai (founded Jan 2025; AI control research
+#     through behavioral design — making safe behavior instrumentally rational
+#     for agents via insider-risk and situational crime-prevention frameworks;
+#     publishes Monte Carlo risk modeling and agentic misalignment research).
+#
+#   §13 Evaluations — inspect.aisi.org.uk (UK AISI's Inspect framework for
+#     LLM evaluation; open-source, 200+ pre-built evaluations, sandboxing
+#     and tool-approval infrastructure for running untrusted model code).
+#
+#   §15 Robustness — satml.org (4th IEEE Conference on Secure and Trustworthy
+#     Machine Learning 2026; 40+ papers on adversarial ML, jailbreaks, model
+#     security, privacy, and prompt injection; substantive peer-reviewed venue).
+#
+#   §30 Law & Liability — legalsafetylab.org (Dutch nonprofit Legal Safety Lab;
+#     strategic legal advocacy in the European sphere on AI/biotech/nuclear
+#     risks; applies legal frameworks to dual-use dilemma; publishes analysis).
+#
+#   §38 Advocacy — moratorium.ai (global AI moratorium campaign; substantive
+#     site explaining alignment problem, convergent instrumental goals, and
+#     policy proposals; cites Hinton/Yudkowsky/Bengio/Hassabis warnings).
+#
+#   §40 Researcher Blogs — ziyuewang.substack.com ("Belay the Future";
+#     Ziyue Wang; essays on AGI safety and human-centered AI futures).
+#
+#   §41 Regional Orgs (large expansion across underrepresented regions):
+#     aisi.go.jp — Japan AI Safety Institute; government body publishing
+#       eval frameworks (JAI-Trust benchmark), security research, and the
+#       National Status Report on AI Safety in Japan 2025.
+#     aisi.re.kr — Korea AI Safety Institute (ETRI-affiliated); government
+#       body for AI risk assessment, safety policy, and international
+#       cooperation on frontier AI safety.
+#     gradientinstitute.org — Gradient Institute, Australia; independent
+#       nonprofit AI safety/ethics research org; partners with Australian
+#       government (DISR guidance for AI adoption, 2025); publishes
+#       multi-agent risk analysis and sociotechnical impact reports.
+#     australiansforaisafety.com.au — Australians for AI Safety; expert
+#       coalition (490+ signatories) publishing policy recommendations,
+#       open letters on biosecurity, and polling data on AI governance.
+#     aisafetyaotearoa.org — AI Safety Aotearoa, New Zealand; independent
+#       advocacy publishing reports (AI harms to NZ youth), alignment
+#       explainers, and policy analysis on governance and deepfakes.
+#     globalcenter.ai — Global Center on AI Governance, Cape Town; Africa's
+#       leading AI governance research hub; publishes The Algorithmic Review,
+#       trains professionals, and leads the Global Index on Responsible AI.
+#     aipolicy.africa — Africa AI Policy Lab (LawyersHub Africa); tracks
+#       54-nation AI governance readiness; incident register, daily
+#       intelligence briefings, AI Readiness Index, and open consultations.
+#     ai.uct.ac.za/african-hub-ai-safety-peace-security — UCT African Hub
+#       on AI Safety, Peace and Security; collaborative research with PhD
+#       programs, exchange partnerships, and red-teaming workshops.
+#     makini.tech — Makini AI, Nairobi; open-source bias detection for
+#       African languages; published AfricaBias-SW-FR (35,285 annotated
+#       sentences, first large-scale African-language bias dataset).
+#     aismx.org — AI Safety Mexico; published academic survey on AI safety
+#       perceptions; VIGÍA regulatory monitoring platform; 6+ courses.
+#     baish.com.ar — Buenos Aires AI Safety Hub (Argentina); 120+ members,
+#       3+ published papers, educational programs in technical safety and
+#       governance; Talent Network for Latin American AI safety careers.
+#     tutke.org/en — Tutke (Finnish Center for Safe AI); published 15
+#       parliamentary recommendations across 6 AI safety domains for
+#       Finland's 2027 elections; blog, newsletter, reading groups.
+#     alter.org.il — ALTER, Israel; long-term future resilience nonprofit
+#       covering x-risk including AI; academic research and policy
+#       advocacy; member of US AISIC and IASEAI.
+#
+# FILTERED (searched and verified non-qualifying during this pass):
+#   aisafetyanz.com.au   — community logistics only (Facebook groups,
+#     career advising, event listing); no substantive content output.
+#   enais.co             — networking org (city hubs, member directory);
+#     no independent content production.
+#   constellation.org    — workspace/fellowship logistics (Berkeley hub);
+#     logistics-first, research is a byproduct of convening.
+#   oaisi.org (Oxford AISI) — recruitment/logistics hub; no research output.
+#   aisafety.tokyo       — study-group/event listings only.
+#   caish.org            — logistics/educational hub; no primary research.
+#   sus.cat              — personal interests page, no research content.
+#   lasr-lab.org / lasr.co.uk — ECONNREFUSED / domain for sale; dead.
+#   aisafety.ae          — consulting/training service, not research publisher.
+#   linch.substack.com   — unclear AI safety focus; unconfirmed author.
+#   manifund.org         — HTTP 429; could not verify; moved to UNVERIFIED.
+#
+# ADDED (twenty-first pass — 2026-06-13 — verified via live fetch):
+#
+#   §5  Academic Labs — aisafety.stanford.edu (Stanford Center for AI Safety;
+#     formal five-pillar research center: formal methods, learning & control,
+#     transparency, governance, human-AI interaction; publishes white papers
+#     and research); saferobotics.princeton.edu (Princeton Safe Robotics Lab;
+#     control theory + game theory for AI safety guarantees; active NeurIPS/
+#     ICRA/RSS publications); imperial.ac.uk/frontier-ai (Thomson Reuters–
+#     Imperial Frontier AI Research Lab; launched Dec 2025 / May 2026;
+#     foundational AI safety and reliability research; 5-year partnership).
+#
+#   §8  Technical Orgs — lasrlabs.org (London AI Safety Research Labs;
+#     13-week supervised research program; all Summer 2024 papers accepted
+#     to NeurIPS workshops; topics: interpretability, AI control, deception,
+#     steganography; alumni at UK AISI, Apollo Research, Open Philanthropy).
+#
+#   §18 Specification — lesswrong.com/tag/value-learning (183 posts; value
+#     learning for AGI alignment, IRL foundations, Dewey 2011 framework);
+#     alignmentforum.org/tag/value-learning (102 posts; utility function
+#     learning and preference aggregation for aligned AGI);
+#     lesswrong.com/tag/inverse-reinforcement-learning (40 posts; IRL
+#     for cooperative AI and human-values alignment).
+#
+#   §19 Science of DL — lesswrong.com/tag/scaling-laws (80 posts; power-law
+#     scaling of neural networks by compute, parameters, dataset);
+#     alignmentforum.org/tag/scaling-laws (26 posts; compute-optimal training
+#     and alignment implications of scaling).
+#
+#   §20 Automated Alignment — lesswrong.com/tag/automating-alignment (129 posts;
+#     cluster of plans involving AI significantly helping alignment research,
+#     including tool-AI and self-improving AGI scenarios);
+#     alignmentforum.org/tag/automating-alignment (51 posts; AI-assisted
+#     alignment research, superalignment, Davidad's plan).
+#
+#   §22 Biosecurity — nti.org (Nuclear Threat Initiative; major org covering
+#     AI+biosecurity risks, AI-enabled bioweapons, dual-use biology, and
+#     global biological policy; returned HTTP 403 from bot-protection but
+#     is a publicly known active org); centerforhealthsecurity.org (Johns
+#     Hopkins Center for Health Security; WHO collaborating center on
+#     biological weapons prevention; publishes AI+biosecurity research; 403).
+#
+#   §28 Compute Governance — cnas.org (Center for a New American Security;
+#     Technology & National Security program covers AI chip policy, US-China
+#     AI competition, compute export controls, and AI economic security;
+#     publishes reports e.g. "American AI Companies Can't Get Enough Chips").
+#
+#   §40 Researcher Blogs — darioamodei.com (Dario Amodei, Anthropic CEO;
+#     substantive essays: "Machines of Loving Grace", "The Urgency of
+#     Interpretability", AI policy and export controls; recent 2025 content).
+#
+# FILTERED (twenty-first pass):
+#   lesswrong.com/tag/multi-agent-safety — stub tag (1 post); too thin.
+#   lesswrong.com/tag/mechanism-design   — 154 posts but general game theory
+#     (voting, auctions, regulation); not AI-coordination specific.
+#   lesswrong.com/tag/gradient-descent   — 11 posts; too thin for §19.
+#   saferobotics.princeton.edu → §5 (not §16: formal academic center, not
+#     agent-foundations theory group).
+#
+# ADDED (twenty-second pass — 2026-06-13 — multi-agent verified search):
+#
+#   §3  Newsletters — brief.montrealethics.ai (Montreal AI Ethics Institute
+#     weekly brief, 21K+ subscribers); artificialintelligenceact.substack.com
+#     (Risto Uuk, EU AI Act tracker, 55K subscribers);
+#     futurematters.substack.com (monthly longtermism/x-risk digest);
+#     aipolicyus.substack.com (Center for AI Policy, catastrophic-risk focus);
+#     gcrpolicy.substack.com (GCR Policy Newsletter, global catastrophic risk);
+#     aiglobalgovernance.substack.com (bilingual EN/FR global AI governance);
+#     hightechir.substack.com (Technopolitik — India geopolitical angle on AI);
+#     europeanai.substack.com (European AI Newsletter, 3K+ subscribers);
+#     navigatingrisks.ai (governance of transformative AI risks for policymakers);
+#     luizasnewsletter.com (Luiza Jarovsky, 95K+ subs, AI policy/ethics/regulation).
+#
+#   §4  Education — course.mlsafety.org (CAIS/Hendrycks 23-session Intro to ML
+#     Safety curriculum; free online); vkrakovna.wordpress.com/ai-safety-resources
+#     (Victoria Krakovna curated AI safety reading list, regularly updated).
+#
+#   §5  Academic Labs — oatml.cs.ox.ac.uk (Oxford OATML, uncertainty & LLM safety);
+#     spylab.ai (ETH Zurich SPY Lab, Florian Tramèr, adversarial ML/model security);
+#     kempnerinstitute.harvard.edu (Harvard Kempner Institute, mech interp +
+#     AI failure modes); srinstitute.utoronto.ca (Schwartz Reisman Institute,
+#     U Toronto, AI safety/ethics/governance, Grosse & Duvenaud chairs);
+#     mila.quebec/en/research/strategic-priorities/responsible-ai (Mila/Bengio,
+#     alignment, control, AI Safety Studio, international safety reports);
+#     crfm.stanford.edu (Stanford CRFM, HELM safety benchmark, foundation model
+#     evals); lamarr-institute.org (Lamarr Institute, 13 German universities,
+#     trustworthy AI, robustness, EU AI Act); hessian.ai (Hessian.AI, responsible
+#     AI across 13 German universities); tuebingen.ai (Tübingen AI Center,
+#     adversarial robustness, fairness, causality); ntu.edu.sg/dtc (NTU Digital
+#     Trust Centre Singapore, national AI safety R&D hub); aisi.dev (Georgia Tech
+#     AI Safety Initiative, interpretability, robustness, evals);
+#     pli.princeton.edu (Princeton Language and Intelligence, AI safety seminars).
+#
+#   §6  arXiv — arxiv.org/a/bowman_s_1 (Sam Bowman, NLP safety, scalable oversight);
+#     arxiv.org/a/irving_g_1 (Geoffrey Irving, AI safety via debate, UK AISI Chief
+#     Scientist); arxiv.org/a/everitt_t_1 (Tom Everitt, reward tampering, causal
+#     incentives, agent foundations).
+#
+#   §8  Technical Orgs — guidelabs.ai (Guide Labs, inherently interpretable language
+#     models, 20+ papers at top venues); decoderesearch.org (Decode Research, open-
+#     source SAEs — SAELens, Neuronpedia partner, DeepMind Gemma Scope); microsoft
+#     .com/.../stac.../publications/ (Microsoft Sociotechnical Alignment Center,
+#     peer-reviewed research on AI evaluation and risk measurement); labs.scale.com
+#     /papers (Scale Labs, red-teaming, jailbreaks, monitorability, FORTRESS/WMDP).
+#
+#   §10 Scalable Oversight — openai.com/index/weak-to-strong-generalization (OpenAI
+#     primary W2SG research page); alignmentforum.org/w/scalable-oversight (AF wiki,
+#     living resource linking all major scalable-oversight papers); users/geoffrey-
+#     irving on AF + LW (UK AISI Chief Scientist, debate, prover-estimator debate);
+#     eleuther.ai/projects/elk (EleutherAI ELK project: Tuned Lens, CCS, honest AI);
+#     alignment.anthropic.com/2025/recommended-directions (Anthropic Alignment Science
+#     recommended 2025 research directions, dense links into field).
+#
+#   §11 Mech Interp — github.com/TransformerLensOrg/TransformerLens (primary open-
+#     source mech interp library, 3.5K stars); github.com/jbloomAus/SAELens (leading
+#     SAE training library, 1.4K stars, Decode Research); github.com/andyzoujm/
+#     representation-engineering (RepE codebase, top-down AI transparency);
+#     users/joseph-bloom AF (UK AISI, co-founder Decode Research, SAEBench);
+#     users/callummcdougall AF + LW (Google DeepMind mech interp team, ARENA
+#     director); users/hoagy AF (Hoagy Cunningham, co-author of seminal SAE paper);
+#     timaeus.co/research (Timaeus research index, distinct from timaeus.co root in
+#     §19; developmental interpretability papers); deepmind.google/models/gemma/
+#     gemma-scope (Gemma Scope, 400+ sparse autoencoders for Gemma 2/3, open suite);
+#     eleuther.ai/interpretability (EleutherAI interpretability program, Pythia/Tuned
+#     Lens/SAE/ELK); alignmentforum.org/posts/jP9KDyMkchuv6tHwm/... (Neel Nanda
+#     Sept 2025 guide to mech interp research, high-traffic entry point).
+#
+#   §12 Deception/Scheming — lesswrong.com/users/joe-carlsmith + AF profile (author
+#     of landmark "Scheming AIs" report on alignment-faking threat models);
+#     users/teun-van-der-weij LW + AF (Apollo Research, primary sandbagging research
+#     author); users/vivek-1 AF (model organisms of misalignment, training dynamics);
+#     anthropic.com/research/emergent-misalignment-reward-hacking (Nov 2025 paper:
+#     reward hacking training produces alignment faking and research sabotage);
+#     alignmentforum.org/tag/deception (broad deception tag, distinct from
+#     /tag/deceptive-alignment already in list); alignmentforum.org/w/sandbagging-ai
+#     (AF wiki curating all sandbagging research and mitigation strategies).
+#
+#   §13 Evals — alignmentforum.org/tag/ai-evaluations (AF hub, 89 posts on
+#     capability/safety evals); github.com/centerforaisafety/wmdp + wmdp.ai
+#     (WMDP benchmark, 3,668-question hazardous-knowledge eval for biosec/cyber/
+#     chem; used for unlearning evals); users/scasper AF (Stephen Casper, FAR AI,
+#     red-teaming methodology and open problems in RLHF evaluation).
+#
+#   §14 AI Control — alignmentforum.org/tag/ai-control (broad hub, 76+ posts);
+#     alignmentforum.org/s/PC3yJgdKvk8kzqZyA (Fabien Roger curated control reading
+#     sequence); users/fabien-roger AF (Anthropic/Redwood, co-authored foundational
+#     control papers); users/joe-benton AF (Anthropic, sabotage evals, training-based
+#     control); users/tomek-korbak AF (OpenAI, chain-of-thought monitorability, safety
+#     cases); users/joshc AF (Josh Clymer, control safety-case sketch); users/thomas-
+#     larsen AF (AI alignment strategy, "AI 2027" co-author); alignmentforum.org/w/
+#     corrigibility-1 (AF corrigibility wiki, foundational control concept).
+#
+#   §15 Robustness — alignmentforum.org/tag/machine-unlearning (AF unlearning hub);
+#     github.com/chrisliu298/awesome-llm-unlearning (curated 558+ paper survey);
+#     locuslab.github.io/tofu (TOFU benchmark for LLM unlearning, CMU 2024);
+#     muse-bench.github.io (MUSE benchmark, 6-way unlearning evaluation with
+#     leaderboard); github.com/centerforaisafety/HarmBench (CAIS red-teaming eval,
+#     18 attack methods, 33 LLMs); users/andy-arditi AF (mech interp applied to
+#     robustness, refusal mediation, RMU shallowness); users/bilalchughtai AF
+#     (Google DeepMind, interpretability of robustness/unlearning, circuits).
+#
+#   §16 Agent Foundations — alignmentforum.org/w/logical-induction (Garrabrant
+#     logical induction wiki, 22 curated posts); /w/functional-decision-theory
+#     (FDT wiki); /w/updateless-decision-theory (UDT wiki, Wei Dai);
+#     /w/agent-foundations (AF hub, last edited March 2026); users/vanessa-kosoy
+#     AF (infra-Bayesian physicalism, learning-theoretic alignment; distinct from LW
+#     profile in §40); users/diffractor AF (Alexander Appel, infra-Bayesian decision-
+#     estimation, cooperative game theory); users/logical_lunatic AF (Joar Skalse,
+#     Oxford, theoretical reward learning, Guaranteed Safe AI co-author); users/erik-
+#     jenner AF (Google DeepMind AGI Safety, natural abstractions); users/nora-belrose
+#     AF (theoretical alignment, SLT, counting arguments).
+#
+#   §17 Cooperative AI — teamcore.seas.harvard.edu/.../ai-and-game-theory-public-
+#     safety-and-security (Harvard Teamcore, computational game theory for security
+#     and multi-agent strategic interaction).
+#
+#   §18 Specification — vkrakovna.wordpress.com/2018/.../specification-gaming-
+#     examples-in-ai (canonical living index of specification gaming/reward hacking
+#     instances, widely cited); allenai.org/evaluation-frameworks (Ai2 hosts
+#     RewardBench, first benchmark/leaderboard for reward models); huggingface.co/
+#     spaces/allenai/reward-bench (RewardBench live leaderboard on HuggingFace).
+#
+#   §21 AI×Cyber — ornl.gov/caiser (Oak Ridge CAISER, US government AI security
+#     research center, exascale red-teaming, launched 2023); turing.ac.uk/research/
+#     .../laboratory-ai-security-research-lasr (UK Turing Institute LASR, £8.2M
+#     government-funded, launched Nov 2024); aicyberchallenge.com (DARPA AIxCC
+#     official site, $29.5M autonomous cyber-reasoning competition, 2023-2025).
+#
+#   §22 AI×Biosecurity — centerforhealthsecurity.org/our-work/aixbio (Johns Hopkins
+#     CHS dedicated AIxBio initiative, LLM uplift risks, dual-use bio governance;
+#     distinct from CHS root already in list); stimson.org/program/converging-
+#     technologies-and-global-security (Stimson Center, AI+CBRN dual-use risks and
+#     arms control implications, new program 2024).
+#
+#   §24 Disinformation — syntheticmedia.partnershiponai.org (PAI Responsible
+#     Practices for Synthetic Media, multi-stakeholder framework with Adobe/BBC/
+#     OpenAI/TikTok); truepic.com/learning/authenticity-research (Truepic C2PA
+#     founding member, cryptographic content provenance research); realitydefender
+#     .com/research (Reality Defender, 20+ deepfake detection papers, multimodal).
+#
+#   §25 Autonomous Weapons — cnas.org/research/technology-and-national-security/
+#     artificial-intelligence (CNAS AI hub, distinct from cnas.org root in §28;
+#     autonomous weapons policy, human control, AI arms control).
+#
+#   §26 AI Governance — caidp.org/reports (Center for AI and Digital Policy, annual
+#     CAIDP Index evaluating AI governance across jurisdictions).
+#
+#   §27 International Coordination — gppi.net/topics/technology-digital-society
+#     (GPPI Berlin, publishes on global AI regulation and governance deadlock);
+#     chathamhouse.org/topics/technology-governance (Chatham House tech-governance
+#     hub, UN AI governance, middle-power AI strategy); cfr.org/artificial-
+#     intelligence-ai (CFR, 238+ publications on AI governance/geopolitics/national
+#     security); belfercenter.org/topics/artificial-intelligence (Harvard Belfer
+#     Center, 148+ AI geopolitics/governance publications); aiforgood.itu.int/
+#     newsroom/publications-and-reports (ITU AI for Good, Annual AI Governance
+#     Report, UN-level coordination body).
+#
+#   §28 Compute Governance — ifp.org/category/emerging-technology (Institute for
+#     Progress, publishes on compute governance, chip export policy, AI action plans).
+#
+#   §29 Standards/Auditing — cifar.ca/ai/caisi (Canadian AI Safety Institute at
+#     CIFAR, funds and publishes AI safety research on alignment and synthetic content,
+#     part of international AISI network).
+#
+#   §30 Law & Liability — law.georgetown.edu/tech-institute/research-insights
+#     (Georgetown Law Institute for Technology Law & Policy, AI Governance Series,
+#     liability and regulatory frameworks); nber.org/programs-projects/.../8470-
+#     digital-economics-and-artificial-intelligence-2023-2025 (NBER Digital
+#     Economics and AI program, working papers on transformative AI economics).
+#
+#   §34 AI Ethics — researchictafrica.net/project/africa-just-ai (Africa Just AI,
+#     Research ICT Africa, peer-reviewed algorithmic governance from African
+#     perspective); cipesa.org/tag/ai-ethics-africa (CIPESA East/Southern Africa
+#     ICT policy, primary AI ethics publisher across African nations); itforchange
+#     .net (IT for Change India, Global South AI governance, feminist AI, data
+#     justice); peopleplus.ai (People+AI India, responsible AI for marginalized
+#     populations via Digital Public Infrastructure); cenia.cl/en/research (CENIA
+#     Chile, leads Latin American AI Index, UNESCO AI ethics partner).
+#
+#   §35 Sociotechnical — dataprivacybr.org/en (Data Privacy Brasil, AI Harm
+#     Library, data justice in Latin America); pollicy.org (Pollicy Uganda, feminist
+#     civic tech on data governance and AI impacts in Africa); abebabirhane.com
+#     (Abeba Birhane, Ethiopian-Irish AI accountability researcher, 40+ publications
+#     on algorithmic bias and dataset auditing).
+#
+#   §36 Digital Minds — anthropic.com/research/exploring-model-welfare (Anthropic
+#     official model welfare research, whether AI may have morally relevant
+#     experiences); experiencemachines.substack.com (Robert Long, Eleos AI
+#     co-founder, philosophy of AI welfare and consciousness); digitalminds.news
+#     (Digital Minds Newsletter by Caviola/Saad/Millership, curated AI consciousness
+#     and moral status research); jeffsebo.net (Jeff Sebo NYU, co-author "Taking AI
+#     Welfare Seriously", director of Center for Mind Ethics and Policy);
+#     80000hours.org/problem-profiles/moral-status-digital-minds (Sept 2024 problem
+#     profile on digital minds moral status, dense high-signal entry point; distinct
+#     from 80000hours.org/ai in §39); forum.effectivealtruism.org/topics/digital-
+#     person (EA Forum digital persons topic, 57+ posts); personal.lse.ac.uk/birchj1
+#     (Jonathan Birch LSE, philosopher of sentience, "The Edge of Sentience" 2024).
+#
+#   §37 Moral Philosophy — luciuscaviola.com (Lucius Caviola Cambridge, moral
+#     psychology of AI, expert forecasts on digital minds, societal response to AI
+#     consciousness).
+#
+#   §38 Advocacy — transparencycoalition.ai (501c3/4 on generative AI harms to
+#     children, weekly state AI legislative tracker and model legislation); action
+#     .safe.ai (Center for AI Safety Action Fund, nonpartisan 501c4 advocacy on AI
+#     national security threats, active 2024-2025).
+#
+#   §39 Field-Building — kairos-project.org (AI safety field-building org 2024,
+#     houses SPAR mentorship and Pathfinder university support, 51 universities in 11
+#     countries); ml4good.org (intensive 8-day AI safety bootcamps, technical and
+#     governance tracks, alumni at UK AISI/Anthropic/EU AI Office); pivotal-research
+#     .org (UK nonprofit, AI Safety Research Fellowship, 9-week London programme, 7
+#     cohorts, 129 alumni, also runs Frontier Biodefense Fellowship); algoverseai
+#     research.org/ai-safety-fellowship (12-week fellowship producing peer-reviewed
+#     papers at ICLR/AAAI, Open Philanthropy funded); aisafetyeventsandtraining
+#     .substack.com (weekly listing of AI safety events and training programs, 2K+
+#     subscribers).
+#
+#   §40 Researcher Blogs — stephencasper.com (Stephen Casper, MIT/Harvard Kennedy,
+#     technical AI safeguards, red-teaming, auditing, RLHF evaluation critique);
+#     fbarez.github.io (Fazl Barez, Oxford senior researcher, interpretability,
+#     safety/alignment, technical governance, very active 2025-2026); leonardbereska
+#     .github.io (Leonard Bereska, U Amsterdam PhD, mech interp, adversarial
+#     robustness, superposition); rosiecampbell.xyz (Rosie Campbell, MD Eleos AI
+#     Research, AI welfare and moral patienthood); michaeltrazzi.com (Michaël
+#     Trazzi, founder of The Inside View, AI safety media and advocacy).
+#
+#   §41 Regional Orgs — aisafetynigeria.com (Nigerian AI Safety org, alignment
+#     research, policy advocacy, capacity building, 2025 Annual Report); aisafety
+#     .org.pl (AI Safety Polska, Polish AI safety community, Eastern Europe
+#     presence); aiasiapacific.org (AI Asia Pacific Institute, contracted by ASEAN/
+#     USAID, policy research and training on responsible AI); aiforpeaceafrica.com
+#     (AI for Peace Africa, policy think tank on AI governance and peacebuilding,
+#     12 African countries, AU and UN partners); cair.org.za (Centre for AI Research
+#     South Africa, 6-university network, machine ethics and trustworthy AI).
+#
+# ADDED (twenty-third pass — 2026-06-13 — multi-agent verified search):
+#
+#   §1  Hubs — aisafety.davidveksler.com (David Veksler curated AI safety resource
+#     index); github.com/Giskard-AI/awesome-ai-safety and github.com/awesomelistsio/
+#     awesome-ai-safety-alignment (community-curated awesome-lists; high link density);
+#     futureoflife.org/ai-safety-index-winter-2025 (FLI Winter 2025 AI Safety Index,
+#     periodic landscape overview).
+#
+#   §3  Newsletters — ailabwatch.substack.com (Zach Stein-Perlman, AI Lab Watch
+#     briefings on frontier lab safety policies); garymarcus.substack.com (Gary Marcus,
+#     The Road to AI We Can Trust, 20K+ subscribers); hyperdimensional.co (Dean Ball,
+#     AI policy analysis including safety and governance); oliverpatel.substack.com
+#     (Oliver Patel, Oxford Internet Institute, AI governance and geopolitics);
+#     jonasfreund.substack.com (Jonas Freund, AI risk management newsletter);
+#     aisafetypapers.substack.com (curated digest of AI safety papers).
+#
+#   §5  Academic Labs — ai.ethz.ch (ETH Zurich AI Center, AI safety, interpretability,
+#     robustness, 120+ members); sei.cmu.edu/research-development/securing-ai (CMU
+#     Software Engineering Institute Securing AI program, threat models for AI systems);
+#     cerai.iitm.ac.in (IIT Madras Centre for Responsible AI, ethics, fairness, safety
+#     for Indian AI context); ntu.edu.sg/dtc/aisi (NTU Singapore AI Safety Institute
+#     sub-page, distinct from DTC root already in list); cetys.lat/en (Centro de
+#     Tecnología y Sociedad CIPPEC, Latin American tech-policy research institute).
+#
+#   §10 Scalable Oversight — alignmentforum.org/users/akbir-khan (Akbir Khan, UCL/
+#     Anthropic, debate-as-alignment primary research author).
+#
+#   §11 Mech Interp — alignmentforum.org/users/christopher-olah (Chris Olah AF
+#     profile; circuits thread, polysemanticity, co-founder of distill.pub);
+#     alignmentforum.org/users/adam-jermyn (Adam Jermyn, Anthropic; induction heads,
+#     softmax bottleneck, mech interp primary author); alignmentforum.org/users/
+#     lee_sharkey (Lee Sharkey, sparse dictionary learning, SAE foundations);
+#     alignmentforum.org/users/nina-panickssery (Nina Panickssery, model
+#     internals and sycophancy).
+#
+#   §12 Deception/Scheming — alignmentforum.org/users/marius-hobbhahn (Marius
+#     Hobbhahn, Apollo Research CEO; scheming evals, situational awareness);
+#     users/carson-denison (Anthropic, sleeper agents, deceptive alignment evals);
+#     users/johannes_treutlein (Redwood Research, model organisms of misalignment);
+#     users/jan-betley (Apollo Research, sandbagging and strategic deception evals);
+#     users/ethan-perez (Anthropic, sycophancy, RLHF-induced deception);
+#     users/sam-marks (Anthropic, representation engineering, belief elicitation).
+#
+#   §13 Evals — mlcommons.org/ailuminate/safety (MLCommons AI Luminate safety
+#     evaluation taxonomy, multi-hazard); dashboard.safe.ai (CAIS safety dashboard
+#     tracking frontier capability and alignment indicators); openai.com/safety/
+#     evaluations-hub (OpenAI Evals Hub, published model evaluation methodology);
+#     users/daniel-paleka AF (ETH Zurich, temporal leakage, forecasting-based evals);
+#     users/tomas-gavenciak AF (Deepeval, benchmark integrity).
+#
+#   §14 AI Control — alignmentforum.org/users/david-lindner (Anthropic, scalable
+#     oversight, AI control protocols); users/zac_kenton (DeepMind, AI agents,
+#     specification and control).
+#
+#   §16 Agent Foundations — lesswrong.com/users/tamsin-leake and alignmentforum.org/
+#     users/tamsin-leake (formal alignment, decision theory, logical uncertainty).
+#
+#   §18 Specification — alignmentforum.org/users/turntrout (Alex Turner, Oregon State;
+#     shard theory, AUP, power-seeking; AF profile distinct from LW profile in §40).
+#
+#   §19 Science of DL — alignmentforum.org/users/jesse-hoogland (Jesse Hoogland,
+#     Timaeus; Singular Learning Theory applied to developmental interpretability;
+#     AF profile distinct from jessehoogland.com in §19).
+#
+#   §26 AI Governance — digital-strategy.ec.europa.eu/en/policies/ai-office (EU AI
+#     Office, regulatory authority under the AI Act; distinct from /european-approach
+#     page in §29); cigionline.org/topics/technology-and-innovation/artificial-
+#     intelligence (CIGI Canada, AI governance publications, international policy);
+#     iapp.org/resources/article/global-ai-legislation-tracker (IAPP Global AI
+#     Legislation Tracker, live tracker of AI laws across 50+ jurisdictions);
+#     institute.global/insights/tech-and-digitalisation (Tony Blair Institute,
+#     tech-governance analysis, AI safety policy recommendations);
+#     oii.ox.ac.uk/research/projects/research-programme-on-ai-government-and-policy
+#     (Oxford Internet Institute AI governance research programme);
+#     nbr.org/program/the-evolution-of-ai-governance-and-regulation-in-the-indo-pacific
+#     (National Bureau of Asian Research, Indo-Pacific AI governance evolution).
+#
+#   §27 International Coordination — carnegieendowment.org/programs/technology-and-
+#     international-affairs/artificial-intelligence (Carnegie Endowment, Technology and
+#     International Affairs AI hub, geopolitics and governance); global-governance.ai
+#     (FLI initiative on multilateral AI governance and international coordination);
+#     soumu.go.jp/hiroshimaaiprocess/en/documents.html (G7 Hiroshima AI Process
+#     official document archive, 2023 international AI safety framework); stimson.org/
+#     research/trade-tech/artificial-intelligence (Stimson Center AI research hub;
+#     distinct from stimson.org/program/converging-technologies in §22).
+#
+#   §28 Compute Governance — epoch.ai/trends (Epoch AI live compute and trends
+#     dashboard; distinct from epoch.ai blog in §31; tracks hardware, training runs).
+#
+#   §29 Standards/Auditing — anthropic.com/responsible-scaling-policy (Anthropic RSP,
+#     primary responsible-scaling/preparedness framework text; distinct from
+#     anthropic.com/research in §7); deepmind.google/blog/strengthening-our-frontier-
+#     safety-framework (DeepMind FSF update 2024, defines internal safety levels);
+#     frontiermodelforum.org/publications (Frontier Model Forum publications hub,
+#     multi-lab safety standards body backed by Anthropic/Google/Microsoft/OpenAI);
+#     frontiermodelforum.org/ai-safety-fund (FMF AI Safety Fund grantees and reports).
+#
+#   §30 Law & Liability — piie.com/research/economic-issues/technology-ai (Peterson
+#     Institute, AI macroeconomics: labor displacement, GDP measurement, trade policy).
+#
+#   §31 Forecasting — lesswrong.com/users/elifland and alignmentforum.org/users/
+#     elifland (Eli Lifland, Samotsvety; top-ranked forecaster on AI timelines and
+#     risks); alignmentforum.org/users/nikola-jurkovic (Alignment Research Center,
+#     AI forecasting methodology); samotsvety.org (Samotsvety Forecasting, leading
+#     superforecasting group on AI risk and timelines); forecastingresearch.substack
+#     .com (Forecasting Research Institute newsletter, systematic forecasting for AI
+#     risk reduction).
+#
+#   §32 X-Risk — seri.stanford.edu/research (Stanford Existential Risk Initiative
+#     research portfolio, AI safety strategy and scenario analysis); xrisk.uchicago
+#     .edu (U Chicago X-Risk Center, existential risk theory and global governance).
+#
+#   §33 Structural Risk — gradual-disempowerment.ai (hub for research on AI-driven
+#     gradual human disempowerment and lock-in, including the Carlsmith/Muehlhauser
+#     gradual disempowerment sequence); 80000hours.org/problem-profiles/extreme-power-
+#     concentration (80K problem profile on AI-enabled extreme power concentration,
+#     distinct from 80000hours.org/ai in §39); lesswrong.com/users/raymond-douglas
+#     and alignmentforum.org/users/raymond-douglas (systemic risk, coordination
+#     failure, AI governance strategy); lesswrong.com/users/nora_ammann and users/
+#     nora_ammann AF (Nora Ammann, alignment strategy, meta-ethics); users/deger-turan-1
+#     AF (AI safety meta-strategy); lesswrong.com/users/jan_kulveit and users/
+#     jan_kulveit AF (Jan Kulveit, FHI/ACS; complex systems, civilizational risk,
+#     multi-agent coordination).
+#
+#   §34 AI Ethics — ai4d.ai/about-ai4d (AI for Development network, IDRC-funded
+#     African AI research partnership); africanobservatory.ai (African Observatory
+#     on Responsible AI, 54-country network tracking AI ethics and governance).
+#
+#   §35 Sociotechnical — ai-futures.ucla.edu (UCLA AI Futures Lab, social impacts of
+#     AI systems and human-AI teaming); folab.org (Future of Life & Labor Observatory,
+#     labor-market AI impact research).
+#
+#   §36 Digital Minds — faculty.ucr.edu/~eschwitz (Eric Schwitzgebel, UC Riverside,
+#     philosophy of consciousness applied to AI moral status, prolific 2024-2026
+#     output); schwitzsplinters.blogspot.com (The Splintered Mind blog, Schwitzgebel,
+#     applied philosophy of mind including AI experience).
+#
+#   §37 Moral Philosophy — plato.stanford.edu/entries/grounds-moral-status (SEP
+#     entry on moral status criteria — foundational to AI and animal moral status
+#     debates); /entries/moral-animal (SEP entry on animal cognition and moral
+#     standing, analogous to AI moral status); /entries/computing-responsibility
+#     (SEP entry on responsibility for AI and autonomous systems); /entries/
+#     artificial-intelligence (SEP entry on AI philosophy — goals, methods, ethics);
+#     iep.utm.edu/artificial-intelligence (IEP entry on AI: philosophical foundations,
+#     consciousness, and ethics).
+#
+#   §39 Field-Building — globalaisafetyfellowship.com (Global AI Safety Fellowship,
+#     independent residency programme); safe.ai/fellowship (CAIS AI Safety Fellowship,
+#     research training distinct from safe.ai root in §8).
+#
+#   §40 Researcher Blogs — mariushobbhahn.com (Marius Hobbhahn personal site,
+#     Apollo Research CEO, scheming/deception essays); markusanderljung.com/blog
+#     (Markus Anderljung, GovAI, AI governance, safety standards, Bletchley process);
+#     joshclymer.substack.com (Josh Clymer, AI control; distinct from AF profile in
+#     §14); tomekkorbak.com (Tomek Korbak personal site; distinct from AF profile
+#     in §14); krasheninnikov.github.io (Dmitrii Krasheninnikov, UC Berkeley,
+#     multi-agent AI safety, goal misgeneralization); mindingourway.com (Nate Soares,
+#     MIRI Executive Director; rationality/alignment essays); neelnanda.io/blog
+#     (Neel Nanda blog; distinct from neelnanda.io/mechanistic-interpretability
+#     in §11); sjbyrnes.com/agi.html (Steven Byrnes, brain-inspired interpretability,
+#     sensorimotor learning for alignment; top-cited independent researcher).
+#
+#   §41 Regional Orgs — aishungary.com (AI Safety Hungary, Eastern Europe safety
+#     community and research translation); techforgoodinstitute.org (Tech for Good
+#     Institute Singapore, AI governance and ethics policy for Southeast Asia).
+#
+# ADDED (twenty-fourth pass — 2026-06-13 — multi-agent verified search):
+#
+#   §1  Hubs — agora.eto.tech (CSET/Georgetown living database of AI laws and
+#     governance documents from 50+ countries, bulk-downloadable); aiagentindex.mit.edu
+#     (MIT AI Agent Index, peer-reviewed tracking of deployed AI agents, 45 fields);
+#     aigl.blog (AI Governance Library, curated hub of governance frameworks from NIST,
+#     ISO, EU AI Act, with active newsletter).
+#
+#   §3  Newsletters — epochai.substack.com (Epoch AI newsletter, 14K+ subscribers,
+#     scaling trends and compute trajectories, distinct Substack from epoch.ai blog in
+#     §31); aievaluation.substack.com (AI Evaluation Digest, monthly evals methodology
+#     coverage); safeai.news (AI Safety & Governance Newsletter by Victor Akinwande,
+#     Cornell); aisafetysouthafrica.substack.com (regional African AI safety coverage);
+#     effisciences.substack.com (Sûreté de l'IA, French-language AI safety newsletter);
+#     cesiafr.substack.com (Newsletter du CeSIA, France's main AI safety center).
+#
+#   §4  Curricula — web.stanford.edu/class/cs120 (Stanford CS 120 Introduction to AI
+#     Safety, Fall 2025 graduate course); web.stanford.edu/class/sts14/index.html
+#     (Stanford AI Governance course by Reuel & Lamparth, Winter 2025); stanfordaiethics
+#     .github.io (Stanford CS 281 Ethics of AI, Guestrin, Spring 2026); boazbk.github
+#     .io/mltheoryseminar (Harvard CS 2881R AI Safety reading list, Boaz Barak, Fall
+#     2025); sites.google.com/view/cos598aisafety (Princeton COS 597Q AI Safety graduate
+#     reading list, Hazan); xrisk.uchicago.edu/ai-safety-fundamentals (UChicago XLab
+#     AI Safety Fundamentals 7-week curriculum, distinct from xrisk.uchicago.edu in
+#     §32); aegai.nd.edu/the-course/readings (Notre Dame 28-session AI governance
+#     reading list); aialignment.mit.edu/aisf (MIT MAIA AI Safety Fundamentals 8-week
+#     curriculum, Summer 2026 cohort); aisig.org/courses (AI Safety Initiative
+#     Groningen NL, 6-week Technical & Governance cohorts, European entry point).
+#
+#   §8  Technical Orgs — apartresearch.com (Apart Research, 22+ published papers on
+#     mech interp, multi-agent safety, and evals; NeurIPS/ICLR publications).
+#
+#   §10 Scalable Oversight — alignmentforum.org/users/zac-hatfield-dodds (Anthropic,
+#     Constitutional AI, responsible scaling policy); users/janleike (Jan Leike, former
+#     OpenAI alignment lead, scalable oversight primary author; slug `janleike`);
+#     users/rogergrosse (Roger Grosse, UofT / safety research; slug `rogergrosse`);
+#     users/leogao (Leo Gao, AF profile; scaling laws for reward model overoptimization,
+#     W2SG; distinct from LW profile in §11).
+#
+#   §13 Evals — alignmentforum.org/users/mikita-balesni (Apollo Research co-founder,
+#     scheming evaluations, in-context scheming paper); users/beth-barnes (METR/ARC
+#     Evals founder, dangerous capability evaluations, resource acquisition testing);
+#     users/owain_evans (Oxford/Anthropic, TruthfulQA, emergent misalignment, AI
+#     self-awareness evals; slug `owain_evans` with underscore).
+#
+#   §15 Robustness — alignmentforum.org/users/andy-zou (representation engineering,
+#     probes for catastrophic behaviors); users/adam-gleave (FAR AI founder,
+#     adversarial vulnerabilities in superhuman AI).
+#
+#   §18 Specification — alignmentforum.org/users/vlad-mikulik (DeepMind, mesa-
+#     optimization risks, chain-of-thought monitorability, specification issues).
+#
+#   §20 Automated Alignment — anthropic.com/research/automated-alignment-researchers
+#     (April 2026: Claude instances autonomously proposing and running alignment
+#     experiments, 0.97 PGR; key automated-alignment milestone); promisingness-of-
+#     automating-alignment.github.io (collaborative research surveying whether
+#     automating alignment is a promising strategy; multi-track literature review).
+#
+#   §21 AI×Cyber — red.anthropic.com (Anthropic Frontier Red Team research blog;
+#     empirical findings on AI-enabled cyberattacks, LLM zero-days, MITRE ATT&CK
+#     mapping; distinct from anthropic.com/research); projectzero.google (Google
+#     Project Zero security research blog, increasingly covers AI-enabled vulnerability
+#     discovery; canonical URL replacing old blogspot); genai.owasp.org (OWASP GenAI
+#     Security Project, LLM Top 10, agentic AI security, 600+ expert contributors).
+#
+#   §22 AI×Biosecurity — biosafe-gen-ai.github.io (NeurIPS 2025 workshop on
+#     biosecurity safeguards for generative AI; DNA LM jailbreaks, pathogen design
+#     risks; Bengio among speakers).
+#
+#   §24 Disinformation — misinforeview.hks.harvard.edu (Harvard Shorenstein Center
+#     Misinformation Review, peer-reviewed open-access journal, AI synthetic media,
+#     deepfakes, prebunking, 50+ topics); knightcolumbia.org/research (Knight First
+#     Amendment Institute, AI epistemic security, cognitive autonomy, democratic
+#     resilience).
+#
+#   §26 AI Governance — itif.org/issues/artificial-intelligence (ITIF, world's top-
+#     ranked S&T policy think tank, AI governance publications); georgetownlawtechreview
+#     .org (Georgetown Law Technology Review, peer-reviewed AI/tech law journal);
+#     fas.org/publication/scaling-ai-safety (Federation of American Scientists, AI
+#     safety policy research and advocacy).
+#
+#   §27 International — ised-isde.canada.ca/site/ised/en/canadian-artificial-
+#     intelligence-safety-institute (Canadian AISI government page, distinct from
+#     CIFAR research arm in §29); pdpc.gov.sg/ai (Singapore PDPC AI governance
+#     framework, national AI ethics and data governance).
+#
+#   §29 Standards/Auditing — metr.org/blog (METR policy blog, Common Elements of
+#     Frontier AI Safety Policies; distinct from metr.org/research in §8); isaca.org/
+#     credentialing/artificial-intelligence-audit (ISACA AAIA, first AI-specific audit
+#     certification, launched May 2025); iso.org/standard/42006 (ISO/IEC 42006:2025
+#     requirements for AIMS audit and certification bodies); cloudsecurityalliance.org/
+#     artifacts/guidelines-for-auditing-ai (CSA AI audit guidelines).
+#
+#   §30 Law/Economics — jolt.law.harvard.edu/digest (Harvard JOLT Digest, active AI
+#     law publications); imf.org/en/Publications/Publications-By-Subject?subject=
+#     Artificial+intelligence (IMF AI economics publications, labor, GDP, global AI
+#     gap); law.stanford.edu/areas_of_interest/artificial-intelligence (Stanford Law
+#     School AI research page).
+#
+#   §31 Forecasting — manifold.markets/topic/technical-ai-timelines (Manifold AI
+#     timelines prediction market hub, 14K+ followers); polymarket.com/predictions/
+#     ai-development (Polymarket AI development category, real-money markets, $14M+
+#     volume); randforecastinginitiative.org (RAND crowdsourced forecasting with AI
+#     timelines questions); elilifland.com (Eli Lifland personal site, distinct from
+#     LW/AF profiles in §31); futuresearch.ai/blog (FutureSearch AI forecasting
+#     platform blog).
+#
+#   §33 Structural Risk — ash.harvard.edu/issues/democracy-and-ai (Harvard Ash Center
+#     research on AI power asymmetries and democratic infrastructure vulnerabilities);
+#     rebootdemocracy.ai/blog (GovLab/Northeastern, participatory AI governance, 385+
+#     posts); journalofdemocracy.org/artificial-intelligence-and-democracy (Journal of
+#     Democracy AI symposium, authoritarian advantage, lock-in risks, peer-reviewed).
+#
+#   §34 AI Ethics — alltechishuman.org/responsible-ai (All Tech Is Human Responsible
+#     AI program, 10K+ member network, RAI Impact Report); ai-ethics-and-governance
+#     .institute (CAS International Research Center for AI Ethics and Governance, Yi
+#     Zeng, cross-cultural publications 2025).
+#
+#   §36 Digital Minds — wp.nyu.edu/consciousness (NYU Center for Mind, Brain and
+#     Consciousness, Ned Block & David Chalmers, AI consciousness symposia and model
+#     welfare assessments); joecarlsmith.com (Joe Carlsmith personal site, philosopher
+#     at Anthropic/Open Philanthropy; essays on AI moral patienthood, x-risk; distinct
+#     from joecarlsmith.substack.com in §40); robertlong.online (Robert Long, Eleos AI
+#     Executive Director, PhD philosophy NYU Chalmers/Block group, AI consciousness
+#     and moral patienthood); fau.edu/future-mind (FAU Center for the Future of AI,
+#     Mind & Society, Susan Schneider, AI consciousness research, annual MindFest).
+#
+#   §39 Field-Building — alignment.openai.com/safety-fellowship (OpenAI Safety
+#     Fellowship launched April 2026, 5-month external fellowship on safety evaluation,
+#     robustness, agentic oversight; new domain); erafellowship.org/fellowship (ERA:AI
+#     Cambridge 10-week fully-funded program, £34K stipend, NeurIPS alumni); cbai.ai/
+#     summer-research-fellowship-26 (CBAI Summer Research Fellowship 2026, Cambridge
+#     MA, $10K + compute, Open Philanthropy ecosystem); baseresearch.org/base-fellowship
+#     (BASE Fellowship, 13-week program specifically for Black researchers, alignment/
+#     security/governance tracks); mila.quebec/.../mila-ai-policy-fellowship (Mila AI
+#     Policy Fellowship, 6-month hybrid Montreal, policy brief output, international);
+#     cai-research-fellowship.com (Cooperative AI Research Fellowship, Cape Town,
+#     UCT/CAIF/PIBBSS co-organized, multi-agent safety focus); futureimpact.group/
+#     fellowship (FIG Fellowship, 12-week remote, Open Philanthropy/Longview funded,
+#     AI governance/technical/digital sentience tracks).
+#
+#   §40 Researcher Blogs — thezvi.substack.com (Zvi Mowshowitz active Substack,
+#     35K+ subscribers; distinct from archived thezvi.wordpress.com); therealartificial
+#     intelligence.substack.com (David Krueger, MILA, AI x-risk and safety, active
+#     2025-2026); haggstrom.substack.com (Olle Häggström, Chalmers, "Crunch Time for
+#     Humanity", superintelligence risks and timelines, non-Western academic);
+#     windowsontheory.org (Boaz Barak, Harvard/OpenAI, AI safety course content and
+#     policy analysis); forourposterity.com (Leopold Aschenbrenner, AGI strategy and
+#     situational awareness essays); lukasfinnveden.substack.com (Lukas Finnveden,
+#     Redwood Research, AI timelines and expected costs of caution; distinct from AF
+#     profile in §14).
+#
+#   §41 Regional Orgs — menaobservatory.ai (MENA Observatory on Responsible AI,
+#     Egypt/AUC-based, AI ethics and governance across the Arab world); arab-reform.net/
+#     program/tech-society (Arab Reform Initiative Tech & Society, AI governance in Arab
+#     region, surveillance, disinformation); isis.org.my (Institute of Strategic and
+#     International Studies Malaysia, ASEAN AI Safety Network policy analysis);
+#     cipit.strathmore.edu/artificial-intelligence (CIPIT Strathmore Nairobi, East
+#     African AI Policy Hub, COSAA conference, AI governance fellowships); amaniafrica-
+#     et.org/artificial-intelligence-governance-peace-and-security-in-africa (Amani
+#     Africa Ethiopia, AU Peace & Security AI governance coverage); smartafrica.org
+#     (Smart Africa 40-nation alliance, Africa AI Council established Nov 2025);
+#     idfi.ge/en/global_index_on_responsible_ai_girai (IDFI Georgia, Regional Hub for
+#     Global Index on Responsible AI, 12 Eastern European/Central Asian countries);
+#     europeanaifund.org (European AI & Society Fund, €13.6M to 40 orgs across 27
+#     countries on EU AI Act implementation and surveillance); sdaia.gov.sa/en (Saudi
+#     Data & AI Authority, Saudi Arabia's national AI ethics and governance authority).
+#
+# UNVERIFIED (twenty-fourth pass — new additions):
+#   agile-index.ai — 40-country AI governance readiness index by CLAI/Beijing-AISI;
+#     SPA that does not render; confirmed real via WEF coverage and ResearchGate.
+#
+# ADDED (twenty-fifth pass — 2026-06-13 — multi-agent verified search):
+#
+#   §2  Forums — lesswrong.com/tag/alignment-tax (19 posts, safety-capability
+#     cost tradeoff economics); /tag/value-extrapolation (CEV and value-alignment
+#     discussion); /tag/instrumental-convergence (convergent instrumental goals);
+#     forum.effectivealtruism.org/topics/ai-risk (5,025 posts, distinct from
+#     /topics/ai-safety already listed); /topics/biosecurity (1,006 posts, rich
+#     EAF frontier for biosecurity/pandemic work); /topics/forecasting (1,482 posts,
+#     prediction markets and timelines discussion).
+#
+#   §5  Academic Labs — inria.fr/en/regalia (Inria REGALIA project, algorithmic
+#     regulation and safety; lead contributor to 2025 International AI Safety Report);
+#     ai.kuleuven.be (KU Leuven Leuven.AI, 100+ professors, AI safety/ethics/law);
+#     aiig.tsinghua.edu.cn/en (Tsinghua I-AIIG, Chinese AI safety & international
+#     governance hub, hosts major international forums); ai.nus.edu.sg/research/
+#     ai-governance-and-policy (NUS NAII AI Governance group, SE Asia focus, March
+#     2024 launch); ai.pku.edu.cn/.../Center_for_AI_Safety_and_Governance.htm (PKU
+#     Center for AI Safety & Governance, Yang Yaodong, SafeRLHF research).
+#
+#   §10 Scalable Oversight — alignmentforum.org/users/jared-kaplan (Jared Kaplan,
+#     scaling laws co-author, AF profile with ELK/scaling contributions);
+#     users/sam-ringer (Sam Ringer, 474 karma, reward model overoptimization);
+#     users/john-schulman (John Schulman, 484 karma, PPO/RLHF primary author);
+#     users/tom-brown (Tom Brown, GPT-3 lead, sparse AF activity).
+#
+#   §11 Mech Interp — alignmentforum.org/users/senthooran-rajamanoharan (32 posts,
+#     MATS 9.0/Neel Nanda collaborations, interpretability); users/noa-nabeshima
+#     (213 karma, sparse autoencoders); users/johnny-lin (475 karma, SAEBench
+#     benchmark, Neuronpedia co-founder, Dec 2024); users/janus-1 (4163 karma,
+#     landmark "Simulators" post, AI cognition and LLM safety; AF profile distinct
+#     from lesswrong.com/users/janus-1 in §40).
+#
+#   §14 AI Control — alignmentforum.org/tag/corrigibility (91 posts, AI Control
+#     tag distinct from LW corrigibility tag already in §14).
+#
+#   §16 Agent Foundations — alignmentforum.org/users/scott-garrabrant (AF profile,
+#     113 posts, 8836 karma, Cartesian Frames and Finite Factored Sets; distinct from
+#     LW profile already in §16); users/donald-hobson (30 posts, formal logic and
+#     alignment theory, MMath Cambridge); tag/embedded-agency (62 posts, distinct from
+#     agent-foundations tag; canonical Garrabrant/Demski embedded agency sequence);
+#     tag/decision-theory (122 posts, CDT/EDT/FDT/TDT comprehensive coverage).
+#
+#   §17 Cooperative AI — alignmentforum.org/users/caspar-oesterheld (5+ posts on
+#     decision theory, cooperative reasoning; AF profile complementing casparoesterheld
+#     .com personal site already in §17).
+#
+#   §18 Specification — alignmentforum.org/tag/outer-alignment (117 posts, companion
+#     to inner-alignment tag already in §18); tag/mesa-optimization (72 posts, AF mirror
+#     of LW tag already in §18; foundational Hubinger et al. content).
+#
+#   §19 Science of DL — alignmentforum.org/users/daniel-murfet (9+ posts, Timaeus
+#     co-founder, SLT/alignment, Sequent); users/liam-carroll (DSLT series, stagewise
+#     development, developmental interpretability); users/zach-furman (812 karma, SLT/
+#     interpretability PhD at U. Melbourne, Timaeus collaborator).
+#
+#   §25 Autonomous Weapons — paxforpeace.nl/what-we-do/programmes/killer-robots
+#     (PAX Netherlands killer-robots program, original reports "Conflicted Intelligence"
+#     and "Don't be evil?"; distinct research entity from stopkillerrobots.org);
+#     automatedresearch.org (Automated Decision Research, state support for LAWS ban,
+#     original analytical reports); lieber.westpoint.edu/articles-of-war/topics/
+#     artificial-intelligence (West Point Lieber Institute, 80+ articles on IHL,
+#     LAWS, meaningful human control, peer-reviewed); dig.watch/processes/gge-laws
+#     (Digital Watch GGE on LAWS tracker, rolling UN process documentation through
+#     Sep 2025); futureoflife.org/project/autonomous-weapons-systems (FLI LAWS project,
+#     Diplomat's Guide, LAWS Pledge, Autonomous Weapons Watch; distinct from futureoflife
+#     .org root in §32).
+#
+#   §28 Compute Governance — cset.georgetown.edu/topic/hardware-and-compute (CSET
+#     compute/chip topic archive, export controls, supply chains; distinct from
+#     cset.georgetown.edu/publications in §26); cfg.eu/program/advanced-ai (CFG
+#     Advanced AI program, Special Compute Zones, International Compute Governance
+#     Consortium; distinct from cfg.eu root in §41).
+#
+#   §31 Forecasting — gjopen.com/challenges (Good Judgment Open AI challenge hub,
+#     32+ AI questions, 658 forecasters); metaculus.com/aib (Metaculus AI Forecasting
+#     Benchmark, quarterly tournaments, $30-50K prize pools; distinct from /questions/
+#     ?topic=ai already in §31); kalshi.com/category/science/ai (Kalshi AI prediction
+#     markets, AGI/Turing/regulation markets); 80000hours.org/2025/03/when-do-experts-
+#     expect-agi-to-arrive (March 2025 survey aggregating 5 forecasting groups on AGI
+#     timelines; dense entry point into timelines literature).
+#
+#   §34 AI Ethics — edri.org/policy-files/ai-proposals (EDRi EU AI policy archive,
+#     AI Act analysis, biometric surveillance, algorithmic accountability);
+#     algorithmwatch.ch/en (AlgorithmWatch Switzerland, distinct from German
+#     AlgorithmWatch already in list; RAISD project, Atlas of Automation);
+#     unesco.org/ethics-ai/en (UNESCO Global AI Ethics and Governance Observatory,
+#     193-country Recommendation on Ethics of AI, Women4Ethical AI, CSO network).
+#
+#   §35 Sociotechnical — hiig.de/en/research/ai-and-society-lab (HIIG Berlin AI &
+#     Society Lab, AI Compass tool, fairness zines, sociotechnical AI research, Züger);
+#     scai.duke.edu (Duke Society-Centered AI Initiative, bias auditing, AI in healthcare/
+#     social media, 2024 launch); nber.org/programs-projects/.../8025-technology-
+#     automation-and-inequality (NBER Tech, Automation & Inequality project, Autor-led,
+#     QJE/AER peer-reviewed labor economics; distinct from NBER/8470 in §30).
+#
+#   §36 Digital Minds — rethinkpriorities.org/digital-consciousness (Rethink Priorities
+#     Digital Consciousness project, probabilistic AI consciousness model, "Welfare of
+#     Digital Minds" Nov 2024; distinct from rethinkpriorities.org root in §32);
+#     sentientfutures.ai (Sentient Futures, 3 conferences 2025, 1600+ participants,
+#     AnimalHarmBench, AI welfare fellowships).
+#
+#   §37 Moral Philosophy — plato.stanford.edu/entries/moral-responsibility (SEP moral
+#     responsibility, foundational for AI agency/accountability, revised Jun 2024);
+#     /entries/autonomy-moral (SEP autonomy, revised Aug 2025, conditions for
+#     self-governance relevant to AI agent design); /entries/well-being (SEP wellbeing,
+#     revised Jan 2026, cites 2025 work on AI wellbeing); /entries/consciousness (SEP
+#     consciousness, foundational for AI consciousness debates, computational approaches);
+#     journals.ub.uni-koeln.de/index.php/phai (Philosophy of AI journal, launched 2024,
+#     open-access, DFG-funded, inaugural volume covers AI x-risk and LLM ethics);
+#     philpapers.org/browse/ethics-of-artificial-intelligence (PhilPapers AI ethics
+#     category, comprehensive living bibliography); philpapers.org/browse/moral-status-
+#     of-artificial-systems (PhilPapers AI moral status sub-category).
+#
+#   §40 Researcher Blogs — blog.heim.xyz (Lennart Heim, compute governance; leading
+#     personal blog on semiconductor supply chains, China AI capabilities, hardware
+#     policy; independent researcher, former RAND); blog.ninapanickssery.com (Nina
+#     Panickssery, Anthropic interpretability; scalable oversight, human-AI collaboration,
+#     active May 2026; distinct from AF profile in §11); sleepinyourhat.github.io/blog
+#     (Sam Bowman, Anthropic technical AI safety research group lead; 3 substantial
+#     essays on safety including "The Checklist" Sep 2024); jeffreyladish.com (Jeffrey
+#     Ladish, Palisade Research ED; AI control and biosecurity writing); riakalluri.com/
+#     writing (Pratyusha Ria Kalluri, Stanford; AI power-shifting, surveillance AI,
+#     demographic bias; FAccT Best Paper awards).
+#
+#   §41 Regional Orgs — caire.hkust.edu.hk/ai-ethics-and-governance-lab (HKUST Hong
+#     Kong AI Ethics & Governance Lab, bias/safety/value alignment, appears at NeurIPS/
+#     ICML/IEEE TPAMI); etda.or.th/en/Our-Service/AIGC.aspx (Thailand AI Governance
+#     Center under ETDA, national AI governance frameworks and guidelines, UNESCO-
+#     recognized); iseas.edu.sg/articles-commentaries/iseas-perspective (ISEAS–Yusof
+#     Ishak Institute Singapore ASEAN Studies, AI governance across Southeast Asia,
+#     active 2025–2026); ia.derechosdigitales.org (Derechos Digitales AI hub, Chile-
+#     based, Latin America AI × human rights research, case studies across Brazil/Chile/
+#     Colombia/Uruguay).
+#
+# UNVERIFIED (twenty-fifth pass):
+#   openai.com/index/introducing-superalignment — returned 403 (not 404); exists
+#     but blocks crawlers; added to UNVERIFIED block above.
+
+# =====================================================================
+# CHANGELOG  (twenty-sixth pass — 2026-06-13 — multi-agent verified search)
+# =====================================================================
+# This pass was DELIBERATELY GATED to NEW DOMAINS ONLY: every added URL is a
+# host absent from the prior list that opens a genuinely new crawl frontier
+# (newly-founded orgs/AISIs, regional ecosystems, researcher own-domain sites,
+# fresh course syllabi). ZERO forum-profile / tag / substack-mirror entries were
+# added (see POLICY NOTE). All 97 hosts were dedup-checked (no host- or
+# path-level collision with the existing list) and live-verified.
+#
+# DE-DUPLICATED (this pass) — removed a pre-existing exact duplicate:
+#   alignmentforum.org/tag/ai-control appeared in BOTH §2 (forums) and §14
+#   (AI Control). Kept the topical §14 copy; dropped the §2 copy.
+#
+# ADDED — new orgs, labs & evaluation projects:
+#   §13 Evals — andonlabs.com (Andon Labs; agent-safety evals, Vending-Bench;
+#     bot-blocks generic fetchers — crawler may need a browser UA); irregular.com
+#     (Irregular, ex-Pattern Labs; frontier-security lab, dangerous cyber-
+#     capability evals of frontier models; /publications dense); cybench.github.io
+#     (Stanford Cybench LLM cyber-capability benchmark, used by US/UK AISIs);
+#     cybercapabilities.org (Apart Research 3CB catastrophic cyber capabilities).
+#   §15 Robustness — rwku-bench.github.io (RWKU real-world knowledge-unlearning
+#     benchmark, CAS); x-teaming.github.io (X-Teaming multi-turn jailbreak
+#     framework + XGuard-Train).
+#   §20 Automated Alignment — coordinal.org (Coordinal Research, ex-Lyra+Vectis
+#     2025; nonprofit automating safe-AI research).
+#   §23 Model/Infra Security — mindgard.ai/blog (AI-security red-team research
+#     spun out of Lancaster Univ; adversarial-ML, agent/IDE vulns).
+#   §24 Disinformation — getrealsecurity.com/labs (GetReal Security, Hany Farid,
+#     2024; deepfake/synthetic-media forensics); gen-ai.witness.org (WITNESS
+#     gen-AI/deepfakes human-rights hub, C2PA provenance).
+#   §26 Governance — arq.foundation (Brussels frontier-AI/geopolitics think
+#     tank, 2025/26); interface-eu.org AI programme (Berlin, ex-Stiftung Neue
+#     Verantwortung); ania.org.mx (Mexico National AI Agenda 2024-2030).
+#   §27 International — idais.ai (International Dialogues on AI Safety;
+#     Bengio/Yao/Hinton/Russell consensus statements, AI red lines); ircai.org
+#     (IRCAI Ljubljana, under UNESCO auspices).
+#   §28 Compute Gov — takshashila.org.in High-Tech Geopolitics programme
+#     (Bengaluru; AI chips/compute governance, Indian strategic view).
+#   §29 Standards/Assurance — coalitionforsecureai.org (CoSAI/OASIS secure-AI
+#     frameworks); aiverifyfoundation.sg (Singapore AI Verify assurance toolkit;
+#     bot-blocks generic fetchers); humane-intelligence.org (Rumman Chowdhury;
+#     algorithmic red-teaming / bias bounties).
+#   §30 Law/Economics — ali.org Civil-Liability-for-AI project (American Law
+#     Institute, launched Oct 2024); law.washu.edu/about/ai-initiative (WashU
+#     Law AI Initiative, 2025).
+#
+# ADDED — regional & non-Western ecosystems (§41 unless noted):
+#   Gulf/Turkey: responsibleaifuture.com (RAIFF Abu Dhabi 2025); aipaturkey.org
+#     (AI Policy Association, Turkey's first AI-policy NGO).
+#   Central Asia: kglabs.org (KG Labs, Bishkek; CA AI-governance/GIRAI);
+#     isoc.kg (Responsible AI Central Asia, ISOC Kyrgyz chapter).
+#   South Asia: aisgechaptersrilanka.org (Sri Lanka AI Safety/Governance/Ethics
+#     Chapter, 2026); techglobalinstitute.com (Global-South/Bangladesh tech
+#     policy); §34 digitalrightsfoundation.pk (Pakistan; AI/deepfakes/AI-GBV).
+#   SE Asia: digitalsociety.id (CfDS, Univ. Gadjah Mada Indonesia);
+#     asiacentre.org/ai-hub (Asia Centre Bangkok, Hub 2025).
+#   East Asia: chineseperspectives.ai (Chinese AI-safety views hub, by Concordia
+#     AI); ai45.shlab.org.cn (Shanghai AI Lab Center for Safe & Trustworthy AI);
+#     sds.cuhk.edu.cn (CUHK-Shenzhen AI Safety/Ethics/Governance center);
+#     aiec.org.tw (Taiwan AI Evaluation Center); cgaig.fudan.edu.cn (Fudan Center
+#     for Global AI Innovative Governance, 2025); §34 ai.kisdi.re.kr (Korea AI
+#     Ethics Channel, KISDI + MSIT).
+#   E. Europe: §34 kinit.sk (Kempelen Institute, Bratislava, ESET-backed);
+#     §39 efektivni-altruismus.cz AI-safety course (EA Czechia).
+#   Latin America: fair.cr (FAIR Costa Rica, 2025); itsrio.org (ITS Rio Brazil);
+#     hiperderecho.org (Peru); ciepunsam.org Observatory of AI & Human Rights
+#     (UNSAM Argentina); §26 ania.org.mx (Mexico).
+#   Sub-Saharan Africa: ai-4ai.org (African Institute for AI, Ghana);
+#     equiano.institute (Equiano, Nairobi); casa-ai.org (Centre for AI Security &
+#     Access, Global-Majority); globalsouth.ai (Global-South AI-governance
+#     evidence repository); c4ir.rw (C4IR Rwanda).
+#   National AI agencies/institutes: aesia.digital.gob.es (Spain's AESIA, first
+#     dedicated EU national AI agency); indiaai.gov.in IndiaAI Safety Institute
+#     article (national AISI — resolves the prior UNVERIFIED
+#     aisafety.indiaai.gov.in guess; that guessed subdomain can now be dropped).
+#
+# ADDED — §5 university AI-safety lab/group pages: neurai.sites.northeastern.edu
+#   (NEURAI / Bau-collab interpretability); interpretability.web.illinois.edu
+#   (UIUC); cs.umd.edu/~sfeizi (Feizi Reliable AI Lab, UMD);
+#   trustworthyailab.snu.ac.kr (SNU); ml.informatik.tu-darmstadt.de trustworthy
+#   track (Kersting, TU Darmstadt).
+#
+# ADDED — §4 fresh course syllabi / reading lists (2024-2026): cs521.stanford.edu;
+#   sfu-tai.github.io (SFU Trustworthy DL); uchicago-llm-course.github.io;
+#   lionellevine.github.io/MAIS (Cornell Math for AI Safety);
+#   rdi.berkeley.edu/understanding_llms (Song/Hendrycks); robreich...ai-gov-
+#   syllabus.pdf (Stanford Governing AI).
+#
+# ADDED — §16 agent foundations: alexaltair.com (Dovetail; agent-structure
+#   problem); uaiasi.com (AIXI Labs); ocf.berkeley.edu/~nethsven (Sven Neth,
+#   corrigibility / off-switch).
+# ADDED — §36 AI welfare/digital minds: consc.net (Chalmers); patrickbutlin.com
+#   (Eleos); schneiderwebsite.com (Susan Schneider, FAU); cd.kg (Kirk-Giannini);
+#   derekshiller.com (Rethink Priorities).
+# ADDED — §40 researcher own-domain sites (29; NEW domains, NOT forum mirrors):
+#   interp — trentonbricken.com, roadtolarissa.com (Adam Pearce), wesg.me,
+#     adamkarvonen.github.io, andyrdt.com (Andy Arditi), bilalchughtai.co.uk,
+#     srgonao.github.io, ericwtodd.github.io, cogconfluence.com (Schwettmann),
+#     far.in.net (SLT).
+#   oversight/RLHF — julianmichael.org, idavidrein.com (GPQA),
+#     jiaxin-wen.github.io, cassidylaidlaw.com, jacobpfau.com (UK AISI).
+#   control/scheming — shlegeris.com (Buck Shlegeris/Redwood), alexmeinke.de
+#     (Apollo), sbp354.github.io, teunvanderweij.com (sandbagging),
+#     starship006.github.io, joejbenton.com, alexandrasouly.com (UK AISI),
+#     johannestreutlein.com, robertkirk.github.io (UK AISI).
+#   governance — sam-manning.com (GovAI), jeffreyjding.github.io (ChinAI),
+#     korinek.com (econ of transformative AI), sethlazar.org (ANU),
+#     rishibommasani.github.io (Stanford HAI/CRFM).
+#
+# RE-REMOVED / NOT ADDED (proposed by search agents but rejected at the bar):
+#   luthien.cc — proposed as a §14 AI-control org, but live fetch shows it is
+#     currently developer tooling for Claude Code ("Claude Code builds. You stay
+#     in control."), which is exactly why luthienresearch.org→luthien.cc was
+#     removed in an earlier pass. Prior off-scope removal STANDS.
+#   sensity.ai — deepfake threat-intel vendor; product > research, weak link-out.
+#   centeraipolicy.org — on-topic archive but org suspended most operations
+#     ~May 2025; low ongoing crawl frontier.
+#   hal.cs.princeton.edu — general agentic leaderboard, only partly safety.
+#   classes.cornell.edu CS 5434 — bare catalog stub, low link-out (course is real;
+#     no dense standalone syllabus found).
+#
+# POLICY NOTE / RECOMMENDATION FOR A FUTURE MAINTENANCE PASS:
+#   §40 has grown very large (now ~133 lines). Much of its growth across passes
+#   10-25 was forum PROFILE pages, many kept as BOTH lesswrong.com/users/X AND
+#   alignmentforum.org/users/X for the same person. Because AF auto-crossposts to
+#   LW (AF content is a subset of LW) and both forums are already densely seeded
+#   via the §1-§2 tag pages plus internal linking, these cross-forum profile
+#   pairs open ~no new crawl frontier and risk duplicate documents in the corpus.
+#   A future maintenance pass should consider pruning each cross-forum profile
+#   PAIR to one canonical entry (keep the LW superset). This pass added NO such
+#   profiles — only new own-domain sites — to avoid compounding the redundancy.
+
+# =====================================================================
+# CHANGELOG  (twenty-seventh pass — 2026-06-14 — DE-DUPLICATION)
+# =====================================================================
+# Removed redundant CROSS-FORUM entries. The Alignment Forum auto-crossposts
+# to LessWrong, so for any user/tag present on BOTH forums the AF page is a
+# strict subset of the LW page (same posts, mirror URLs) and opens no new
+# crawl frontier while risking duplicate documents. For every such pair the
+# AF copy was removed and the LW superset kept.
+#
+#   REMOVED 37 alignmentforum.org/users/* profiles that duplicate an
+#     existing lesswrong.com/users/* profile (same person).
+#   REMOVED 18 alignmentforum.org/tag/* pages that duplicate an existing
+#     lesswrong.com/tag/* page (same topic).
+#   (No cross-forum /s/ sequence or /w/ wiki pairs existed; AF-only wikis and
+#    sequences were kept — they have no LW equivalent and are not duplicates.)
+#
+# All removed URLs are recorded in removed_urls.txt (a do-not-re-add blocklist)
+# so future passes do not reintroduce them. Singleton forum profiles/tags
+# (present on only one forum) were KEPT — they are not duplicates.
+
+# =====================================================================
+# CHANGELOG  (thirty-second pass — 2026-06-14 — expansion + UNVERIFIED cleanup)
+# =====================================================================
+# Method: 5 parallel web-search agents (new orgs, researcher blogs,
+# UNVERIFIED verification, technical alignment, regional orgs). All
+# candidates cross-checked against removed_urls.txt and active list.
+# Adds NEW DOMAINS only. 966 → 991 active URLs (+25).
+#
+# PROMOTED FROM UNVERIFIED to active (confirmed real via web search):
+#   §10 lesswrong.com/tag/weak-to-strong-generalization — confirmed live
+#   §18 lesswrong.com/tag/specification-gaming — confirmed live (bot-block)
+#   §26 mapping-ai.org — ~1,800-node US AI policy database (Marketplace.org
+#     coverage May 2026; Cambridge doctoral candidate + Outliers Fund)
+#   §41 industry.gov.au/…/ai-safety-institute — Australia AISI (AUD $29.9M,
+#     launched Nov 2025; member of international AISI network)
+#
+# PROMOTED FROM removed_urls.txt §C (re-verified live):
+#   §9  manifund.org — Manifund AI safety regranting platform (confirmed
+#     live; public grant rationales and regrantor writeups constitute
+#     substantive content; was §C "handle with care" not permanent blocklist)
+#
+# DROPPED FROM UNVERIFIED (dead/wrong URL; added to removed_urls.txt):
+#   aisafety.indiaai.gov.in — subdomain ECONNREFUSED; indiaai.gov.in
+#     already seeded; no standalone India AISI subdomain deployed yet
+#   impactrio.org — ECONNREFUSED; aisafetybrazil.org already covers Brazil
+#
+# ADDED (new domains — verified via web search):
+#
+#   §9  Funders — halcyonfutures.org (Halcyon Futures; funder/incubator
+#     backing AI safety, biosecurity, critical cybersecurity founders via
+#     grants, incubation, and career transitions; co-funded The Alignment
+#     Project £27M global alignment research fund; publishes strategy content)
+#
+#   §11 Mech Interp — nemiconf.github.io (New England Mechanistic
+#     Interpretability community workshop series; biannual academic events;
+#     long-tail hub linking grad students and early-career researchers at
+#     New England universities; 2nd edition Aug 2025)
+#
+#   §13 Evals — github.com/thu-coai/AISafetyLab (Tsinghua thu-coai;
+#     open-source toolkit for AI safety attacks, defenses, and evaluations;
+#     released Dec 2024 / technical report Feb 2025; integrates red-teaming,
+#     jailbreak, defense, and evaluation methods)
+#
+#   §14 Control — controlconf.org (ControlConf; biannual conference on AI
+#     control jointly organized by Redwood Research and FAR.AI; 2026 edition
+#     Berkeley Apr 18-19; speakers from Anthropic, METR, CMU, Redwood; hub
+#     for the AI control research community)
+#
+#   §19 Science of DL — aisagroup.substack.com (AI Safety and Alignment
+#     Group at ELLIS Institute Tübingen and Max Planck Institute; led by
+#     Maksym Andriushchenko; algorithmic solutions to reduce harms from
+#     advanced AI and autonomous LLM agents; distinct from andriushchenko.me)
+#
+#   §26 Governance — frontiersecurityinstitute.org (Frontier Security
+#     Institute; founded June 2026 by Center for AI Safety; Washington D.C.;
+#     AI × national security — Pentagon, IC, Congress; policy briefs and
+#     research on AI in national security contexts)
+#   §26 Governance — digital-strategy.ec.europa.eu/en/policies/artificial-intelligence
+#     (EU AI policy hub; distinct from already-seeded /en/policies/ai-office;
+#     covers AI Act, AI factories, research, and international relations —
+#     broader link frontier than the AI Office sub-page alone)
+#
+#   §27 International — un.org/global-dialogue-ai-governance/en (UN Global
+#     Dialogue on AI Governance; established by GA Res. A/RES/79/325 Aug 2025;
+#     193 UN member states + civil society; first session Jul 2026 Geneva;
+#     co-secretariat: ITU, UNESCO, ODET, EOSG)
+#   §27 International — un.org/independent-international-scientific-panel-ai/en
+#     (UN Independent International Scientific Panel on AI; 40-member body
+#     across 5 UN regions; produces annual scientific AI impact assessments;
+#     first report due Jul 2026; world's first global AI scientific body)
+#
+#   §29 Standards — alignmentproject.aisi.gov.uk (UK AISI's Alignment
+#     Project; global alignment research fund with 60+ grantees in first
+#     cohort Feb 2026; backed by Canada AISI, CIFAR, Schmidt Sciences,
+#     AWS, Anthropic, OpenAI, Microsoft; high link-out to grantee pages)
+#   §29 Standards — economie.gouv.fr/actualites/la-france-se-dote-dun-
+#     institut-national-pour-levaluation-et-la-securite-de-lintelligence
+#     (France INESIA launch announcement; inaugurated Jan 31 2025;
+#     co-piloted SGDSN/DGE, federating ANSSI, Inria, LNE, PEReN; no
+#     standalone inesia.gouv.fr domain as of June 2026)
+#
+#   §36 Digital Minds — conscium.com (Conscium; commercial research lab
+#     studying and engineering machine consciousness; CEO Daniel Hulme;
+#     collaborates with neuroscientists Mark Solms / Karl Friston-inspired
+#     frameworks; founded PRISM AI welfare org; publishes research)
+#   §36 Digital Minds — cimc.ai (California Institute for Machine
+#     Consciousness; cognitive science × philosophy of mind × AI; minimal
+#     models implementing phenomenology; co-organized Machine Consciousness
+#     workshop at AGI-25 Aug 2025; Jim Rutt joined as Board Chairman Jun 2025)
+#
+#   §38 Advocacy — thesecureai.org (Alliance for Secure AI; 501(c)(3)
+#     Washington D.C. watchdog; bipartisan public education on advanced AI
+#     risks; launched six-figure ad campaign Jun 2025; introduced JobLoss.ai
+#     Mar 2026 tracking AI-driven job displacement)
+#
+#   §40 Researcher Blogs — aaronmueller.github.io (Aaron Mueller; Boston
+#     University CS; mechanistic and causal interpretability; MIB benchmark
+#     ICML 2025; publications through 2026; personal academic site)
+#   §40 Researcher Blogs — nsaphra.net (Naomi Saphra; Kempner Institute /
+#     incoming BU faculty 2026; training dynamics, interpretability, LM
+#     learning; active posts through 2025; recruiting PhD students)
+#
+#   §41 Regional — sgaisi.sg (Singapore AI Safety Institute own domain;
+#     distinct from ntu.edu.sg/dtc/aisi already seeded; publishes evaluation
+#     methodologies, safe model design, content assurance research; hosted
+#     2025 SCAI international scientific exchange)
+#   §41 Regional — aisafety.org.au (AI Safety Forum Australia; independent
+#     of government AISI; hosts AI Safety Forum 2026 Jul 7-8 Univ. of Sydney;
+#     substantive content on technical + governance AI safety)
+#   §41 Regional — aisafety.no (AI Safety Norway; network publishing
+#     newsletter, expert quotes, advocacy on existential risk and AI
+#     governance; active as of May 2025)
+#   §41 Regional — dlr.de/en/ki/about-us/the-institute-for-ai-safety-and-security
+#     (DLR Institute for AI Safety and Security; German Aerospace Center;
+#     adversarial robustness, secure AI engineering, safety for critical
+#     infrastructure; pre-dates planned German DE-AISI; active research)
+#   §41 Regional — industry.gov.au/…/ai-safety-institute — promoted from
+#     UNVERIFIED (see above)
+
+# =====================================================================
+# CHANGELOG  (thirty-third pass — 2026-06-14 — expansion)
+# =====================================================================
+# Method: 5 parallel web-search agents (researcher blogs, thin sections,
+# non-English content, forum-slug verification + welfare/foundations,
+# newsletters + syllabi + labs). 991 → 1028 active URLs (+37 net).
+#
+# UNVERIFIED CHANGES:
+#   PROMOTED to active: alignmentforum.org/tag/ai-assisted-alignment
+#     (correct slug for the 404'd automated-alignment-research; 51 posts; →§20)
+#   CONFIRMED DEAD (dropped → removed_urls.txt):
+#     alignmentforum.org/tag/superalignment — hard 404; no AF slug exists
+#     alignmentforum.org/tag/automated-alignment-research — hard 404;
+#       replaced by ai-assisted-alignment above
+#     alignmentforum.org/tag/reward-modeling — hard 404; tried reward-model,
+#       scalable-reward-modeling — all dead; topic covered by outer-alignment+rlhf
+#   ADDED to UNVERIFIED: nonhumanminds.org (NYU Center for Mind, Ethics &
+#     Policy, Jeff Sebo — possible canonical domain; URL unconfirmed)
+#   KEPT unverified: forum.effectivealtruism.org/topics/digital-minds (SPA)
+#
+# ADDED (new domains — verified via web search):
+#
+#   §3  Newsletters — legrandcontinent.eu/fr/ (Le Grand Continent; French-
+#     language geopolitical and policy journal; heavy AI governance/safety
+#     coverage incl. translated primary docs; published Amodei essay Jan 2026)
+#   §3  Newsletters — alisarmustafa.substack.com (AI Policy Newsletter; 4K+
+#     subs; biweekly worldwide AI policy/regulation coverage; active Jun 2026)
+#   §3  Newsletters — aipolicyperspectives.com (AI Policy Perspectives; 7K+
+#     subs; multi-contributor; how advanced AI affects society and policy;
+#     DeepMind-affiliated contributors; active 2026)
+#   §3  Newsletters — statecraft.pub (Statecraft; Santi Ruiz / Anthropic;
+#     interview series with top AI policymakers; governance focus; active 2026)
+#
+#   §4  Education — robots.ox.ac.uk/~fazl/aisaa/ (Oxford AISAA; 5-day
+#     intensive course by Fazl Barez; alignment, interpretability, governance;
+#     Bengio + Nanda as guest speakers; first run Oct 2025)
+#   §4  Education — safeailondon.org/course (Safe AI London 8-week course;
+#     governance + alignment tracks; organized by AI Safety Collab; Fall 2025)
+#
+#   §5  Academic Labs — aisec.cs.umass.edu (UMass Amherst AI Security Lab;
+#     adversarial ML, red-teaming, privacy, GenAI security; seminar since
+#     Fall 2024; active research output)
+#   §5  Academic Labs — gillianhadfield.org/the-normativity-lab/ (Normativity
+#     Lab at Johns Hopkins; Gillian Hadfield; AI alignment via normative
+#     infrastructure, computational models of human normative systems; Hadfield
+#     moved from U Toronto to JHU in 2025; posting postdocs)
+#
+#   §13 Evals — aisc.ssu.ac.kr (Soongsil University AI Safety Research Center,
+#     Seoul; 78+ researchers, 21 institutions, 17.6B KRW; adversarial attacks,
+#     LLM red-teaming, jailbreak testing, voice cloning prevention; ICASSP 2026)
+#
+#   §20 Automated Alignment — alignmentforum.org/tag/ai-assisted-alignment
+#     (correct slug for "automated alignment research" on AF; 51 posts; promoted
+#     from UNVERIFIED after slug confirmed live)
+#   §20 Automated Alignment — alignmentforum.org/s/NdovveRcyfxgMoujf (UK AISI
+#     Alignment Team's Debate Sequence on AF; curated sequence on AI safety via
+#     debate; AF-only /s/ path with no LW equivalent — kept per dedup policy)
+#
+#   §21 Cybersecurity — cyber.gouv.fr/enjeux-technologiques/intelligence-
+#     artificielle/ (ANSSI France; national cybersecurity agency; AI security
+#     recommendations 2024, AI-enabled threat assessment Feb 2026, EU AI Act
+#     compliance frameworks; primary French government AI security source)
+#
+#   §22 Biosecurity — gcbrupdates.substack.com (GCBR Organization Updates;
+#     quarterly newsletter compiling updates from all major biosecurity/GCBR
+#     orgs including AI-bio work; most recent Jun 2026)
+#   §22 Biosecurity — biosecurity.world (biosecurity landscape map with
+#     dedicated AI×Bio filter category; collaboratively maintained; Oxford/ENS
+#     oversight; regularly updated)
+#
+#   §28 Compute Governance — iaps.ai/compute-policy-hub (IAPS dedicated compute
+#     governance hub; 9 researchers; chip location verification, export controls,
+#     on-chip governance, data center security; distinct from /research already
+#     seeded)
+#   §28 Compute Governance — aria.org.uk/programme-safeguarded-ai/ (ARIA's
+#     Safeguarded AI programme; £59M UK government; formal verification for AI,
+#     hardware guarantees, flexHEGs; active funding call closing Jul 2026)
+#
+#   §29 Standards — bsi.bund.de/DE/Themen/…/kuenstliche-intelligenz_node.html
+#     (German Federal Office for Information Security AI page; whitepapers on
+#     auditable AI, robustness, explainability, bias detection, QUAIDAL framework,
+#     generative AI risk assessment; German-language primary source)
+#   §29 Standards — sgdsn.gouv.fr/nos-missions/anticiper-et-prevenir/evaluer-
+#     et-securiser-lia (French SGDSN AI evaluation page; INESIA co-pilot,
+#     systemic risk research, EU AI Act cybersecurity provisions; 2026-2027
+#     roadmap; joint testing exercises; French-language primary source)
+#
+#   §35 Sociotechnical — rathenau.nl/nl/kunstmatige-intelligentie (Rathenau
+#     Instituut AI section; Dutch government-chartered technology assessment body;
+#     60+ AI articles/reports through 2026; parliamentary advisories; Big Tech
+#     power concentration, EU AI Act, GenAI risks; Dutch-language primary source)
+#
+#   §36 Digital Minds — futureimpact.group/ai-sentience (Future Impact Group
+#     AI sentience page; funded by OpenPhil and Longview; fellowships in AI
+#     sentience governance; white papers on AI consciousness; distinct from
+#     /fellowship already seeded in §39)
+#
+#   §39 Field-building — safeaigermany.org (Safe AI Germany / SAIGE; launched
+#     Jan 2026; AI safety incubator with 22 mentees; local hubs in Berlin, Bonn,
+#     Frankfurt, Aachen, Tübingen; technical + governance mentorship)
+#   §39 Field-building — safeainetherlands.org (Safe AI Netherlands / SAIN;
+#     chapters in Amsterdam, Utrecht, Groningen; Research Hub with PhD+
+#     supervision; Substack Aug 2025; 162 course completions)
+#
+#   §40 Researcher Blogs — laurolangosco.com (Lauro Langosco; alignment;
+#     goal misgeneralization, inner alignment)
+#   §40 Researcher Blogs — davidlindner.me (David Lindner; Google DeepMind
+#     AGI Safety; scheming evaluations, CoT monitoring, AI control; 2026)
+#   §40 Researcher Blogs — chanlawrence.me (Lawrence Chan; METR; alignment
+#     evaluations, scalable oversight; publications through 2025)
+#   §40 Researcher Blogs — ejenner.com (Erik Jenner; Google DeepMind AGI
+#     Safety & Alignment; deceptive alignment, interpretability)
+#   §40 Researcher Blogs — gleave.me (Adam Gleave; CEO FAR.AI; adversarial
+#     policies, value learning, AI control)
+#   §40 Researcher Blogs — joschkacbraun.github.io (Joschka Braun; Cambridge
+#     Krueger lab; steering vectors, exploration hacking; ICML 2026 paper)
+#   §40 Researcher Blogs — mikitabalesni.com (Mikita Balesni; Apollo Research;
+#     scheming evaluations, situational awareness, alignment faking; 2025)
+#   §40 Researcher Blogs — paulcolognese.com (Paul Colognese; London Inst.
+#     for Secure AI; interpretability-based goal detection, AI control)
+#   §40 Researcher Blogs — jesse.mu (Jesse Mu; Anthropic; jailbreaking, sleeper
+#     agents, constitutional classifiers; 2025 publications)
+#   §40 Researcher Blogs — ettf.land (Connor Leahy; co-founder EleutherAI,
+#     ex-Conjecture CEO, ControlAI; AGI risk advocacy; active Apr 2026)
+#   §40 Researcher Blogs — simondgoldstein.com (Simon Goldstein; Associate
+#     Professor HKU; philosophy of AI safety, AI deception, AI rights, x-risk;
+#     2025-2026 papers)
+#   §40 Researcher Blogs — soren-mindermann.com (Sören Mindermann; Scientific
+#     Lead International AI Safety Report; LLM honesty, risk management,
+#     AI governance; active 2025)
+#   §40 Researcher Blogs — avitalbalwit.com (Avital Balwit; Chief of Staff to
+#     Dario Amodei, Anthropic; ex-FHI; AI safety strategy/policy writing; blog)
+#   §40 Researcher Blogs — ryankidd.ai (Ryan Kidd; co-leads MATS; AI safety
+#     field-building, scaling safety research; posts active early 2026)
+#   §40 Researcher Blogs — elgatoylacaja.com/tag/inteligencia-artificial (El
+#     Gato y La Caja; Buenos Aires/UBA-affiliated science communication lab;
+#     Spanish-language AI risk essays incl. existential risk framing; rare
+#     high-quality Spanish-language AI safety long-tail entry)
+
+# =====================================================================
+# CHANGELOG  (thirty-fourth pass — 2026-06-14 — expansion)
+# =====================================================================
+# Method: 5 parallel web-search agents (Japan/SE-Asia regional, researcher
+# blogs, agent-foundations/cooperative-AI/SLT, autonomous-weapons/structural-
+# risk/moral-philosophy/advocacy, new-2025-2026-orgs + URL verification).
+# 1028 → 1055 active URLs (+27 net). 0 duplicates.
+#
+# UNVERIFIED CHANGES:
+#   PROMOTED to active: nonhumanminds.org (NYU Center for Mind, Ethics &
+#     Policy, Jeff Sebo; confirmed live via NYU redirect; $6M endowment,
+#     permanent center; → §36 Digital Minds)
+#   AI Safety Sweden (aisafetysweden.se) — ECONNREFUSED; .com = "Coming
+#     Soon" — both dead, no usable URL yet; skip until live.
+#
+# PRE-EXISTING CONFIRMED (many 34th-pass candidates already in list):
+#   tomekkorbak.com (§40 line 1087), vkrakovna.wordpress.com (§40 line 1009),
+#   joecarlsmith.com (§36/§40 line 907), sleepinyourhat.github.io/blog
+#   (§40 line 1100), jack-clark.net (§3 line 89), clear-eyed.ai (§3 line 104),
+#   algorithmicalignment.csail.mit.edu (§5 line 167), cerai.iitm.ac.in (§5
+#   line 197), takshashila.org.in (§28 line 715), itforchange.net (§34 line
+#   858), sipri.org LAWS page (§25 line 620), article36.org (§25 line 622),
+#   dig.watch/gge-laws (§25 line 630), schwitzsplinters.blogspot.com (§36/§37
+#   line 905), tobyord.com (§32 line 1049), forethought.org (§32 line 814),
+#   convergenceanalysis.org (§33 line 823), 80000hours.org power-concentration
+#   (§33 line 830), stopai.info (§38 line 952), action.safe.ai (§38 line 964),
+#   australiansforaisafety.com.au (§41 line 1164), aisfoundation.ai (§38 line
+#   960), iaseai.org (§27 line 684), lawzero.org (§8 line 259), aisi.go.jp
+#   (§41 line 1161), jessehoogland.com (§19 line 537), controlai.com (§38
+#   line 951), futureoflife.org (§32 line 810).
+#
+# ADDED (new domains — verified via web search + fetch):
+#
+#   §5  Academic Labs — riken.jp/en/.../ai_saf_rely/ (RIKEN AIP AI Safety
+#     and Reliability Unit; transparency, fairness, accountability, privacy;
+#     "fairwashing" detection, differential privacy; active through 2026)
+#   §5  Academic Labs — sites.google.com/g.ecc.u-tokyo.ac.jp/ema/home (Arisa
+#     Ema Lab, Tokyo College / U-Tokyo; AI governance and ethics research;
+#     involved in GPAI and Japan's AI Strategy Council; updated through 2026)
+#
+#   §7  Frontier Labs — thinkingmachines.ai (Mira Murati; founded Feb 2025;
+#     frontier AI lab with explicit alignment/safety mission; publishes via
+#     "Connectionism" blog; shares safety best practices with industry)
+#
+#   §16 Agent Foundations — katz-lab.com (Guy Katz, Hebrew University; formal
+#     NN verification via Marabou tool; ERC-funded; primary lab for neural
+#     network formal verification; active 2026)
+#   §16 Agent Foundations — cgi.csc.liv.ac.uk/~xiaowei/ (Xiaowei Huang,
+#     Liverpool; formal methods for ML safety; DLV/DeepConcolic tools; ML
+#     Safety textbook; €9.3M RobustifAI EU project; active Apr 2026)
+#   §16 Agent Foundations — causalincentives.com (Causal Incentives Working
+#     Group, Tom Everitt; causal influence diagrams for agent incentive
+#     analysis; papers + AF sequence; distinct from tomeveritt.se)
+#
+#   §17 Cooperative AI — cs.cmu.edu/~focal (FOCAL Lab CMU, Vincent Conitzer;
+#     cooperative game theory for AI; program equilibrium, multi-agent risks;
+#     active publication output)
+#   §17 Cooperative AI — coopai.kcl.ac.uk (Cooperative AI Lab, King's College
+#     London; 5 NeurIPS 2025 papers; multi-agent RL in social dilemmas,
+#     human-AI coordination, scalable alignment; confirmed live)
+#
+#   §19 Science of DL — liamcarroll.au/mathematics/SLT/ (Liam Carroll,
+#     Timaeus/Gradient Institute; MSc thesis, "Distilling SLT" sequence,
+#     phase-transitions; distinct personal domain from AF profile)
+#
+#   §26 AI Governance — jdla.org/en/en-document/en-ai-governance-eco-system/
+#     (Japan Deep Learning Association AI Governance Ecosystem database; maps
+#     AI governance actors, standards, corporate guidelines; includes
+#     Governance Guidelines for Implementation of AI Principles)
+#
+#   §27 International — saif.org (Safe AI Forum; 501(c)(3) May 2025; hosts
+#     International Dialogues on AI Safety [IDAIS] senior-scientist convenings;
+#     independent governance research and advisory services; distinct from
+#     idais.ai already seeded)
+#
+#   §33 Structural Risk — futureoflife.org/grant-program/mitigate-ai-driven-
+#     power-concentration/ (FLI $4M grant program page; 13 funded projects in
+#     AI power-concentration research; high link-out yield; genuinely different
+#     frontier from futureoflife.org root already seeded)
+#
+#   §36 Digital Minds — nonhumanminds.org (promoted from UNVERIFIED; NYU
+#     Center for Mind, Ethics & Policy; Jeff Sebo; AI/animal welfare, moral
+#     status; confirmed live via NYU redirect; $6M permanent endowment)
+#   §36 Digital Minds — hedweb.com/hedab.htm (David Pearce's Hedonistic
+#     Imperative; advocates biotechnology to abolish suffering in all sentient
+#     beings; long-running primary source on suffering-abolitionism relevant
+#     to AI welfare / future minds)
+#
+#   §37 Moral Philosophy — plato.stanford.edu/entries/moral-decision-
+#     uncertainty/ (SEP entry on moral decision under uncertainty; MacAskill,
+#     Tarsney, Thomas; published March 2024; highly relevant to alignment)
+#   §37 Moral Philosophy — plato.stanford.edu/entries/justice-intergenerational/
+#     (SEP entry on intergenerational justice; duties to future persons;
+#     directly relevant to longtermism foundations)
+#   §37 Moral Philosophy — plato.stanford.edu/entries/contractualism/ (SEP
+#     entry on contractualism; moral theory relevant to value alignment)
+#   §37 Moral Philosophy — williammacaskill.com/research (Will MacAskill,
+#     Oxford; effective altruism, longtermism, moral philosophy, decision
+#     theory; papers 2013–2025; prominent AI safety moral foundations author)
+#
+#   §40 Researcher Blogs — askell.blog (Amanda Askell, Anthropic; philosophy-
+#     grounded blog on AI ethics, fairness, normative reasoning; posts on
+#     ethical locality, predictive equality, robustness in AI systems)
+#   §40 Researcher Blogs — tomeveritt.se (Tom Everitt, Google DeepMind;
+#     47 research outputs on AGI safety, causal incentives, agent incentives,
+#     amplification of human agency; links to AF sequence)
+#   §40 Researcher Blogs — jaimesevilla.me (Jaime Sevilla, Epoch AI director;
+#     research blog on AI compute trends, scaling laws, algorithmic progress,
+#     forecasting AI transformation timelines; dense forecasting/§31 content)
+#   §40 Researcher Blogs — lukemuehlhauser.com (Luke Muehlhauser, Open
+#     Philanthropy; historical AI safety writing from MIRI director era —
+#     timelines, risks, governance; rich archival resource)
+#
+#   §41 Regional — ai-governance.jp (AI Governance Association of Japan/AIGA;
+#     industry nonprofit founded Oct 2024; practical governance standards,
+#     self-assessment tools, multi-stakeholder policy proposals; primarily
+#     Japanese with selective English)
+#   §41 Regional — ai.gov.my/governance/ (Malaysia National AI Office NAIO;
+#     central government AI governance body; publishes thought-leadership,
+#     AI governance frameworks, National AI Governance & Ethics Guidelines)
+#   §41 Regional — lirneasia.net/dap (LIRNEasia Data, Algorithms & Policy
+#     programme; regional ICT think tank covering Sri Lanka, India, Philippines,
+#     Pakistan, Thailand, Nepal; "Responsible AI in Asia," data governance
+#     country reports; confirmed live)
+#   §41 Regional — pids.gov.ph/publication/economic-policy-monitor/reimagining-
+#     governance-in-the-age-of-ai (Philippine Institute for Development Studies;
+#     Economic Policy Monitor 2024-2025 on AI governance; primary government
+#     research publication; confirmed live)
+#   §41 Regional — cnaisi.cn (China AI Safety & Development Association /
+#     CnAISDA; founded Feb 2025 at Paris AI Action Summit; China's AISI
+#     counterpart; network of Tsinghua, BAAI, CAICT, Shanghai Qizhi; publishes
+#     on China AI safety ecosystem; primarily Chinese-language)
+#
+# =====================================================================
+# CHANGELOG  (thirty-fifth pass — 2026-06-14 — expansion)
+# =====================================================================
+# Method: 12 parallel web-search + fetch agents spanning new orgs 2025-2026,
+# researcher personal sites (mech interp/alignment/control), regional orgs
+# (Vietnam, Southeast Asia, Latin America), and governance newsletters.
+# 1055 → 1062 active URLs (+7 net). 0 duplicates.
+#
+# PRE-EXISTING CONFIRMED (candidates found but already seeded):
+#   baish.com.ar (§41 line 1193), safer-ai.org (§26 line 657),
+#   menaobservatory.ai (§41 line 1203), arab-reform.net (§41 line 1204),
+#   aifutures.org + blog.aifutures.org (§31), brsl.berkeley.edu (§5).
+#   ~30 additional 35th-pass candidates were pre-existing in list (high
+#   coverage of well-known resources continues from prior passes).
+#
+# ADDED (new domains — verified via web search + fetch):
+#
+#   §40 Researcher Blogs — eitan-sprejer.github.io (Eitan Sprejer, Buenos
+#     Aires; chain-of-thought monitorability, LLM judge systems, interpretability;
+#     NeurIPS 2025 + AAAI 2026 papers; co-founded BAISH and LANAIS; active
+#     Feb 2026; first AI safety researcher personal site from Argentina)
+#
+#   §40 Researcher Blogs — peterbhase.github.io (Peter Hase; Schmidt Sciences
+#     AI Institute Fellow 2025; former Anthropic/AI2/Stanford NLP; research
+#     on interpretability, model editing & unlearning, scalable oversight;
+#     active site with CV, publications, blog + talks sections)
+#
+#   §40 Researcher Blogs — atticusg.github.io (Atticus Geiger; Goodfire
+#     Research Scientist, Stanford PhD; causally grounded mechanistic
+#     interpretability; interchange intervention, counterfactual probing;
+#     active publications page with Google Scholar link)
+#
+#   §40 Researcher Blogs — sfeucht.github.io (Sheridan Feucht; Northeastern
+#     PhD, David Bau + Byron Wallace group; mechanistic interpretability of
+#     concept representation in LLMs; "Arithmetic in the Wild" LLM base-10
+#     addition paper; active June 2026)
+#
+#   §41 Regional — antoan.ai (AI Safety Vietnam; community nonprofit supported
+#     by EA Vietnam + Open Philanthropy; AI safety handbook [CeSIA-translated],
+#     career guides, newsletter, reading groups in Hanoi + HCMC; first
+#     AI safety org in Vietnam; confirmed live Jan 2026)
+#
+#   §41 Regional — seaobservatory.org (SEA AI Observatory; tracks AI laws,
+#     standards, strategies, and consultations across 11 ASEAN member states;
+#     350+ primary-source resources in multiple languages; UNESCO Global Forum
+#     on AI Ethics 2025 second-prize winner; includes Observatory browser,
+#     AI assistant, and GovSim governance scenario modeler; confirmed live)
+#
+#   §41 Regional — lanais.org (Latin American Network for AI Safety; community
+#     network for Latin American AI safety researchers, co-founded by Eitan
+#     Sprejer; interactive map of Latin American AI safety experts; community
+#     directory; confirmed real via EA Forum kick-off post and researcher
+#     cross-links; site intermittently bot-blocked but confirmed live)
